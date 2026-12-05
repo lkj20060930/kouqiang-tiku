@@ -1,0 +1,363 @@
+[
+  {
+    "id": "immuno-20-s001",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪种制剂属于免疫增强剂（ ）",
+    "options": [
+      "环孢素A",
+      "环磷酰胺",
+      "左旋咪唑",
+      "皮质激素",
+      "硫唑嘌呤"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s002",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "人-鼠嵌合抗体是指（ ）",
+    "options": [
+      "将鼠CDR序列移植到人抗体可变区形成的抗体",
+      "一条肽链中含两个抗体可变区片段的抗体",
+      "小鼠转染人抗体基因后产生的抗体",
+      "将鼠源抗体可变区与人抗体恒定区融合形成的抗体",
+      "双特异性抗体"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s003",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "能够同时特异性结合T细胞和肿瘤细胞的抗体是（ ）",
+    "options": [
+      "单链抗体",
+      "人源化抗体",
+      "双价抗体",
+      "嵌和抗体",
+      "双特异性抗体"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s004",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "肿瘤的主动免疫治疗不包括（ ）",
+    "options": [
+      "减毒或灭活的瘤苗",
+      "异构的瘤苗",
+      "基因修饰的瘤苗",
+      "DC瘤苗",
+      "抗体偶联物治疗"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s005",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "不属于肿瘤非特异免疫治疗的是（ ）",
+    "options": [
+      "用IL-2治疗",
+      "用卡介苗治疗",
+      "用单克隆抗体治疗",
+      "用干扰素治疗",
+      "用短小棒状杆菌治疗"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s006",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "与化疗药物联合局部用药治疗软组织肉瘤的细胞因子是（ ）",
+    "options": [
+      "IFN-α",
+      "IFN-β",
+      "IFN-γ",
+      "TNF-α",
+      "GM-CSF"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s007",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "第一个获批用于临床肿瘤治疗的单克隆抗体药物是（ ）",
+    "options": [
+      "抗CD20抗体",
+      "抗CD25抗体",
+      "抗Her-2抗体",
+      "抗CD30抗体",
+      "抗CD3抗体"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s008",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列选项属于主动免疫治疗的是（ ）",
+    "options": [
+      "注射抗毒素",
+      "注射胸腺肽",
+      "注射IFN-γ",
+      "注射肿瘤疫苗",
+      "注射TNF-α"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s009",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "IL-2主要用于治疗（ ）",
+    "options": [
+      "移植排斥反应",
+      "肿瘤",
+      "超敏反应",
+      "自身免疫病",
+      "造血功能障碍"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s010",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "肿瘤疫苗与传统疫苗的主要区别在于肿瘤疫苗（ ）",
+    "options": [
+      "主要用于肿瘤的预防",
+      "主要用于疫病的治疗",
+      "主要用于肿瘤的治疗",
+      "是免疫重建疗法",
+      "是人工被动免疫疗法"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s011",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "小分子抗体不包括（ ）",
+    "options": [
+      "Fab片段",
+      "Fv片段",
+      "单链抗体",
+      "单域抗体",
+      "单克隆抗体"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s012",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "免疫抑制疗法不宜用于（ ）",
+    "options": [
+      "超敏反应",
+      "自身免疫病",
+      "肿瘤",
+      "炎症",
+      "移植排斥反应"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s013",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "肿瘤细胞分泌的对免疫细胞具有抑制作用的细胞因子（ ）",
+    "options": [
+      "IL-4",
+      "IL-6",
+      "IL-12",
+      "EGF",
+      "TGF-β"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s014",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "可用于肿瘤主动免疫治疗的生物制剂是（ ）",
+    "options": [
+      "细胞因子治疗",
+      "放射免疫疗法",
+      "输入CIK细胞",
+      "减毒或灭活瘤苗",
+      "基因工程抗体靶向治疗"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s015",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "参与特异性抗肿瘤作用的细胞有（ ）",
+    "options": [
+      "CTL",
+      "NK细胞",
+      "中性粒细胞",
+      "嗜酸粒细胞",
+      "巨噬细胞"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s016",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，女性，18岁。急性淋巴性白血病，本人和家属愿意加入免疫细胞疗法的临床试验研究，此类患者最合适的疗法是（ ）",
+    "options": [
+      "CAR-T疗法",
+      "TIL",
+      "LAK",
+      "肿瘤疫苗",
+      "抗体靶向治疗"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s017",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，女性，30岁。急性B淋巴性白血病，可考虑用于治疗的抗体靶向的是（ ）",
+    "options": [
+      "CD4",
+      "CD40",
+      "CD20",
+      "CD8",
+      "CD80"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s018",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，女性，50岁。因“发现左乳肿块10天”就诊，查胸部SCT示：左乳腺外侧腺体致密，建议结合乳腺专项检查，两肺CT平扫未见明显异常，肝内低密度灶，建议结合腹部检查。后行“左乳癌改良根治术”，术后病理：左乳腺浸润性导管癌（大小约2cm×1.8cm×1.5cm），左腋下14／20只淋巴结转移。IHC示：ER（－）、PR（－）、Her-2（3＋）、KI-67（＋，45%）、TOPOI（＋）、P53（－）。此患者可用的靶向抗体药物主要靶向（ ）",
+    "options": [
+      "AFP",
+      "CD20",
+      "Her-2",
+      "CEA",
+      "CD19"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-20-s019",
+    "subject": "医学免疫学",
+    "chapter": "免疫治疗",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，男性，56岁。体检B超发现肝脏有一6cm结节，怀疑为肝癌，确诊后进行治疗，错误的是（ ）",
+    "options": [
+      "手术治疗",
+      "化疗",
+      "卡介苗",
+      "IFN-γ",
+      "HBV疫苗"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  }
+]

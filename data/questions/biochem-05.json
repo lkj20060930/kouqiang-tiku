@@ -1,0 +1,1799 @@
+[
+  {
+    "id": "biochem-05-s001",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪种物质，抑制电子从Cyt a3 到氧之间的传递",
+    "options": [
+      "鱼藤酮",
+      "2,4-二硝基苯酚",
+      "抗毒素",
+      "寡毒素",
+      "一氧化碳"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s002",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "以NAD+为辅酶的脱氢酶有",
+    "options": [
+      "葡萄糖-6-磷酸脱氢酶",
+      "6-磷酸葡糖酸脱氢酶",
+      "脂酰CoA 脱氢酶",
+      "苹果酸脱氢酶",
+      "琥珀酸脱氢酶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s003",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在呼吸链中，既可作为NADH 脱氢酶的受氢体，又可作为琥珀酸脱氢酶的受氢体的是",
+    "options": [
+      "Cyt c",
+      "Cyt b",
+      "CoQ",
+      "FAD",
+      "铁硫蛋白"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s004",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在离体肝线粒体悬液中加入氰化物，则一分子β-羟丁酸氧化的P/O 比值为",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s005",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "人体储存能量的高能化合物是",
+    "options": [
+      "ATP",
+      "GTP",
+      "磷酸肌酸",
+      "葡萄糖",
+      "脂肪酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s006",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "抗霉素A 对呼吸链（电子传递链）抑制的作用点位于",
+    "options": [
+      "NADH 脱氢酶附近",
+      "细胞色素b 附近",
+      "细胞色素氧化酶",
+      "偶联ATP 的生成",
+      "琥珀酸脱氢酶附近"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s007",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "能直接结合氧的细胞色素类是",
+    "options": [
+      "Cyt b",
+      "Cyt a3",
+      "Cyt c1",
+      "Cyt c",
+      "Cyt P"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s008",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "定位于线粒体内膜上的酶系统是",
+    "options": [
+      "糖酵解酶系",
+      "磷酸戊糖途径酶系",
+      "呼吸链",
+      "三羧酸循环酶系",
+      "脂肪酸合酶"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s009",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于化学渗透假说，错误的叙述是",
+    "options": [
+      "由Peter Mitchell 首先提出",
+      "需要在线粒体内膜两侧形成电位差",
+      "必须将内膜外侧的H＋泵到膜内来",
+      "质子泵的作用在于存储能量",
+      "H＋顺浓度由膜外回流时驱动ATP 的生成"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s010",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在线粒体中，氧化磷酸化解偶联意味着",
+    "options": [
+      "线粒体代谢停止",
+      "线粒体膜ATP 酶被抑制",
+      "线粒体三羧酸循环被终止",
+      "ATP 持续形成并且氧被利用",
+      "ATP 生成停止，但氧被利用"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s011",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "ATP 的功能不包括",
+    "options": [
+      "为生物反应供能",
+      "合成RNA",
+      "转变成cAMP",
+      "贮存化学能",
+      "转变为UDPGA"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s012",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "苹果酸穿梭作用的生理意义在于",
+    "options": [
+      "将草酰乙酸带人线粒体彻底氧化",
+      "维持线粒体内外有机酸的平衡",
+      "进行谷氨酸、草酰乙酸转氨基作用",
+      "为三羧酸循环提供足够的草酰乙酸",
+      "将细胞质中NADH+H+的2H 带入线粒体内"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s013",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "能通过线粒体内膜的物质有",
+    "options": [
+      "苹果酸",
+      "α-磷酸甘油",
+      "谷氨酰胺",
+      "草酰乙酸",
+      "琥珀酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s014",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "β-羟丁酸脱下的氢经呼吸链传递，最终将电子传递给",
+    "options": [
+      "细胞色素a3",
+      "水",
+      "氢离子",
+      "氧原子",
+      "氧分子"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s015",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "线粒体DNA",
+    "options": [
+      "通常成双股线形",
+      "与组蛋白相结合",
+      "为线粒体核糖体的rRNA 编码",
+      "编码三羧酸循环的酶",
+      "有损伤修复系统"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s016",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于生物氧化，叙述错误的是",
+    "options": [
+      "总是伴有ATP 的生成",
+      "可在细胞的线粒体内进行",
+      "可在细胞的内质网内进行",
+      "在温和条件下进行",
+      "需要一系列酶催化"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s017",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "抗霉素A 是呼吸链特异抑制剂，它作用于",
+    "options": [
+      "NADH-辅酶Q 还原酶",
+      "琥珀酸-辅酶Q 还原酶",
+      "还原辅酶Q 与细胞色素c 还原酶",
+      "细胞色素b 到QN 的电子传递",
+      "ATP 合酶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s018",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于细胞色素特点正确的是",
+    "options": [
+      "细胞色素也可分布在线粒体外",
+      "血红素A 是Cyt c 的辅基",
+      "呼吸链中有许多种细胞色素可被CN-抑制",
+      "细胞色素C 氧化酶其本质不是细胞色素",
+      "所有的细胞色素与线粒体内膜紧密结合，不易分离"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s019",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在正常呼吸的线粒体中，不包含在复合体中的细胞色素是",
+    "options": [
+      "细胞色素a",
+      "细胞色素b",
+      "细胞色素c",
+      "细胞色素c1",
+      "细胞色素P450"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s020",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "1 分子琥珀酸脱氢生成延胡索酸时，脱下的1 对氢经过呼吸链氧化生成水，同时生成多少分子ATP",
+    "options": [
+      "1",
+      "1.5",
+      "2",
+      "2.5",
+      "3"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s021",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "底物水平磷酸化指",
+    "options": [
+      "ATP 水解为ADP 和Pi",
+      "底物经分子重排后形成高能磷酸键，经磷酸基团转移使ADP 磷酸化为ATP 分子",
+      "呼吸链上H+传递过程中释放能量使ADP 磷酸化为ATP 分子",
+      "使底物分子加上1 个磷酸根",
+      "使底物分子水解掉1 个ATP 分子"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s022",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于线粒体DNA（mtDNA）的特点，错误的是",
+    "options": [
+      "编码tRNA 数目少于核基因是影响氧化磷酸化的主要因素",
+      "人mtDNA 编码13 条多肽链",
+      "mtDNA 突变常可影响氧化磷酸化",
+      "mtDNA 缺乏保护而容易受到损伤",
+      "遗传性mtDNA 疾病以母系遗传居多"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s023",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在糖酵解、三羧酸循环中，都会产生还原型NADH＋H＋。此还原当量含有高电极电势的电子，也就是说，它们将在氧化时释放出大量的能量。然而，细胞不会一次性释放完全的能量，因为在这种情况下，反应将无法控制。相反，电子从NADH 释放出来，并通过一系列的酶传递给氧气，其中每步只释放少量的能量。通过氧化磷酸化生成的高能化合物是",
+    "options": [
+      "ATP",
+      "辅酶A",
+      "UTP",
+      "CTP",
+      "磷酸烯醇式丙酮酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s024",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "调节氧化磷酸化作用的重要激素是",
+    "options": [
+      "肾上腺素",
+      "甲状腺素",
+      "肾上腺皮质激素",
+      "胰岛素",
+      "生长素"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s025",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列是呼吸链中的递氢体的是",
+    "options": [
+      "FMN",
+      "尼克酰胺（或烟酰胺）",
+      "铁硫蛋白",
+      "细胞色素",
+      "苯醌"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s026",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "氰化物是剧毒物，使人中毒致死的原因是",
+    "options": [
+      "与肌红蛋白中Fe3+结合使之不能储氧气",
+      "与Cyt b 中Fe3+结合使之不能传递电子",
+      "与Cyt c 中Fe3+结合使之不能传递电子",
+      "与Cyt a3 中Fe3+结合使之不能激活1/2 O2",
+      "与血红蛋白中Fe3+结合使之不能运输氧气"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s027",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "有关呼吸链叙述正确的是",
+    "options": [
+      "两条呼吸链由四种酶复合体组成",
+      "递电子体同时也是递氢体",
+      "递氢体同时也是递电子体",
+      "抑制Cyt a3，则呼吸链中各组分都呈氧化态",
+      "呼吸链的组分通常按E0 由大到小的顺序排列"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s028",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "决定氧化磷酸化速率的最主要的生理因素是",
+    "options": [
+      "ADP 浓度",
+      "呼吸链抑制剂",
+      "解偶联剂",
+      "激素",
+      "线粒体突变"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s029",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在呼吸链中，将复合物Ⅰ和复合物Ⅱ与细胞色素系统连接的物质是",
+    "options": [
+      "FMN",
+      "Fe-S 蛋白",
+      "CoQ",
+      "Cyt b",
+      "Cyt a"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s030",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "只能传递电子的物质是",
+    "options": [
+      "NAD＋",
+      "cyt c",
+      "FAD",
+      "FMN",
+      "CoQ"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s031",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "呼吸链中的递氢体是",
+    "options": [
+      "烟酰胺",
+      "黄素蛋白",
+      "铁硫蛋白",
+      "细胞色素",
+      "泛醌"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s032",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "CoQ 的特点是",
+    "options": [
+      "它是脂溶性物质，能在线粒体内膜中扩散",
+      "它是水溶性很强的物质",
+      "它是维生素之一",
+      "它仅仅是电子传递体",
+      "它只存在人体中"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s033",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "丙酮酸氧化时在哪个环节上进入呼吸链",
+    "options": [
+      "CoQ",
+      "NADH-CoQ 还原酶",
+      "CoQH2-Cyt b",
+      "Cyt 氧化酶",
+      "琥珀酸脱氢酶"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s034",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "催化单纯电子转移的酶是",
+    "options": [
+      "以NAD+为辅酶的酶",
+      "需氧脱氢酶",
+      "加单氧酶",
+      "细胞色素氧化酶",
+      "泛醌"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s035",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列属于解偶联剂的是",
+    "options": [
+      "鱼藤酮",
+      "寡霉素",
+      "2,4-二硝基苯酚",
+      "ADP",
+      "AMP"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s036",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "甲亢病人的甲状腺激素分泌增高，不出现",
+    "options": [
+      "ATP 合成增多",
+      "ATP 分解增快",
+      "耗氧量增多",
+      "产热增加",
+      "氧化磷酸化反应受抑制"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s037",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪种化合物不是高能化合物",
+    "options": [
+      "6-磷酸葡萄糖",
+      "ATP",
+      "琥珀酰辅酶A",
+      "PEP",
+      "GTP"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s038",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于高能磷酸键，叙述正确的是",
+    "options": [
+      "有高能磷酸键变化的反应都是不可逆反应",
+      "高能磷酸键只能通过氧化磷酸化生成",
+      "体内参与反应最多的高能磷酸键存在于ATP 中",
+      "体内高能化合物都含有高能磷酸键",
+      "高能磷酸键是高能磷酸化合物中键能最高的化学键"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s039",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "各种细胞色素在呼吸链中传递电子的顺序是：",
+    "options": [
+      "b → a → a3→ c → c1→ 1/2 O2",
+      "b → c1→ c→ a → a3→ 1/2 O2",
+      "c1 → b → c → a → a3→ 1/2 O2",
+      "c → a3→ b → c1→ a3→ 1/2 O2",
+      "c → c1→ a → a3→ 1/2 O2"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s040",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "细胞色素氧化酶(aa3)中除含铁卟啉外还含有",
+    "options": [
+      "Mn",
+      "Zn",
+      "Co",
+      "Mg",
+      "Cu"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s041",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "有关细胞质中NADH 的穿梭叙述错误的是",
+    "options": [
+      "2H 经苹果酸穿梭在线粒体内生成2.5 分子ATP",
+      "2H 经α-磷酸甘油穿梭在线粒体内生成1.5 分子ATP",
+      "细胞质生成的NADH 只能进线粒体才能氧化成水",
+      "2H 经穿梭作用进入线粒体须消耗ATP",
+      "NADH 不能自由通过线粒体内膜"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s042",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "当向离体完整线粒体中加入一化合物后，测其基质中ATP 生成时发现ATP 的生成减少但氧耗量显著增加，这种化合物可能是：",
+    "options": [
+      "递电子体类似物",
+      "电子传递链抑制剂",
+      "解偶联剂",
+      "氧化磷酸化抑制剂",
+      "细胞色素类似物"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s043",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "β-羟丁酸脱下的氢经呼吸链传递，最终将电子传递给：",
+    "options": [
+      "细胞色素aa3",
+      "H2O",
+      "H+",
+      "O2",
+      "O2-"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s044",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列代谢物脱下的氢，不进入NADH 氧化呼吸链的是：",
+    "options": [
+      "苹果酸",
+      "异柠檬酸",
+      "脂肪酰辅酶A",
+      "α-酮戊二酸",
+      "丙酮酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s045",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于ATP 合成酶正确的是：",
+    "options": [
+      "它是呼吸链复合体Ⅳ的一个亚基",
+      "Fo 和F1 都是亲水的",
+      "F1 对寡霉素敏感",
+      "F1 中仅含有α、β 和γ 三种亚基",
+      "Fo 是H+通道"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s046",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "一名28 岁男性因持续乏力、肌肉酸痛就诊。实验室检查显示：血乳酸显著升高，静息状态下乳酸/丙酮酸比值升高。肌肉活检提示线粒体数量减少，形态异常。最可能的生化机制是：",
+    "options": [
+      "糖酵解途径过度激活",
+      "线粒体呼吸链功能障碍",
+      "三羧酸循环酶缺陷",
+      "脂肪酸β-氧化障碍",
+      "糖异生途径增强"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s047",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "某患者因长期服用某种减肥药物后出现高热、出汗、心悸，实验室检查发现其基础代谢率显著升高，但ATP 生成减少。该药物最可能作用于：",
+    "options": [
+      "ATP 合酶",
+      "解偶联蛋白",
+      "细胞色素c 氧化酶",
+      "丙酮酸脱氢酶复合体",
+      "磷酸果糖激酶-1"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s048",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "一名新生儿出生后出现严重低血糖、肌张力低下，血乳酸升高，代谢筛查发现其线粒体中NADH 无法有效氧化，推测其缺陷的酶或转运体是：",
+    "options": [
+      "丙酮酸脱氢酶复合体",
+      "肉碱棕榈酰转移酶I",
+      "甘油-3-磷酸穿梭系统",
+      "葡萄糖-6-磷酸酶",
+      "磷酸甘油酸激酶"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s049",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "细胞色素氧化酶属",
+    "options": [
+      "单加氧酶",
+      "黄素蛋白",
+      "过氧化物酶",
+      "氧化酶类",
+      "脱水酶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s050",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "主要存在于肝微粒体的酶",
+    "options": [
+      "单加氧酶",
+      "黄素蛋白",
+      "过氧化物酶",
+      "氧化酶类",
+      "脱水酶"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s051",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "以FAD 为辅基的一类酶称为",
+    "options": [
+      "单加氧酶",
+      "黄素蛋白",
+      "过氧化物酶",
+      "氧化酶类",
+      "脱水酶"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s052",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "催化合成ATP 的是",
+    "options": [
+      "FoF1 复合体",
+      "F1 的γ 亚基",
+      "Fo",
+      "F1 的ε 亚基",
+      "F1 的β 亚基"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s053",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "结合ADP 和Pi 的部位",
+    "options": [
+      "FoF1 复合体",
+      "F1 的γ 亚基",
+      "Fo",
+      "F1 的ε 亚基",
+      "F1 的β 亚基"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s054",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "构成质子通道是",
+    "options": [
+      "FoF1 复合体",
+      "F1 的γ 亚基",
+      "Fo",
+      "F1 的ε 亚基",
+      "F1 的β 亚基"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s055",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "H+通道控制的是",
+    "options": [
+      "FoF1 复合体",
+      "F1 的γ 亚基",
+      "Fo",
+      "F1 的ε 亚基",
+      "F1 的β 亚基"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s056",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "氧化磷酸化的解偶联剂是",
+    "options": [
+      "异戊巴比妥",
+      "寡霉素",
+      "铁螯合剂",
+      "一氧化碳",
+      "二硝基酚"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s057",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "细胞色素氧化酶的抑制剂是",
+    "options": [
+      "异戊巴比妥",
+      "寡霉素",
+      "铁螯合剂",
+      "一氧化碳",
+      "二硝基酚"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s058",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "可与ATP 合成酶结合的物质是",
+    "options": [
+      "异戊巴比妥",
+      "寡霉素",
+      "铁螯合剂",
+      "一氧化碳",
+      "二硝基酚"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s059",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "某患者因呼吸链抑制剂中毒，出现乳酸酸中毒、ATP 下降。抑制剂结合位点位于NADH脱氢酶，该酶属于呼吸链的哪一复合体？",
+    "options": [
+      "复合体 I",
+      "复合体 II",
+      "复合体 III",
+      "复合体 IV",
+      "ATP 合酶"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s060",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "某患者肌肉活检显示细胞色素c 氧化酶活性显著降低，该酶对应呼吸链的哪一复合体？",
+    "options": [
+      "复合体 I",
+      "复合体 II",
+      "复合体 III",
+      "复合体 IV",
+      "ATP 合酶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s061",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "某患者因服用减肥药物出现高热、基础代谢率升高但 ATP 生成减少，药物作用靶点最可能是哪一复合体或蛋白？",
+    "options": [
+      "复合体 I",
+      "复合体 II",
+      "复合体 III",
+      "复合体 IV",
+      "ATP 合酶"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s062",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "棕色脂肪组织中产热作用的关键蛋白，通过耗散质子梯度产生热能的是",
+    "options": [
+      "苹果酸-天冬氨酸穿梭",
+      "α-磷酸甘油穿梭",
+      "解偶联蛋白-1（UCP1）",
+      "复合体 III",
+      "复合体 IV"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s063",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "心肌、肝脏等组织中将胞质NADH 携带还原当量进入线粒体的主要穿梭系统",
+    "options": [
+      "苹果酸-天冬氨酸穿梭",
+      "α-磷酸甘油穿梭",
+      "解偶联蛋白-1（UCP1）",
+      "复合体 III",
+      "复合体 IV"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s064",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "骨骼肌等组织中，将胞质NADH 还原当量以FADH₂形式送入呼吸链的穿梭系统",
+    "options": [
+      "苹果酸-天冬氨酸穿梭",
+      "α-磷酸甘油穿梭",
+      "解偶联蛋白-1（UCP1）",
+      "复合体 III",
+      "复合体 IV"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s065",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "呼吸链中，还原当量从CoQ 传递到细胞色素c 的复合体",
+    "options": [
+      "苹果酸-天冬氨酸穿梭",
+      "α-磷酸甘油穿梭",
+      "解偶联蛋白-1（UCP1）",
+      "复合体 III",
+      "复合体 IV"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s066",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "呼吸链终末复合体，将电子直接传递给O₂并泵出质子",
+    "options": [
+      "苹果酸-天冬氨酸穿梭",
+      "α-磷酸甘油穿梭",
+      "解偶联蛋白-1（UCP1）",
+      "复合体 III",
+      "复合体 IV"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s067",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "细胞色素传递电子是因为含有辅酶",
+    "options": [
+      "异咯嗪环",
+      "铁硫簇",
+      "泛醌结构",
+      "铁卟啉类",
+      "烟酰胺"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s068",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "NAD+传递氢是因为含有基团",
+    "options": [
+      "异咯嗪环",
+      "铁硫簇",
+      "泛醌结构",
+      "铁卟啉类",
+      "烟酰胺"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s069",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "CoQ 中传递氢是因为分子中含有",
+    "options": [
+      "异咯嗪环",
+      "铁硫簇",
+      "泛醌结构",
+      "铁卟啉类",
+      "烟酰胺"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s070",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "FAD 传递电子的功能部分是",
+    "options": [
+      "异咯嗪环",
+      "铁硫簇",
+      "泛醌结构",
+      "铁卟啉类",
+      "烟酰胺"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s071",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "氧化还原反应能否进行取决于",
+    "options": [
+      "P/O 比值",
+      "ADP/ATP",
+      "反应系统的吉布斯自由能变化（⊿G0´）",
+      "NAD+/NADH",
+      "NADP+/NADPH"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s072",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "调节氧化磷酸化的主要因素是",
+    "options": [
+      "P/O 比值",
+      "ADP/ATP",
+      "反应系统的吉布斯自由能变化（⊿G0´）",
+      "NAD+/NADH",
+      "NADP+/NADPH"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s073",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "物质氧化时，能判断ATP 是否产生的是",
+    "options": [
+      "P/O 比值",
+      "ADP/ATP",
+      "反应系统的吉布斯自由能变化（⊿G0´）",
+      "NAD+/NADH",
+      "NADP+/NADPH"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s074",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "氧化磷酸化解偶联剂是",
+    "options": [
+      "甲状腺素",
+      "鱼藤酮",
+      "CO",
+      "寡霉素",
+      "2,4-二硝基苯酚"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s075",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抑制ATP 合酶活性的是",
+    "options": [
+      "甲状腺素",
+      "鱼藤酮",
+      "CO",
+      "寡霉素",
+      "2,4-二硝基苯酚"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s076",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "能够与还原型细胞色素氧化酶结合，阻断呼吸链的是",
+    "options": [
+      "甲状腺素",
+      "鱼藤酮",
+      "CO",
+      "寡霉素",
+      "2,4-二硝基苯酚"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s077",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抑制NADH 氧化，但是不抑制FADH2 氧化的是",
+    "options": [
+      "甲状腺素",
+      "鱼藤酮",
+      "CO",
+      "寡霉素",
+      "2,4-二硝基苯酚"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s078",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于呼吸链中递电子体的是",
+    "options": [
+      "NADH",
+      "NADPH",
+      "细胞色素b",
+      "铁卟啉",
+      "细胞色素P"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s079",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于双电子传递体的是",
+    "options": [
+      "NADH",
+      "NADPH",
+      "细胞色素b",
+      "铁卟啉",
+      "细胞色素P"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-s080",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于呼吸链中递氢体的是",
+    "options": [
+      "NADH",
+      "NADPH",
+      "细胞色素b",
+      "铁卟啉",
+      "细胞色素P"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x001",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "呼吸链中氧化磷酸化的偶联部位存在于（ ）",
+    "options": [
+      "细胞色素 b 与细胞色素 c 之间",
+      "细胞色素 aa₃与氧之间",
+      "辅酶 Q 与细胞色素 b 之间",
+      "NADH 与辅酶 Q 之间",
+      "FAD 与辅酶 Q 之间"
+    ],
+    "answer": [
+      1,
+      2,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x002",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "呼吸链的组成中有（ ）",
+    "options": [
+      "辅酶 A",
+      "NAD⁺",
+      "FAD",
+      "细胞色素 aa₃",
+      "辅酶 Q"
+    ],
+    "answer": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x003",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "可直接把氢与电子传给 NADH 氧化呼吸链的酶是（ ）",
+    "options": [
+      "己糖激酶",
+      "琥珀酸脱氢酶",
+      "3-磷酸甘油醛脱氢酶",
+      "丙酮酸脱氢酶复合体",
+      "α-酮戊二酸脱氢酶复合体"
+    ],
+    "answer": [
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x004",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列哪种情况使氧化磷酸化加速（ ）",
+    "options": [
+      "ATP/ADP 升高",
+      "ATP/ADP 降低",
+      "NAD⁺/NADH 升高",
+      "乙酰 CoA/CoA 升高",
+      "甲状腺素升高"
+    ],
+    "answer": [
+      2,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x005",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "体内底物水平磷酸化反应有（ ）",
+    "options": [
+      "磷酸烯醇式丙酮酸 → 丙酮酸",
+      "草酰乙酸 → 磷酸烯醇式丙酮酸",
+      "α-酮戊二酸 → 琥珀酰 CoA",
+      "琥珀酰 CoA → 琥珀酸",
+      "6-磷酸果糖 → 1,6-二磷酸果糖"
+    ],
+    "answer": [
+      1,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x006",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "影响氧化磷酸化的因素有（ ）",
+    "options": [
+      "线粒体ADP 浓度增高",
+      "甲状腺激素增加",
+      "线粒体DNA 突变",
+      "ATP 合酶抑制",
+      "腺苷酸转位酶（ADP/ATP 转运体）受抑制"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x007",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "非线粒体的生物氧化特点是（ ）",
+    "options": [
+      "伴有磷酸化",
+      "参与药物、毒物及代谢物的生物转化",
+      "主要包括微粒体氧化体系和过氧化物酶体氧化体系",
+      "仅存在于肝脏中",
+      "可产生氧自由基"
+    ],
+    "answer": [
+      2,
+      3,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x008",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "关于加双氧酶的叙述正确的是（ ）",
+    "options": [
+      "除 Cytb 和 Cytc 外，其余细胞色素都参与加双氧酶催化的反应",
+      "加双氧酶催化氧分子中的 2 个氧原子加到底物中带双键的 2 个碳原子上",
+      "加双氧酶催化的反应需要 H₂O₂",
+      "加双氧酶反应产物中有水，而加单氧酶反应产物中无水",
+      "加双氧酶和加单氧酶的共同之处是反应都需要氧"
+    ],
+    "answer": [
+      2,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x009",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "含高能键的化合物是（ ）",
+    "options": [
+      "3-磷酸甘油醛",
+      "1,3-二磷酸甘油酸",
+      "磷酸肌酸",
+      "磷酸烯醇式丙酮酸",
+      "琥珀酰 CoA"
+    ],
+    "answer": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x010",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "苹果酸天冬氨酸穿梭作用可以（ ）",
+    "options": [
+      "生成 2.5 个 ATP",
+      "将线粒体外 NADH 所带的氢转运至线粒体内",
+      "苹果酸和草酰乙酸可自由穿过线粒体内膜",
+      "谷氨酸和天冬氨酸可自由穿过线粒体膜",
+      "生成 1.5 个 ATP"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x011",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列关于生物氧化特点正确的是（ ）",
+    "options": [
+      "能量是逐步释放的",
+      "在有水的环境中进行的",
+      "生物氧化可以发生在线粒体内",
+      "细胞色素 P₄₅₀ 也能参与生物氧化反应",
+      "生物氧化是机体生成 ATP 的主要来源方式"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x012",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列关于生物氧化呼吸链的描述正确的是（ ）",
+    "options": [
+      "组成呼吸链各个成分按E0值由小到大的顺序排列",
+      "呼吸链中递电子体同时也都是递氢体",
+      "电子传递过程中伴有 ADP 磷酸化",
+      "呼吸链中的递氢体可被某些毒物阻断",
+      "抑制呼吸链中细胞色素氧化酶，整个呼吸链电子传递将中断"
+    ],
+    "answer": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-05-x013",
+    "subject": "生物化学",
+    "chapter": "生物氧化",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列关于 ATP 正确的是（ ）",
+    "options": [
+      "是体内通用的直接供能物质",
+      "可将其高能磷酸键转移给肌酸",
+      "可作为间接供能物质",
+      "体内能量的存储和利用以 ATP 为中心",
+      "可将其高能键转给 UDP 生成 UTP"
+    ],
+    "answer": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "explain": ""
+  }
+]

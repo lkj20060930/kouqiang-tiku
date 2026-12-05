@@ -1,0 +1,606 @@
+[
+  {
+    "id": "immuno-16-s001",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "诱发同种异体急性移植排斥反应的最重要的靶抗原是（ ）",
+    "options": [
+      "超抗原",
+      "HLA抗原",
+      "Rh血型抗原",
+      "ABO血型抗原",
+      "组织特异性抗原"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s002",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "直接识别是指（ ）",
+    "options": [
+      "受者APC提呈供者抗原肽给受者TCR",
+      "受者APC提呈受者抗原肽给供者TCR",
+      "供者APC提呈受者抗原肽给供者TCR",
+      "供者APC提呈供者MHC分子给受者TCR",
+      "供者APC提呈供者抗原肽给供者TCR"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s003",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "根据移植物来源，通常（ ）肾存活率最高",
+    "options": [
+      "亲属供体肾",
+      "父母供体肾",
+      "非亲属供体肾",
+      "同卵双生同胞供体肾",
+      "异卵双生同胞供体肾"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s004",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列与移植排斥反应无关的是（ ）",
+    "options": [
+      "识别“自已”与“非已”",
+      "主要由T细胞介入",
+      "免疫应答",
+      "天然免疫不参与",
+      "存在免疫记忆"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s005",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "抗体参与移植排斥反应的机制不包括（ ）",
+    "options": [
+      "CDC",
+      "ADCC",
+      "调理作用",
+      "封闭移植物细胞上的脂蛋白受体",
+      "结合移植物抗原"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s006",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "移植免疫的直接识别（ ）",
+    "options": [
+      "其机制与TCR的交叉识别相关",
+      "主要激活 CD4+T 细胞",
+      "主要引起慢性排斥反应",
+      "受者APC提呈供者MHC抗原",
+      "需要经过抗原提呈"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s007",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "慢性排斥反应中，移植物的血管病变特点是（ ）",
+    "options": [
+      "血管内膜纤维化",
+      "血管肌层肥厚",
+      "血管壁玻璃样变性",
+      "血管壁坏死",
+      "以大量中性粒细胞浸润为主的血管炎"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s008",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "急性排斥反应的主要效应细胞不包括（ ）",
+    "options": [
+      "Th1",
+      "Th17",
+      "CTL",
+      "中性粒细胞",
+      "肥大细胞"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s009",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "移植供受者之间的组织配型，必须严格执行（ ）",
+    "options": [
+      "HLA交叉配型",
+      "HLA基因配型",
+      "红细胞血型抗原的检查",
+      "受者血清中预存抗体的检测",
+      "性别配对"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s010",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "环孢霉素A的作用机制是（ ）",
+    "options": [
+      "竞争性阻断CD28活化",
+      "抑制T细胞鸟嘌呤核苷酸的合成",
+      "清除T细胞",
+      "抑制IL-2的产生",
+      "抑制IL-2受体活化"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s011",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "为避免或减轻移植排斥反应，移植物的预处理应该（ ）",
+    "options": [
+      "清除过路白细胞",
+      "清除移植物中抗体",
+      "保持移植物的活性",
+      "抗生素处理",
+      "灭菌处理"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s012",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "以下不利于防治移植排斥反应的是（ ）",
+    "options": [
+      "组织配型",
+      "使用免疫抑制剂",
+      "诱导免疫耐受",
+      "增强患者免疫力",
+      "监测受者免疫功能"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s013",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "相对免疫抑制方案，免疫耐受的明显优势是（ ）",
+    "options": [
+      "特异性针对移植物抗原低应答或不应答，不影响其他免疫应答",
+      "成本较低",
+      "方案更成熟",
+      "机制更简单",
+      "操作更容易"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s014",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "同种反应性（ ）T细胞具有抑制移植排斥反应的作用",
+    "options": [
+      "Th1",
+      "Th17",
+      "Treg",
+      "CTL",
+      "Th2"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s015",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "移植物抗原不包括（ ）",
+    "options": [
+      "MHC抗原",
+      "mH抗原",
+      "ABO血型抗原",
+      "甲胎蛋白",
+      "激素"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-j016",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "移植排斥反应的损伤机制以细胞免疫为主，抗体和补体也参与作用。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-j017",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "移植排斥反应不存在免疫记忆。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-j018",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "骨髓移植时主要发生移植物抗宿主反应。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-j019",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "同种反应性T细胞对移植物抗原的识别机制是间接识别。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-j020",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "组织器官移植分为自体移植、同系移植、同种异型移植和异种移植，都会发生移植排斥反应。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-j021",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "为防止移植排斥反应并延长移植物存活时间，首要考虑的措施是应用免疫抑制剂或诱导免疫耐受。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-j022",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "反复输血的个体进行实体器官移植时易发生的现象是急性排斥反应。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s023",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "慢性排斥反应在",
+    "options": [
+      "移植后24小时发生",
+      "移植后数天至数月内发生",
+      "移植后数月至数年发生",
+      "毛细血管血栓形成",
+      "小血管壁增厚，管腔狭窄"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s024",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "急性排斥反应在",
+    "options": [
+      "移植后24小时发生",
+      "移植后数天至数月内发生",
+      "移植后数月至数年发生",
+      "毛细血管血栓形成",
+      "小血管壁增厚，管腔狭窄"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s025",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "慢性排斥反应的病理改变",
+    "options": [
+      "移植后24小时发生",
+      "移植后数天至数月内发生",
+      "移植后数月至数年发生",
+      "毛细血管血栓形成",
+      "小血管壁增厚，管腔狭窄"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s026",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "超急性排斥反应在",
+    "options": [
+      "移植后24小时发生",
+      "移植后数天至数月内发生",
+      "移植后数月至数年发生",
+      "毛细血管血栓形成",
+      "小血管壁增厚，管腔狭窄"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s027",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "引起晚期移植物功能丧失最常见的原因是",
+    "options": [
+      "急性排斥反应",
+      "慢性排斥反应",
+      "缺血再灌注损伤",
+      "感染",
+      "门静脉血栓"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s028",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "器官移植早期常见的严重并发症是",
+    "options": [
+      "急性排斥反应",
+      "慢性排斥反应",
+      "缺血再灌注损伤",
+      "感染",
+      "门静脉血栓"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s029",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "猪心可作为心脏移植的来源，属于",
+    "options": [
+      "自体移植",
+      "同系移植",
+      "同种（异体）移植",
+      "异种移植",
+      "人造器官移植"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s030",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在中华骨髓库中寻找HLA配型完全一致的骨髓提供者，属于",
+    "options": [
+      "自体移植",
+      "同系移植",
+      "同种（异体）移植",
+      "异种移植",
+      "人造器官移植"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s031",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "同卵双生的兄弟间进行的肾脏移植，属于",
+    "options": [
+      "自体移植",
+      "同系移植",
+      "同种（异体）移植",
+      "异种移植",
+      "人造器官移植"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s032",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "介导移植物抗宿主反应的主要细胞",
+    "options": [
+      "受者的树突状细胞",
+      "受者的T细胞",
+      "受者的B细胞",
+      "供者的T细胞",
+      "供者的树突状细胞"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s033",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "急性器官移植排斥反应的主要效应细胞",
+    "options": [
+      "受者的树突状细胞",
+      "受者的T细胞",
+      "受者的B细胞",
+      "供者的T细胞",
+      "供者的树突状细胞"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-16-s034",
+    "subject": "医学免疫学",
+    "chapter": "移植免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "过客白细胞",
+    "options": [
+      "受者的树突状细胞",
+      "受者的T细胞",
+      "受者的B细胞",
+      "供者的T细胞",
+      "供者的树突状细胞"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  }
+]

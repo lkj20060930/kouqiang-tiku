@@ -1,0 +1,512 @@
+[
+  {
+    "id": "immuno-11-s001",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "黏膜免疫系统的主要功能包括（ ）",
+    "options": [
+      "分泌和释放细胞因子",
+      "维持黏膜微生态平衡",
+      "进行气体交换",
+      "提供物理屏障",
+      "调节肠神经系统的功能"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s002",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "不属于黏膜免疫系统组成的是（ ）",
+    "options": [
+      "黏膜假复层纤毛柱状上皮组织",
+      "黏液",
+      "眼结膜和泪腺",
+      "淋巴滤泡",
+      "肺泡组织"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s003",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "属于肠相关淋巴组织的是（ ）",
+    "options": [
+      "胸腺",
+      "泪腺",
+      "阑尾",
+      "肾上腺",
+      "分泌期的乳腺"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s004",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "防御素是（ ）",
+    "options": [
+      "阳离子大蛋白",
+      "阴离子大蛋白",
+      "阳离子小分子肽",
+      "阴离子小分子肽",
+      "不带电荷小分子肽"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s005",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "不属于韦氏环的是（ ）",
+    "options": [
+      "腺样体（即咽扁桃体）",
+      "咽鼓管扁桃体",
+      "腭扁桃体",
+      "舌扁桃体",
+      "颈浅淋巴结"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s006",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "派尔集合淋巴结（ ）",
+    "options": [
+      "在出生后形成",
+      "数以千计遍布于小肠",
+      "肉眼不可见",
+      "经淋巴管与肠系膜淋巴结相连",
+      "主要含B淋巴细胞，其他细胞少见"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s007",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "被称为黏膜免疫应答诱导部位的是（ ）",
+    "options": [
+      "扁桃体、阑尾、肠系膜淋巴结",
+      "腭扁桃体、腺样体、舌扁桃体",
+      "派尔集合淋巴结、扁桃体、阑尾",
+      "派尔集合淋巴结、独立淋巴滤泡、肠系膜淋巴结",
+      "派尔集合淋巴结、独立淋巴滤泡、阑尾"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s008",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "肠道共生菌群（ ）",
+    "options": [
+      "调控黏膜免疫细胞的分化",
+      "诱导黏膜免疫系统产生强烈的免疫应答",
+      "诱导产生黏膜上皮组织的炎症反应",
+      "与许多致病菌协同作用入侵黏膜上皮组织",
+      "被清除后更有利于机体摄取营养物质"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s009",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "FcRn（ ）",
+    "options": [
+      "在成人中表达高于新生儿",
+      "是一种参与肠细胞介导转吞作用的受体",
+      "协助肠细胞将IgA从细胞基底侧向黏膜侧单向转运",
+      "协助肠细胞将IgA从细胞黏膜侧向基底侧单向转运",
+      "协助肠细胞将IgM从细胞黏膜侧向基底侧单向转运"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s010",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "多聚Ig受体（pIgR）可以从细胞基底面向黏膜面单向运输（ ）",
+    "options": [
+      "聚合体形式的IgA（pIgA）和IgM（pIgM）",
+      "IgA",
+      "IgM",
+      "IgG",
+      "IgD和IgA"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s011",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "以下哪项描述不符合M细胞的特征（ ）",
+    "options": [
+      "表面结构不规则，存在大量的微绒毛",
+      "在肠道上皮层均匀分布",
+      "能够有效地识别并摄取肠道中的抗原",
+      "具有“胞吞转运”功能",
+      "是细菌入侵肠道的一个重要入口"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s012",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "位于黏膜固有层的细胞是（ ）",
+    "options": [
+      "M细胞",
+      "肠细胞",
+      "ILC",
+      "IEL",
+      "杯状细胞"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s013",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "黏膜固有层效应T细胞（ ）",
+    "options": [
+      "CD4+/CD8+ T细胞的比例约3:1",
+      "主要是Th2细胞",
+      "仅针对病原菌产生应答",
+      "仅针对食物和肠道共生菌群产生应答",
+      "在稳态下较少分泌细胞因子"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s014",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "黏膜调节T细胞（ ）",
+    "options": [
+      "主要穿插分布在上皮细胞间",
+      "具有抗原特异性",
+      "不表达Foxp3",
+      "只在致病菌感染黏膜情况下出现",
+      "可以诱导肠道的炎症反应"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s015",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "LTi细胞最特别的功能是（ ）",
+    "options": [
+      "抵御肠道蠕虫感染",
+      "抵御病毒感染",
+      "促进肠道上皮修复",
+      "促进簇细胞和杯状细胞分化",
+      "诱导淋巴组织形成"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s016",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "以下关于肠道树突状细胞（DC）的表述有误的是（ ）",
+    "options": [
+      "肠道DC存在不同的功能亚群",
+      "肠道CD103+ DC通过分泌TGF-β及维甲酸（RA）诱导免疫耐受",
+      "肠道DC主要来源于骨髓补充",
+      "肠道DC主要在黏膜固有层诱导针对各种抗原的适应性免疫应答",
+      "肠道DC能够诱导T细胞表达CCR9和α4β7等分子"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s017",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "口服耐受是免疫系统中的一种自身耐受机制，对于防止哪种状况的发生至关重要（ ）",
+    "options": [
+      "免疫应答过度",
+      "免疫应答不足",
+      "自身免疫疾病",
+      "炎症反应",
+      "细菌感染"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s018",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "炎症性肠病的免疫学机制中，下列哪项描述最符合肠道黏膜屏障的变化（ ）",
+    "options": [
+      "肠道黏膜屏障增强，不容易受到损害",
+      "肠道黏膜屏障增生，导致炎症性反应",
+      "肠道黏膜屏障的变化与炎症性肠病无关",
+      "肠道黏膜屏障的变化只与化学因素有关",
+      "肠道黏膜屏障减弱，易受损害"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s019",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在肠道黏膜免疫系统中，下列哪种免疫球蛋白在黏膜表面起到保护作用（ ）",
+    "options": [
+      "IgM",
+      "IgD",
+      "IgG",
+      "IgA",
+      "IgE"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-s020",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪种细胞在生殖系统免疫应答中起着调节作用（ ）",
+    "options": [
+      "CD8+ T细胞",
+      "Th1细胞",
+      "Th2细胞",
+      "Treg细胞",
+      "B细胞"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j021",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "黏膜免疫系统的主要功能是清除入侵机体的病原微生物并维持局部组织稳态。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j022",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "防御素是肠道上皮产生的一种阴离子化学小分子。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j023",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "独立淋巴滤泡和派尔集合淋巴结均主要在胚胎期形成。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j024",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "派尔集合淋巴结与机体各处的淋巴结结构一致，均包含输入淋巴管和输出淋巴管。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j025",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "肠道共生菌群与Treg和Th17等T细胞亚群的分化密切相关。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j026",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "IgM是黏膜免疫系统中占主导地位的免疫球蛋白。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j027",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "M 细胞是黏膜免疫系统中一类特化的淋巴细胞。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j028",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "黏膜调节 T 细胞是介导口服耐受的关键效应细胞。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j029",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "黏膜DC通过分泌TGF-β诱导黏膜免疫耐受。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-11-j030",
+    "subject": "医学免疫学",
+    "chapter": "黏膜免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "B细胞介导的体液免疫应答异常是导致炎症性肠病发生的主要免疫学机制。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  }
+]
