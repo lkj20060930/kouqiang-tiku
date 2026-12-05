@@ -1,0 +1,783 @@
+[
+  {
+    "id": "immuno-09-s001",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪一种机制与抗体多样性无关（ ）",
+    "options": [
+      "重链和轻链间的组装",
+      "连接造成的多样性",
+      "抗体亲和力成熟",
+      "组合造成的多样性",
+      "体细胞高频突变造成的多样性"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s002",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "介导Th细胞与B细胞之间相互作用的最重要的分子是（ ）",
+    "options": [
+      "CD80/CD28",
+      "CD40/CD40L",
+      "CD3/TCR",
+      "BCR/CD79",
+      "MHC II/CD4"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s003",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下面哪一种抗体在黏膜免疫中发挥最重要的作用（ ）",
+    "options": [
+      "IgM",
+      "IgG",
+      "IgE",
+      "IgD",
+      "sIgA"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s004",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下面哪一种抗体可以通过胎盘（ ）",
+    "options": [
+      "IgA",
+      "IgM",
+      "IgE",
+      "IgG",
+      "lgD4"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s005",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于TD-Ag诱导的体液免疫应答，以下不属于这个过程的事件是（ ）",
+    "options": [
+      "BCR受体交联",
+      "重链类型转化",
+      "亲和力成熟",
+      "Th细胞和B细胞间的相互作用",
+      "以上都不是"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s006",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下面在人体血清中含量最高的抗体是（ ）",
+    "options": [
+      "IgE",
+      "IgG",
+      "IgA",
+      "IgM",
+      "IgD"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s007",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "新生儿通过自然被动免疫可从母体获得的免疫球蛋白为（ ）",
+    "options": [
+      "lgM和lgE",
+      "IgG和IgD",
+      "IgG和IgE",
+      "lgM和lgG",
+      "lgG和slgA"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s008",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "再次免疫应答产生的主要抗体是（ ）",
+    "options": [
+      "IgA",
+      "IgG",
+      "IgM",
+      "IgD",
+      "IgE"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s009",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列不是再次应答抗体产生的特点的是（ ）",
+    "options": [
+      "潜伏期短",
+      "抗体滴度高",
+      "抗体维持时间长",
+      "诱发再次应答所需抗原剂量大",
+      "再次应答主要产生高亲和力的抗体"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s010",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "抗体C区的功能不包括（ ）",
+    "options": [
+      "激活补体",
+      "调理作用",
+      "抗体依赖的细胞吞噬效应",
+      "介导I型超敏反应",
+      "中和毒素"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s011",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "对B细胞活化共受体描述错误的是（ ）",
+    "options": [
+      "是由CD19与CD21、CD81 以非共价键形式组成的复合物",
+      "信号由CD19传向胞内可加强BCR复合物传导的信号",
+      "CD21 自身不传递信号",
+      "CD21 不能转导信号，但可与C3d结合",
+      "CD21可与C3d结合，并转导信号"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s012",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "促进体液免疫的细胞因子是（ ）",
+    "options": [
+      "TNF、IL-2",
+      "IL-12、IL-4",
+      "IL-5、IL-4",
+      "IL-1、IL-12",
+      "IL-2、IFN-γ"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-j013",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "TI抗原刺激可诱导产生记忆性B细胞。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-j014",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "B细胞识别特异性抗原具有MHC限制性。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-j015",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "B细胞活化与T细胞不同，只需要抗原信号。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-j016",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "生发中心暗区（dark zone）是B细胞与FDC、Tfh细胞相互作用的区域。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-j017",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "当机体再次与同一抗原相遇时，记忆性B细胞可迅速活化，产生大量抗原特异性抗体。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-j018",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "多克隆抗体的特点是不易发生交叉反应。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s019",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "2020年新冠肺炎在全世界范围内大流行，除了病毒核酸检测，血清学检测也是重要的筛查诊断方法，请问哪类新冠病毒特异性抗体阳性表很可能正处于病毒感染的过程中",
+    "options": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s020",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "如果在新冠肺炎康复者的呼吸黏液中检测到了新冠病毒特异性抗体，该抗体最有可能是",
+    "options": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s021",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "临床上发现，新生儿相比儿童，不易患感染性疾病，因为新生儿可以从母体获得天然被动免疫，请问新生儿从母体获得的免疫球蛋白主要是",
+    "options": [
+      "IgM和IgE",
+      "IgG和IgD",
+      "IgG和IgE",
+      "IgM和IgG",
+      "IgG和sIgA"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s022",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "小明是过敏体质患者，每年春天都会发生过敏性鼻炎，其血清中水平比常人升高数倍的抗体是",
+    "options": [
+      "IgA",
+      "IgD",
+      "IgG",
+      "IgE",
+      "IgM"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s023",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "A和B是同卵双生双胞胎，A患过SARS，血清中含有SARS抗体，如果将A的血清γ球蛋白注射到B体内，B将被动获得针对SARS的免疫力，同时还能诱导B产生抗抗体，该抗抗体所针对的特异性抗原主要是",
+    "options": [
+      "同种型抗原",
+      "同种异型抗原",
+      "异种抗原",
+      "移植抗原",
+      "独特型抗原"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s024",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "2020年12月9日，阿联酋卫生部表示，中国国药集团生产的新冠疫苗的有效率为86%，中和抗体血清转化率为99%，该中和抗体属于哪类抗体",
+    "options": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s025",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抗原刺激机体后，最先产生的免疫球蛋白是",
+    "options": [
+      "IgM",
+      "IgG",
+      "IgE",
+      "sIgA",
+      "mIgD"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s026",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "能通过胎盘的免疫球蛋白是",
+    "options": [
+      "IgM",
+      "IgG",
+      "IgE",
+      "sIgA",
+      "mIgD"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s027",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "介导Ⅰ型超敏反应的免疫球蛋白是",
+    "options": [
+      "IgM",
+      "IgG",
+      "IgE",
+      "sIgA",
+      "mIgD"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s028",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "B细胞分化发育成熟的标志是",
+    "options": [
+      "IgM",
+      "IgG",
+      "IgE",
+      "sIgA",
+      "mIgD"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s029",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在黏膜局部免疫中，发挥重要作用的免疫球蛋白是",
+    "options": [
+      "IgM",
+      "IgG",
+      "IgE",
+      "sIgA",
+      "mIgD"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s030",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "乙肝预防疫苗诱导的保护性抗体是",
+    "options": [
+      "IgA",
+      "IgM",
+      "IgG",
+      "IgE",
+      "IgD"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s031",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "介导过敏性鼻炎的主要抗体是",
+    "options": [
+      "IgA",
+      "IgM",
+      "IgG",
+      "IgE",
+      "IgD"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s032",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "天然状态下负责肠道免疫保护的抗体是",
+    "options": [
+      "IgA",
+      "IgM",
+      "IgG",
+      "IgE",
+      "IgD"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s033",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "感染后最早出现的抗体是",
+    "options": [
+      "IgA",
+      "IgM",
+      "IgG",
+      "IgE",
+      "IgD"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s034",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "B细胞初次免疫应答产生的抗体主要是(   )",
+    "options": [
+      "IgA",
+      "IgD",
+      "IgG",
+      "IgM",
+      "IgE"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s035",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "B细胞再次免疫应答产生的抗体主要是(   )",
+    "options": [
+      "IgA",
+      "IgD",
+      "IgG",
+      "IgM",
+      "IgE"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s036",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "参与B细胞活化第一信号的辅助受体是(   )",
+    "options": [
+      "CD5",
+      "CD19",
+      "CD20",
+      "CD40",
+      "CD79a/CD79b"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s037",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "B细胞表面的协同刺激分子是(   )",
+    "options": [
+      "CD5",
+      "CD19",
+      "CD20",
+      "CD40",
+      "CD79a/CD79b"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s038",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "BCR复合物的组成成分是(   )",
+    "options": [
+      "CD5",
+      "CD19",
+      "CD20",
+      "CD40",
+      "CD79a/CD79b"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s039",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "能诱导机体产生记忆细胞的是(   )",
+    "options": [
+      "佐剂",
+      "LPS",
+      "肺炎球菌脂多糖",
+      "白喉毒素",
+      "青霉素"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s040",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "能诱导B2细胞应答的是(   )",
+    "options": [
+      "佐剂",
+      "LPS",
+      "肺炎球菌脂多糖",
+      "白喉毒素",
+      "青霉素"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s041",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "能与B细胞上的丝裂原受体结合的是(   )",
+    "options": [
+      "佐剂",
+      "LPS",
+      "肺炎球菌脂多糖",
+      "白喉毒素",
+      "青霉素"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s042",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "能诱导体细胞高频突变的是(   )",
+    "options": [
+      "佐剂",
+      "LPS",
+      "肺炎球菌脂多糖",
+      "白喉毒素",
+      "青霉素"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-09-s043",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞和抗体介导的体液免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "不能单独刺激机体产生抗体的是(   )",
+    "options": [
+      "佐剂",
+      "LPS",
+      "肺炎球菌脂多糖",
+      "白喉毒素",
+      "青霉素"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  }
+]

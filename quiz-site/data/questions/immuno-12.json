@@ -1,0 +1,523 @@
+[
+  {
+    "id": "immuno-12-s001",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "机体抗胞外菌免疫主要依赖于（ ）",
+    "options": [
+      "细胞免疫",
+      "体液免疫",
+      "天然免疫",
+      "获得性免疫",
+      "巨噬细胞"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s002",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "对巨噬细胞的高度活化最终导致肉芽肿的形成发挥关键作用的细胞因子是（ ）",
+    "options": [
+      "IL-2",
+      "IL-5",
+      "IL-10",
+      "TNF-α",
+      "IFN-γ"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s003",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在抗胞内菌免疫中，活化的NK细胞通过分泌（ ）促进巨噬细胞活化、间接促进Th1细胞分化",
+    "options": [
+      "IFN-γ",
+      "IL-2",
+      "IL-4",
+      "IL-10",
+      "TNF-α"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s004",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在机体抗病毒免疫中发挥重要作用的细胞因子是（ ）",
+    "options": [
+      "CSF",
+      "TNF",
+      "IFN",
+      "IL",
+      "GF"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s005",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "机体抗原生动物寄生虫免疫的关键Th细胞类型是（ ）",
+    "options": [
+      "Th1",
+      "Treg",
+      "Tfh",
+      "Th2",
+      "Th17"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s006",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "寄生虫逃避T细胞杀伤的策略不包括（ ）",
+    "options": [
+      "促进IL-10产生来抑制Th1应答",
+      "降低IL-12与IFN-γ的产生来抑制Th1应答",
+      "分泌可诱导T细胞低反应或耐受的蛋白",
+      "干预DC的成熟和巨噬细胞的活化",
+      "阻止呼吸爆发"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s007",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "卡氏肺孢菌属于（ ）类型的病原体",
+    "options": [
+      "胞内菌",
+      "病毒",
+      "胞外菌",
+      "真菌",
+      "蠕虫"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s008",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "机体抗蠕虫寄生虫免疫的关键Th细胞类型是（ ）",
+    "options": [
+      "Th1",
+      "Treg",
+      "Tfh",
+      "Th2",
+      "Th17"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s009",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "机体抗蠕虫Th2应答涉及的抗体类别是（ ）",
+    "options": [
+      "IgA",
+      "IgD",
+      "IgE",
+      "IgG",
+      "IgM"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s010",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "内毒素性休克的主要原因是（ ）",
+    "options": [
+      "革兰氏阴性菌导致的严重炎症反应",
+      "革兰氏阴性菌引起的T细胞活化",
+      "革兰氏阴性菌导致补体的活化",
+      "抗革兰氏阴性菌抗体的产生",
+      "巨噬细胞的过度活化"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-j011",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "幽门螺旋杆菌感染可能导致胃溃疡。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-j012",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "易患破坏性麻风病的患者的优势应答是Th1应答。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-j013",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "与鼻咽癌发病有关的病原体是EBV。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-j014",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "在机体抗胞内菌免疫防御应答中，抗体基本不起作用。（  ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-j015",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "Th2应答优势的个体对原生动物寄生虫感染是高度易感的。（  ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s016",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抗原生动物寄生虫免疫的关键Th细胞是",
+    "options": [
+      "Th1细胞",
+      "Th2细胞",
+      "NK细胞",
+      "CTL",
+      "中性粒细胞"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s017",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "机体抗胞内菌早期感染的细胞主要是",
+    "options": [
+      "Th1细胞",
+      "Th2细胞",
+      "NK细胞",
+      "CTL",
+      "中性粒细胞"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s018",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "机体抗病毒免疫的关键细胞是",
+    "options": [
+      "Th1细胞",
+      "Th2细胞",
+      "NK细胞",
+      "CTL",
+      "中性粒细胞"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s019",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "重要的抗病毒早期感染的细胞主要是",
+    "options": [
+      "Th1细胞",
+      "Th2细胞",
+      "NK细胞",
+      "CTL",
+      "中性粒细胞"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s020",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抗蠕虫寄生虫免疫的关键Th细胞是",
+    "options": [
+      "Th1细胞",
+      "Th2细胞",
+      "NK细胞",
+      "CTL",
+      "中性粒细胞"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s021",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "肉芽肿的外层细胞主要是",
+    "options": [
+      "Th1细胞",
+      "Th2细胞",
+      "NK细胞",
+      "CTL",
+      "中性粒细胞"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s022",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抗胞内菌适应性免疫中，Th1细胞分泌何种细胞因子辅助巨噬细胞活化",
+    "options": [
+      "IgE",
+      "防御素",
+      "IFN-γ",
+      "IL-4",
+      "IL-10"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s023",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在胞内菌感染早期，中性粒细胞分泌何种物质破坏尚未进入宿主细胞的胞内菌",
+    "options": [
+      "IgE",
+      "防御素",
+      "IFN-γ",
+      "IL-4",
+      "IL-10"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s024",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "参与抗蠕虫寄生虫免疫的抗体主要是",
+    "options": [
+      "IgE",
+      "防御素",
+      "IFN-γ",
+      "IL-4",
+      "IL-10"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s025",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "具有独特的抗原生动物寄生虫效应的细胞因子是",
+    "options": [
+      "IgE",
+      "防御素",
+      "IFN-γ",
+      "IL-4",
+      "IL-10"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s026",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抗蠕虫寄生虫免疫的关键细胞因子包括",
+    "options": [
+      "IgE",
+      "防御素",
+      "IFN-γ",
+      "IL-4",
+      "IL-10"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s027",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抗胞外菌免疫主要依赖于",
+    "options": [
+      "细胞免疫",
+      "体液免疫",
+      "天然免疫",
+      "补体",
+      "巨噬细胞"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s028",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抗胞内菌免疫主要依赖于",
+    "options": [
+      "细胞免疫",
+      "体液免疫",
+      "天然免疫",
+      "补体",
+      "巨噬细胞"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-12-s029",
+    "subject": "医学免疫学",
+    "chapter": "感染免疫",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抗病毒免疫主要依赖于",
+    "options": [
+      "细胞免疫",
+      "体液免疫",
+      "天然免疫",
+      "补体",
+      "巨噬细胞"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  }
+]

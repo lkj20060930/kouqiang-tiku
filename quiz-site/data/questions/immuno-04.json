@@ -1,0 +1,504 @@
+[
+  {
+    "id": "immuno-04-s001",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "下列属于同种异型抗原的是（ ）",
+    "options": [
+      "LPS",
+      "细菌荚膜多糖",
+      "dsDNA",
+      "ABO",
+      "明胶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s002",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "与肿瘤密切相关的抗原是（ ）",
+    "options": [
+      "LPS",
+      "异嗜性抗原",
+      "ABO",
+      "新生抗原",
+      "荚膜多糖"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s003",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "关于半抗原-载体效应的叙述，下列正确的是（ ）",
+    "options": [
+      "半抗原激活Tfh细胞",
+      "载体的主要功能是活化B细胞",
+      "须与蛋白质载体偶联才可诱导抗体产生",
+      "LPS同时含有半抗原和载体所以免疫原性很强",
+      "载体发挥的是佐剂效应"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s004",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "SLE患者外周血高水平自身抗体主要识别的抗原包括（ ）",
+    "options": [
+      "LPS",
+      "dsDNA",
+      "TCR",
+      "IL-6",
+      "ABO"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s005",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "人类的ABO血型抗原是（ ）",
+    "options": [
+      "TI-2 Ag",
+      "新生抗原",
+      "异嗜性抗原",
+      "核酸抗原",
+      "糖肽抗原"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s006",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "以下对TD- Ag描述错误的是（ ）",
+    "options": [
+      "诱生抗体时必须依赖Th细胞的辅助",
+      "是T细胞依赖性抗原",
+      "不包括LPS",
+      "非特异性激活多克隆B细胞增殖和低亲和力抗体产生",
+      "结构复杂，含多种表位"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s007",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "含高密度重复B细胞表位的抗原是（ ）",
+    "options": [
+      "TI-2 Ag",
+      "自身抗原",
+      "同种异型抗原",
+      "半抗原",
+      "新生抗原"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s008",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "Forssman抗原又称（ ）",
+    "options": [
+      "自身抗原",
+      "异嗜性抗原",
+      "新生抗原",
+      "肿瘤抗原",
+      "半抗原"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s009",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "可诱导机体发生超敏反应的抗原是（ ）",
+    "options": [
+      "自身抗原",
+      "新生抗原",
+      "肿瘤抗原",
+      "变应原",
+      "耐受原"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s010",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": null,
+    "stem": "反复注射导致血清病的抗原是（ ）",
+    "options": [
+      "异嗜性抗原",
+      "异种抗原",
+      "同种异型抗原",
+      "自身抗原",
+      "核酸抗原"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-j011",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "11 ．抗原表位是抗原决定基。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-j012",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "半抗原既有免疫原性又有免疫反应性。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-j013",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "T细胞表位既可以是线性表位也可以是构象表位。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-j014",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "交叉抗原具有共同抗原表位。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-j015",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "15 肺炎链球菌荚膜多糖是TD Ag。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s016",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "2020年新冠肺炎在全世界范围内大流行，回输康复患者的血浆成为治疗重型患者的手段之一，但是多次输入可能导致血清病，其原因是血浆中主要含有以下哪种抗原",
+    "options": [
+      "异嗜性抗原",
+      "异种抗原",
+      "同种异型抗原",
+      "自身抗原",
+      "独特型抗原"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s017",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "一男孩因外伤损伤左眼球，手术后不久左眼球出现红肿热痛等炎症反应症状，该眼球局部的炎症反应针对的抗原属于",
+    "options": [
+      "自身抗原",
+      "异嗜性抗原",
+      "同种异型抗原",
+      "独特型抗原",
+      "异种抗原"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s018",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，女，35岁，无肾病病史，突发肾小球肾炎，检查发现患者急性感染溶血性链球菌，已能检测出抗体。推测该患者肾小球肾炎的发病机制为",
+    "options": [
+      "溶血性链球菌直接感染肾脏所致",
+      "细菌中的超抗原诱发炎症反应所致",
+      "链球菌感染所产生抗体与具有共同抗原的肾组织发生交叉反应",
+      "抗双链DNA抗体沉积于肾小球",
+      "特发性自身免疫病"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s019",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "2020年新冠肺炎在全世界范围内大流行，新冠病毒的主要抗原为S蛋白，S蛋白对人体来说属于以下哪种抗原",
+    "options": [
+      "异嗜性抗原",
+      "异种抗原",
+      "同种异型抗原",
+      "自身抗原",
+      "独特型抗原"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s020",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "对乙酰氨基苯乙醚是",
+    "options": [
+      "异嗜性抗原",
+      "同种异型抗原",
+      "自身抗原",
+      "肿瘤相关抗原",
+      "半抗原"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s021",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "人白细胞抗原是",
+    "options": [
+      "异嗜性抗原",
+      "同种异型抗原",
+      "自身抗原",
+      "肿瘤相关抗原",
+      "半抗原"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s022",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "癌胚抗原是",
+    "options": [
+      "异嗜性抗原",
+      "同种异型抗原",
+      "自身抗原",
+      "肿瘤相关抗原",
+      "半抗原"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s023",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "眼葡萄膜色素是",
+    "options": [
+      "异嗜性抗原",
+      "同种异型抗原",
+      "自身抗原",
+      "肿瘤相关抗原",
+      "半抗原"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s024",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "Forssman抗原是",
+    "options": [
+      "异嗜性抗原",
+      "同种异型抗原",
+      "自身抗原",
+      "肿瘤相关抗原",
+      "半抗原"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s025",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "导致系统性红斑狼疮的抗原属于",
+    "options": [
+      "自身抗原",
+      "异种抗原",
+      "半抗原",
+      "超抗原",
+      "交叉抗原"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s026",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "导致青霉素过敏性休克的抗原属于",
+    "options": [
+      "自身抗原",
+      "异种抗原",
+      "半抗原",
+      "超抗原",
+      "交叉抗原"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s027",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "牛痘疫苗接种可预防天花，牛痘疫苗拥有天花病毒的",
+    "options": [
+      "自身抗原",
+      "异种抗原",
+      "半抗原",
+      "超抗原",
+      "交叉抗原"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-04-s028",
+    "subject": "医学免疫学",
+    "chapter": "抗原",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "使用马来源的白喉抗毒素血清后引起血清过敏性休克的抗原属于",
+    "options": [
+      "自身抗原",
+      "异种抗原",
+      "半抗原",
+      "超抗原",
+      "交叉抗原"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  }
+]

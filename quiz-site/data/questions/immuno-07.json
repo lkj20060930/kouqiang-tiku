@@ -1,0 +1,1049 @@
+[
+  {
+    "id": "immuno-07-s001",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪项不是T细胞的主要功能（ ）",
+    "options": [
+      "细胞毒性作用",
+      "抗体产生",
+      "细胞因子分泌",
+      "辅助B细胞活化",
+      "免疫调节"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s002",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "T细胞识别抗原的主要分子是（ ）",
+    "options": [
+      "MHC-I类分子",
+      "MHC-II类分子",
+      "TCR",
+      "CD8分子",
+      "CD4分子"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s003",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "CD4+ T细胞主要识别哪种MHC分子上的抗原（ ）",
+    "options": [
+      "MHC-I类分子",
+      "MHC-II类分子",
+      "MHC-III类分子",
+      "MHC-IV类分子",
+      "均能识别"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s004",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于Th1 细胞和Th2细胞的描述，错误的是（ ）",
+    "options": [
+      "Th1细胞主要分泌IFN-γ",
+      "Th2细胞主要分泌IL-4",
+      "Th1 细胞参与细胞免疫",
+      "Th2细胞参与体液免疫",
+      "Th1 细胞和Th2细胞是互不干扰的两个独立细胞群"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s005",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪种疾病与Th1 细胞反应过强有关（ ）",
+    "options": [
+      "类风湿性关节炎",
+      "过敏性哮喘",
+      "过敏性皮炎",
+      "荨麻疹",
+      "I型超敏反应"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s006",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "T细胞活化的第二信号来自（ ）",
+    "options": [
+      "TCR与抗原-MHC复合物的结合",
+      "CD4或CD8与MHC分子的结合",
+      "B7与CD28的结合",
+      "抗原呈递细胞分泌的细胞因子",
+      "靶细胞表达的凋亡相关分子"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s007",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪项不是T细胞介导的细胞毒性作用（ ）",
+    "options": [
+      "穿孔素",
+      "死亡受体途径",
+      "抗体依赖的细胞毒性作用",
+      "表达FasL",
+      "颗粒酶"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s008",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列关于T细胞亚群的描述，正确的是（ ）",
+    "options": [
+      "CD4+ T细胞均为辅助性T细胞",
+      "CD8+ T细胞均为细胞毒性T细胞",
+      "Th17细胞主要分泌IFN-γ",
+      "Treg细胞能够抑制T细胞应答",
+      "记忆性T细胞不具有增殖能力"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s009",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于T细胞抗原识别的描述，错误的是（ ）",
+    "options": [
+      "T细胞通过TCR直接识别游离的抗原分子",
+      "T细胞对抗原的识别具有MHC限制性",
+      "TCR识别的是抗原与MHC分子结合后形成的复合物",
+      "MHC分子在抗原呈递过程中起到关键作用",
+      "TCR与抗原-MHC复合物的结合是T细胞活化的第一信号"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s010",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列关于T细胞介导的免疫应答的描述，正确的是（ ）",
+    "options": [
+      "T细胞介导的免疫应答均为细胞免疫",
+      "T细胞不参与体液免疫应答",
+      "T细胞活化后可分泌抗体",
+      "T细胞可通过分泌细胞因子参与免疫调节",
+      "T细胞对初次接触的抗原应答迅速而强烈"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s011",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪种细胞因子主要由Th1细胞分泌，并参与细胞免疫（ ）",
+    "options": [
+      "IL-4",
+      "IL-10",
+      "IFN-γ",
+      "TGF-β",
+      "IL-17"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s012",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列关于Th17细胞的描述，正确的是（ ）",
+    "options": [
+      "主要分泌IFN-γ",
+      "参与体液免疫应答",
+      "在自身免疫性疾病中通常不发挥作用",
+      "主要分泌IL-10",
+      "主要分泌IL-17"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s013",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪项关于T细胞与B细胞相互作用的描述是错误的（ ）",
+    "options": [
+      "Th细胞通过分泌细胞因子辅助B细胞活化",
+      "CD40L是T细胞表面与B细胞相互作用的重要分子",
+      "B细胞可以作为抗原呈递细胞激活T细胞",
+      "B细胞分泌的抗体可以直接激活T细胞",
+      "T细胞和B细胞的相互作用是适应性免疫应答的重要组成部分"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s014",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列关于记忆性T细胞的描述，错误的是（ ）",
+    "options": [
+      "记忆性T细胞在再次免疫应答中迅速增殖",
+      "记忆性T细胞具有较长的生命周期",
+      "记忆性T细胞对抗原的亲和力通常低于初始T细胞",
+      "记忆性T细胞可以在没有抗原刺激的情况下存活很长时间",
+      "记忆性T细胞在再次遇到相同抗原时，可以更快地产生效应细胞"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s015",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在T细胞介导的免疫应答中，下列哪项不是Th细胞的功能（ ）",
+    "options": [
+      "辅助B细胞活化",
+      "直接杀伤靶细胞",
+      "分泌细胞因子",
+      "调节其他免疫细胞的活性",
+      "参与免疫记忆的形成"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-j016",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "CD8+T细胞的激活必须需要Th细胞的辅助。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-j017",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "T细胞激活下游的转录因子主要是NFAT、NF-κB、AP-1。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-j018",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "Th2细胞主要辅助体液免疫应答，在宿主抗寄生虫感染中发挥作用。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-j019",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "CTL识别和杀伤病毒感染细胞的机制和NK细胞相同。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-j020",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "nTreg是在外周免疫器官发育的。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-j021",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "记忆性T细胞在相同抗原再次入侵机体时可以快速高效地发挥保护性免疫应答。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s022",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "T细胞表面的共刺激分子是",
+    "options": [
+      "CD8",
+      "CD25",
+      "CD28",
+      "CD40",
+      "CD80"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s023",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "T细胞表面的共受体是",
+    "options": [
+      "CD8",
+      "CD25",
+      "CD28",
+      "CD40",
+      "CD80"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s024",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "T细胞表面的细胞因子受体是",
+    "options": [
+      "CD8",
+      "CD25",
+      "CD28",
+      "CD40",
+      "CD80"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s025",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于成熟DC的是",
+    "options": [
+      "隐蔽细胞",
+      "滤泡DC",
+      "朗格汉斯细胞",
+      "并指状DC",
+      "浆细胞样DC"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s026",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "不属于经典DC的是",
+    "options": [
+      "隐蔽细胞",
+      "滤泡DC",
+      "朗格汉斯细胞",
+      "并指状DC",
+      "浆细胞样DC"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s027",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "不属于APC的是",
+    "options": [
+      "隐蔽细胞",
+      "滤泡DC",
+      "朗格汉斯细胞",
+      "并指状DC",
+      "浆细胞样DC"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s028",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于迁移期DC的是",
+    "options": [
+      "隐蔽细胞",
+      "滤泡DC",
+      "朗格汉斯细胞",
+      "并指状DC",
+      "浆细胞样DC"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s029",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于未成熟DC的是",
+    "options": [
+      "隐蔽细胞",
+      "滤泡DC",
+      "朗格汉斯细胞",
+      "并指状DC",
+      "浆细胞样DC"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s030",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在胸腺诱导产生的细胞是",
+    "options": [
+      "CD4＋Th3",
+      "CD4＋Th1",
+      "CD4＋Th2",
+      "CD4＋Tr1",
+      "自然调节T细胞"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s031",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "通过分泌IL-4参与调节的细胞是",
+    "options": [
+      "CD4＋Th3",
+      "CD4＋Th1",
+      "CD4＋Th2",
+      "CD4＋Tr1",
+      "自然调节T细胞"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s032",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "通过分泌TGF-β参与调节的细胞是",
+    "options": [
+      "CD4＋Th3",
+      "CD4＋Th1",
+      "CD4＋Th2",
+      "CD4＋Tr1",
+      "自然调节T细胞"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s033",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "通过分泌IL-10参与调节的细胞是",
+    "options": [
+      "CD4＋Th3",
+      "CD4＋Th1",
+      "CD4＋Th2",
+      "CD4＋Tr1",
+      "自然调节T细胞"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s034",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "识别MHCⅠ类分子提呈的抗原肽的细胞是",
+    "options": [
+      "NKT细胞",
+      "CD5－B细胞",
+      "γδT细胞",
+      "CD4＋T细胞",
+      "CD8＋T细胞"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s035",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "识别CD1分子提呈的脂类抗原的细胞是",
+    "options": [
+      "NKT细胞",
+      "CD5－B细胞",
+      "γδT细胞",
+      "CD4＋T细胞",
+      "CD8＋T细胞"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s036",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "可直接识别抗原表位的细胞是",
+    "options": [
+      "NKT细胞",
+      "CD5－B细胞",
+      "γδT细胞",
+      "CD4＋T细胞",
+      "CD8＋T细胞"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s037",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "识别MHCⅡ类分子提呈的抗原肽的细胞是",
+    "options": [
+      "NKT细胞",
+      "CD5－B细胞",
+      "γδT细胞",
+      "CD4＋T细胞",
+      "CD8＋T细胞"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s038",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "与B细胞提呈抗原有关的分子是",
+    "options": [
+      "CD21",
+      "CD40",
+      "CD22",
+      "MHCⅡ",
+      "CD86"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s039",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "与EB病毒感染，使B细胞永生化相关的分子是",
+    "options": [
+      "CD21",
+      "CD40",
+      "CD22",
+      "MHCⅡ",
+      "CD86"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s040",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "提供B细胞活化的共刺激信号",
+    "options": [
+      "CD21",
+      "CD40",
+      "CD22",
+      "MHCⅡ",
+      "CD86"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s041",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "特异性表达于B细胞，是B细胞表面的抑制性受体",
+    "options": [
+      "CD21",
+      "CD40",
+      "CD22",
+      "MHCⅡ",
+      "CD86"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s042",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "CTL细胞的分化抗原是",
+    "options": [
+      "CD3",
+      "CD4",
+      "CD8",
+      "CD28",
+      "CTLA-4"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s043",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "能与MHCⅠ类分子结合的是",
+    "options": [
+      "CD3",
+      "CD4",
+      "CD8",
+      "CD28",
+      "CTLA-4"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s044",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "能与MHCⅡ类分子结合的是",
+    "options": [
+      "CD3",
+      "CD4",
+      "CD8",
+      "CD28",
+      "CTLA-4"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s045",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "Th细胞的分化抗原是",
+    "options": [
+      "CD3",
+      "CD4",
+      "CD8",
+      "CD28",
+      "CTLA-4"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s046",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "诱导Th0向Th17分化的细胞因子",
+    "options": [
+      "IFN-γ和IL-12",
+      "IL-4",
+      "TGF-β",
+      "TGF-β和IL-6",
+      "IL-16和IL-21"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s047",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "诱导Th0向Treg分化的细胞因子",
+    "options": [
+      "IFN-γ和IL-12",
+      "IL-4",
+      "TGF-β",
+      "TGF-β和IL-6",
+      "IL-16和IL-21"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s048",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "诱导Th0向Th2分化的细胞因子",
+    "options": [
+      "IFN-γ和IL-12",
+      "IL-4",
+      "TGF-β",
+      "TGF-β和IL-6",
+      "IL-16和IL-21"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s049",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "诱导Th0向Th1分化的细胞因子",
+    "options": [
+      "IFN-γ和IL-12",
+      "IL-4",
+      "TGF-β",
+      "TGF-β和IL-6",
+      "IL-16和IL-21"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s050",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "与BCR一起组成B细胞抗原受体复合物",
+    "options": [
+      "ICAM-1（CD54）",
+      "CD79a/CD79b",
+      "CD40",
+      "CD80/CD86",
+      "CD19/CD21/CD81"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s051",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "B细胞的共受体",
+    "options": [
+      "ICAM-1（CD54）",
+      "CD79a/CD79b",
+      "CD40",
+      "CD80/CD86",
+      "CD19/CD21/CD81"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s052",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "介导B细胞与T细胞之间的起始黏附",
+    "options": [
+      "ICAM-1（CD54）",
+      "CD79a/CD79b",
+      "CD40",
+      "CD80/CD86",
+      "CD19/CD21/CD81"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s053",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "向B细胞传递共刺激信号的分子",
+    "options": [
+      "ICAM-1（CD54）",
+      "CD79a/CD79b",
+      "CD40",
+      "CD80/CD86",
+      "CD19/CD21/CD81"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s054",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "提供T细胞活化第二信号的分子",
+    "options": [
+      "ICAM-1（CD54）",
+      "CD79a/CD79b",
+      "CD40",
+      "CD80/CD86",
+      "CD19/CD21/CD81"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s055",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "具有免疫抑制作用的是",
+    "options": [
+      "Th1",
+      "Th2",
+      "Treg",
+      "Th17",
+      "Tfh"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s056",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "抗胞内病原体感染中起主要作用的是",
+    "options": [
+      "Th1",
+      "Th2",
+      "Treg",
+      "Th17",
+      "Tfh"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-07-s057",
+    "subject": "医学免疫学",
+    "chapter": "T淋巴细胞介导的细胞免疫应答",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "存在于淋巴结淋巴滤泡中的CD4＋T细胞是",
+    "options": [
+      "Th1",
+      "Th2",
+      "Treg",
+      "Th17",
+      "Tfh"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  }
+]

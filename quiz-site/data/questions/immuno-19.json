@@ -1,0 +1,618 @@
+[
+  {
+    "id": "immuno-19-s001",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "给机体注射疫苗使其获得免疫保护的方式称为（ ）",
+    "options": [
+      "人工主动免疫",
+      "人工被动免疫",
+      "非特异性免疫",
+      "自然主动免疫",
+      "自然被动免疫"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s002",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "IgG通过胎盘使胎儿获得的免疫保护称为（ ）",
+    "options": [
+      "人工主动免疫",
+      "人工被动免疫",
+      "非特异性免疫",
+      "自然主动免疫",
+      "自然被动免疫"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s003",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "属于类毒素的疫苗是（ ）",
+    "options": [
+      "乙型脑炎疫苗",
+      "卡介苗",
+      "白破疫苗",
+      "狂犬病毒疫苗",
+      "乙型肝炎疫苗"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s004",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "属于自然被动免疫的是（ ）",
+    "options": [
+      "隐性感染后获得的免疫保护",
+      "患传染病后获得的免疫保护",
+      "通过胎盘获得的免疫保护",
+      "接受血清免疫球蛋白制剂获得的免疫保护",
+      "注射类毒素后获得的免疫保护"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s005",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "属于自然主动免疫的是（ ）",
+    "options": [
+      "隐性感染后获得的免疫保护",
+      "胎儿从母体获得IgG而建立的免疫保护",
+      "注射血清丙种球蛋白制剂获得的免疫保护",
+      "注射抗毒素后获得的免疫保护",
+      "注射类毒素后获得的免疫保护"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s006",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "患传染病后获得的免疫保护是（ ）",
+    "options": [
+      "人工免疫",
+      "人工主动免疫",
+      "自然主动免疫",
+      "自然被动免疫",
+      "人工被动免疫"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s007",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "预防乙肝病毒感染可采用的生物制品是（ ）",
+    "options": [
+      "抗毒素",
+      "抗病毒血清",
+      "丙种球蛋白",
+      "类毒素",
+      "乙肝病毒重组载体疫苗"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s008",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "以下属于疫苗制备的基本要求的是（ ）",
+    "options": [
+      "安全、便捷、有效",
+      "低价、安全、实用",
+      "有效、便捷、低价",
+      "安全、有效、实用",
+      "安全、实用、低价"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s009",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "人群对病原体传染的整体抵抗力称为（ ）",
+    "options": [
+      "个体免疫",
+      "免疫耐受",
+      "交叉免疫",
+      "群体免疫",
+      "全体免疫"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s010",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "预防新生儿发生破伤风的最佳方法是（ ）",
+    "options": [
+      "给新生儿注射破伤风抗毒素",
+      "给新生儿注射破伤风类毒素",
+      "给新生儿注射破伤风抗毒素和类毒素",
+      "怀孕早期给母亲注射破伤风类毒素进行免疫",
+      "分娩前给母亲注射破伤风类毒素"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s011",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "目前国内应用的乙脑疫苗是（ ）",
+    "options": [
+      "合成肽疫苗",
+      "亚单位疫苗",
+      "减毒活疫苗",
+      "重组载体疫苗",
+      "黏膜疫苗"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s012",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "根据国家免疫规划疫苗接种程序表（2021年版），不属于儿童免疫规划的常用疫苗有（ ）",
+    "options": [
+      "乙肝疫苗",
+      "脊灰疫苗",
+      "百白破疫苗",
+      "麻疹疫苗",
+      "乙脑疫苗"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s013",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "属于第一代传统疫苗的是（ ）",
+    "options": [
+      "核酸疫苗",
+      "结合疫苗",
+      "亚单位疫苗",
+      "重组载体疫苗",
+      "类毒素"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s014",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列已被批准上市应用于人类疫苗的佐剂是（ ）",
+    "options": [
+      "弗氏不完全佐剂",
+      "CpG 1018",
+      "短小棒状杆菌",
+      "脂多糖",
+      "β-葡聚糖"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s015",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于黏膜疫苗，以下表述正确的是（ ）",
+    "options": [
+      "属于亚单位疫苗",
+      "属于传统疫苗",
+      "不仅诱导黏膜局部免疫，同时可诱导全身免疫",
+      "只诱导黏膜局部免疫",
+      "肌内注射方式接种"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s016",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于抗毒素的使用，描述正确的是（ ）",
+    "options": [
+      "不会发生过敏反应",
+      "治疗时要早期足量",
+      "可作为免疫增强剂给儿童多次注射",
+      "精制抗毒素失去了中和外毒素的能力",
+      "用于常规预防"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s017",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "mRNA疫苗通常是（ ）",
+    "options": [
+      "不容易快速开发",
+      "由mRNA和脂质纳米颗粒结合制备而成",
+      "只诱导适应性免疫应答",
+      "易整合到宿主染色体",
+      "稳定性好"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s018",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "属于第三代疫苗的是（ ）",
+    "options": [
+      "mRNA疫苗",
+      "类毒素",
+      "重组载体疫苗",
+      "灭活疫苗",
+      "减毒活疫苗"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s019",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "目前动物实验中最常用的佐剂是（ ）",
+    "options": [
+      "铝佐剂",
+      "弗氏佐剂",
+      "单磷酰脂质A",
+      "角鲨烯",
+      "皂苷"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s020",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "四价HPV疫苗比二价HPV疫苗更多针对的HPV型别是（ ）",
+    "options": [
+      "HPV6、HPV11",
+      "HPV11、HPV16",
+      "HPV16、HPV18",
+      "HPV11、HPV18",
+      "HPV6、HPV18"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-j021",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "母体的抗麻疹IgG抗体经胎盘转移可使胎儿获得短期免疫力。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-j022",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "减毒活疫苗比灭活疫苗更有可能诱导细胞免疫应答。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-j023",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "DNA疫苗的一个缺点是不能产生显著的免疫记忆进而维持时间短。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-j024",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "弗氏完全佐剂是人类疫苗的佐剂。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-j025",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "一个DNA疫苗只能诱导针对一个表位的免疫应答。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s026",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，45岁。行肝脏移植术后使用他克莫司抑制移植排斥反应。以下选项中最容易发生的不良反应是",
+    "options": [
+      "高血压",
+      "高血钾",
+      "肾毒性",
+      "低血压",
+      "出血性膀胱炎"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s027",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "注射抗蛇毒血清为",
+    "options": [
+      "自然主动免疫",
+      "自然被动免疫",
+      "人工主动免疫",
+      "人工被动免疫",
+      "过继免疫"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s028",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "接种疫苗为",
+    "options": [
+      "自然主动免疫",
+      "自然被动免疫",
+      "人工主动免疫",
+      "人工被动免疫",
+      "过继免疫"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s029",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "病毒感染为",
+    "options": [
+      "自然主动免疫",
+      "自然被动免疫",
+      "人工主动免疫",
+      "人工被动免疫",
+      "过继免疫"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s030",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "IgG通过胎盘为",
+    "options": [
+      "自然主动免疫",
+      "自然被动免疫",
+      "人工主动免疫",
+      "人工被动免疫",
+      "过继免疫"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s031",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "重组乙型肝炎病毒表面抗原疫苗属于",
+    "options": [
+      "减毒活疫苗",
+      "类毒素",
+      "结合疫苗",
+      "亚单位疫苗",
+      "重组载体疫苗"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s032",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "破伤风疫苗属于",
+    "options": [
+      "减毒活疫苗",
+      "类毒素",
+      "结合疫苗",
+      "亚单位疫苗",
+      "重组载体疫苗"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s033",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "卡介苗属于",
+    "options": [
+      "减毒活疫苗",
+      "类毒素",
+      "结合疫苗",
+      "亚单位疫苗",
+      "重组载体疫苗"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-19-s034",
+    "subject": "医学免疫学",
+    "chapter": "疫苗与免疫预防",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "b型流感杆菌疫苗",
+    "options": [
+      "减毒活疫苗",
+      "类毒素",
+      "结合疫苗",
+      "亚单位疫苗",
+      "重组载体疫苗"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "immuno-08-s001",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "B细胞的特异性标志是（ ）",
+    "options": [
+      "CD19",
+      "CD81",
+      "CD40",
+      "CD80",
+      "CD86"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s002",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "具有1个抗原结合位点的是（ ）",
+    "options": [
+      "Fab",
+      "Fc",
+      "Fc’",
+      "F(ab’)2",
+      "抗体的胃蛋白酶水解片段"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s003",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "含有J链的抗体包括（ ）",
+    "options": [
+      "IgG",
+      "IgM",
+      "IgA",
+      "IgE",
+      "IgD"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s004",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "BCR基因重排需要的重组酶中不包括（ ）",
+    "options": [
+      "RAG1",
+      "TdT",
+      "胶原酶",
+      "DNA连接酶",
+      "RAG2"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s005",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "抗体的结构不包括（ ）",
+    "options": [
+      "H链",
+      "L链",
+      "铰链区",
+      "跨膜区",
+      "J链"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s006",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列关于抗体结构域的叙述正确的是（ ）",
+    "options": [
+      "抗体含有相同数目的不变区功能域",
+      "抗体的铰链区中含有相同数目的重链二硫键",
+      "抗体含有相同数目的可变区功能域",
+      "抗体含有相同的功能域",
+      "抗体含有相同的链内二硫键数目"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s007",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列属于B细胞共受体复合体的是（ ）",
+    "options": [
+      "BCR",
+      "lgα",
+      "lgβ",
+      "CD19",
+      "CD40"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s008",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "参与B细胞活化的共刺激分子是（ ）",
+    "options": [
+      "CD40",
+      "CD80",
+      "CD86",
+      "CD32",
+      "CD20"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s009",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "不属于BCR轻链编码基因的是（ ）",
+    "options": [
+      "Cλ",
+      "Cκ",
+      "J基因",
+      "D基因",
+      "Vκ"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s010",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于BCR基因重排的叙述错误的是（ ）",
+    "options": [
+      "基因重排发生于祖B细胞",
+      "基因重排成功后发育为未成熟B细胞",
+      "轻链和重链同时开始基因重排",
+      "V-D-J基因重排成功后抑制另一条重链基因的重排",
+      "轻链基因V-J重排后，通过转录及RNA剪接与C区连接，并最终翻译形成轻链"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-s011",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "标志B细胞成熟的分子是（ ）",
+    "options": [
+      "替代轻链",
+      "MHC I类分子",
+      "mlgM",
+      "mlgD",
+      "mlgG"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-j012",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "分泌片是由B细胞合成的。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-j013",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "滤泡B细胞来源于骨髓，是外周B细胞的主要亚群，可分化为浆细胞。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-j014",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "受体编辑是BCR多样性产生的重要机制。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-j015",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "BCR通过其胞内的ITAM向B细胞传递抗原信号。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-j016",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "IgA只能由两条α链和两条λ链组成。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-j017",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "体细胞高频突变主要发生D区。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-08-j018",
+    "subject": "医学免疫学",
+    "chapter": "B淋巴细胞",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "初始B细胞是抗体的主要来源。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  }
+]

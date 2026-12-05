@@ -1,0 +1,536 @@
+[
+  {
+    "id": "immuno-05-s001",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "以下哪种分子不参与内源性抗原提呈途径（ ）",
+    "options": [
+      "MHC | 类分子",
+      "TAPI",
+      "TAP2",
+      "li",
+      "蛋白酶体"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s002",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "摄取、加工处理抗原能力最强的树突状细胞是（ ）",
+    "options": [
+      "成熟DC",
+      "前体DC",
+      "未成熟DC",
+      "迁移期DC",
+      "骨髓内DC"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s003",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "糖脂类抗原由下面哪个分子进行提呈（ ）",
+    "options": [
+      "CD1",
+      "CD8",
+      "CD4",
+      "MHC I类分子",
+      "MHC II类分子"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s004",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "能分化为巨噬细胞的前体细胞是（ ）",
+    "options": [
+      "单核细胞",
+      "B细胞",
+      "T细胞",
+      "嗜酸性粒细胞",
+      "红细胞"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s005",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "APC呈递外源性抗原的关键分子是（ ）",
+    "options": [
+      "MHC I类分子",
+      "MHC II类分子",
+      "FcR",
+      "黏附分子",
+      "协同刺激分子"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s006",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "专职APC与非专职APC之间的区别是因为前者组成性表达（ ）",
+    "options": [
+      "MHC I类分子",
+      "MHC II类分子",
+      "MHC III类分子",
+      "黏附分子",
+      "CD分子"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s007",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "能引起强而迅速的，针对同种异体移植物排斥反应的抗原是（ ）",
+    "options": [
+      "组织相容性抗原",
+      "移植抗原",
+      "白细胞分化抗原",
+      "主要组织相容性抗原",
+      "主要组织相容性复合体"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s008",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "下列关于MHC I类分子的叙述正确的是（ ）",
+    "options": [
+      "其肽链均为MHC编码",
+      "可与辅助受体CD4结合",
+      "由两条相同的重链和两条相同的轻链组成",
+      "参与内源性抗原的提呈",
+      "仅表达在抗原提呈细胞表面"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s009",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "下列关于HLA II 类分子的叙述正确的是（ ）",
+    "options": [
+      "是HLA-DR、DQ、DP亚区相应功能基因编码的分子",
+      "是由ɑ链和β2m组成的异二聚体糖蛋白",
+      "主要表达在B细胞和静息T细胞表面",
+      "主要参与内源性抗原的处理和呈递",
+      "接纳的抗原肽通常由8～10个氨基酸残基组成"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s010",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "HLA II 类分子与抗原肽结合的部位是（ ）",
+    "options": [
+      "ɑ1和β1结构域",
+      "ɑ1和ɑ2结构域",
+      "β1和β2结构域",
+      "ɑ1和β2m结构域",
+      "ɑ2和β2m结构域"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s011",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "11 ．HLA分子多态性的主要原因是（ ）",
+    "options": [
+      "连锁不平衡",
+      "HLA基因是复等位基因",
+      "HLA分子可以裂解",
+      "HLA基因高度易变",
+      "HLA基因发生有效重组机会较多"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s012",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "可被HLA II 类分子抗原结合槽容纳的抗原肽长度一般为（ ）",
+    "options": [
+      "5～15个氨基酸残基",
+      "8～10个氨基酸残基",
+      "10～13个氨基酸残基",
+      "13～17个氨基酸残基",
+      "25～37个氨基酸残基"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s013",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "下列关于HLA II类分子的说法正确的是（ ）",
+    "options": [
+      "由ɑ链和β2m链组成",
+      "递呈外源性抗原",
+      "分布在所有有核细胞的表面",
+      "由HLA -A、B、C等基因编码",
+      "可与CD8分子结合"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s014",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "与强直性脊柱炎密切相关的HLA分子是（ ）",
+    "options": [
+      "HLA-A5分子",
+      "HLA-B8分子",
+      "HLA-B7分子",
+      "HLA-B27分子",
+      "HLA-DR3分子"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s015",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "可介导内源性抗原肽转运至内质网的分子是（ ）",
+    "options": [
+      "PSMB分子",
+      "TAP异二聚体分子",
+      "HLA-DM分子",
+      "HLA II类分子",
+      "HLA I类分子"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s016",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "根据HLA单体型遗传特征，同胞兄弟姐妹之间有一个单倍型相同的几率为（ ）",
+    "options": [
+      "10％",
+      "25％",
+      "50％",
+      "75％",
+      "100％"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s017",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "在母胎免疫耐受中发挥重要作用的分子是（ ）",
+    "options": [
+      "HLA-A和HLA-F分子",
+      "HLA-B和HLA-C分子",
+      "HLA-E和HLA-C分子",
+      "HLA-E和HLA-G分子",
+      "HLA-DP和HLA-DQ分子"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s018",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "HLA I类分子与抗原肽结合的部位是（ ）",
+    "options": [
+      "ɑ1和β1结构域",
+      "ɑ1和ɑ2结构域",
+      "Β2m和ɑ3结构域",
+      "ɑ2和β2结构域",
+      "ɑ2和ɑ3结构域"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s019",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "细胞之间相互作用不受MHC限制的是（ ）",
+    "options": [
+      "CTL对肿瘤细胞的杀伤作用",
+      "NK细胞对肿瘤细胞的杀伤作用",
+      "APC对Th细胞的激活作用",
+      "CTL对病毒感染细胞的杀伤作用",
+      "Th细胞对B细胞的辅助作用"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s020",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": null,
+    "stem": "MHC I类途径中降解抗原的分子是（ ）",
+    "options": [
+      "蛋白酶体",
+      "TAP",
+      "CLIP",
+      "(ɑβli）3",
+      "li"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-j021",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "巨噬细胞依存在部位不同而有不同的命名，如破骨细胞、小胶质细胞、库普弗细胞和单核细胞等。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-j022",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "HLA I类抗原表达于除了抗原提呈细胞的其他有核细胞和血小板表面。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-j023",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "HLA I类分子与抗原肽结合的部位是ɑ1和β1结构域。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-j024",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "NK细胞和CTL均可通过释放穿孔素导致靶细胞裂解。（ ）",
+    "options": [],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-j025",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "巨噬细胞表面表达LPS受体、甘露糖受体、TCR、TLR和CRI等多种受体。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-j026",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "judge",
+    "subtype": "judge",
+    "stem": "抗原都是由MHC分子提呈。（ ）",
+    "options": [],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s027",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，女，48岁。今年12月份突发双肾衰竭伴严重的高血压，现急需进行肾脏移植。为患者做肾移植进行HLA配型时，下列供者中哪个最合适",
+    "options": [
+      "患者父母",
+      "患者丈夫",
+      "患者同胞兄弟姐妹",
+      "患者同卵双生姐妹",
+      "患者子女"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s028",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "海伦，女，6月龄，患有肺炎，伴严重咳嗽、高烧，血液和痰培养显示细菌阴性，但气管呼出物培养显示大量耶氏肺孢子虫，经过用潘他米丁抗肺孢子虫治疗后痊愈。海伦的肺炎是由于机会性肺孢子虫感染所致，医生怀疑其患有严重的联合免疫缺陷。取其外周血单个核细胞用植物血凝素（PHA）刺激，发现T细胞增殖反应正常。海伦2个月龄曾接受过百白破和小儿麻痹症糖丸（口服）疫苗，但其T细胞体外培养时对破伤风毒素刺激没有反应，而对同种B细胞刺激反应正常。进一步检查发现海伦血清中IgG、IgM和IgA含量均低于正常值；外周血白细胞总数低于正常值，而B细胞在淋巴细胞中比例相对增高，T细胞比例相对降低。因此，患者患严重的联合免疫缺陷的诊断不成立。随后，进一步检查发现海伦外周血白细胞不表达HLA-DR、HLA-DQ等分子，因此，医生最终诊断海伦患有HLA-Ⅱ类分子缺陷病，即裸淋巴细胞综合征。请问采用下列哪种是治疗裸淋巴细胞综合征的最佳方案",
+    "options": [
+      "长期用抗细菌、抗病毒药物",
+      "补充丙种免疫球蛋白",
+      "服用胸腺素等免疫增强剂",
+      "常用抗真菌药物",
+      "骨髓或造血干细胞移植"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s029",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "组成性表达HLAⅡ类分子",
+    "options": [
+      "初始T淋巴细胞",
+      "血小板",
+      "B淋巴细胞",
+      "成熟红细胞",
+      "NK细胞"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "immuno-05-s030",
+    "subject": "医学免疫学",
+    "chapter": "抗原的加工处理和提呈",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "通常不表达HLAⅠ类和Ⅱ类抗原",
+    "options": [
+      "初始T淋巴细胞",
+      "血小板",
+      "B淋巴细胞",
+      "成熟红细胞",
+      "NK细胞"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  }
+]
