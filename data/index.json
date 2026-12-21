@@ -15,13 +15,13 @@
     "subject": "生物化学",
     "chapter": "酶与酶促反应",
     "file": "biochem-03",
-    "count": 82
+    "count": 83
   },
   {
     "subject": "生物化学",
     "chapter": "维生素与钙磷代谢",
     "file": "biochem-04",
-    "count": 69
+    "count": 70
   },
   {
     "subject": "生物化学",
@@ -34,6 +34,18 @@
     "chapter": "糖代谢",
     "file": "biochem-06",
     "count": 87
+  },
+  {
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "file": "biochem-07",
+    "count": 154
+  },
+  {
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "file": "biochem-08",
+    "count": 146
   },
   {
     "subject": "医学免疫学",

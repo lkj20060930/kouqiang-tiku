@@ -17,13 +17,14 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="口腔题库">
 
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <header id="topbar">
     <a class="brand" href="#home">口腔题库</a>
     <nav>
       <a href="#home" data-nav="home">首页</a>
+      <a href="#test" data-nav="test">测试</a>
       <a href="#cards" data-nav="cards">背诵</a>
       <a href="#wrong" data-nav="wrong">错题</a>
       <a href="#stats" data-nav="stats">统计</a>
@@ -34,7 +35,7 @@
     <div class="card loading">正在加载题库…</div>
   </main>
 
-  <script type="module" src="src/app.js?v=3"></script>
+  <script type="module" src="src/app.js?v=4"></script>
   <script nomodule>
     document.getElementById('view').innerHTML =
       '<div class="card"><h1 class="page-title">浏览器版本过低</h1>'

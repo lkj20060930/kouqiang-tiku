@@ -1,10 +1,10 @@
-import * as store from './store.js?v=3';
+import * as store from './store.js?v=4';
 
 const $view = document.getElementById('view');
 const LETTERS = 'ABCDEFGHIJ'.split('');
 
 /** 构建版本：改代码时同步更新 index.html 的 ?v= 和 sw.js 的 CACHE_NAME */
-const BUILD = 'v3';
+const BUILD = 'v4';
 
 /** 全局状态。answer 在加载时统一转成 0-based 下标。 */
 const state = {
@@ -19,6 +19,8 @@ const state = {
   cardIdx: 0,
   cardFlipped: false,
   showPicker: false,
+  test: null,          // 正在进行的随机测试
+  testResult: null,    // 最近一次测试的结果
 };
 
 /** 渲染序号：异步渲染返回后校验，避免慢请求回来时覆盖用户已切走的页面 */
@@ -160,7 +162,14 @@ async function boot() {
   }
 
   $view.addEventListener('click', onViewClick);
+  $view.addEventListener('change', onViewChange);
   window.addEventListener('hashchange', route);
+  window.addEventListener('beforeunload', (event) => {
+    if (state.test) {
+      event.preventDefault();
+      event.returnValue = '';
+    }
+  });
   route();
 }
 
@@ -168,6 +177,8 @@ async function boot() {
 
 function route() {
   const seq = ++renderSeq;
+  stopTestTimer();
+  state.test = null;   // 离开测试视图 = 放弃本次测试（未交卷不记录）
   const raw = location.hash.replace(/^#\/?/, '');
   const name = raw.split('/')[0] || 'home';
   setActiveNav(name);
@@ -178,7 +189,8 @@ function route() {
     renderHome();
     return;
   }
-  if (name === 'cards') renderCards();
+  if (name === 'test') renderTestSetup();
+  else if (name === 'cards') renderCards();
   else if (name === 'wrong') renderWrong(seq);
   else if (name === 'stats') renderStats();
   else renderHome();
@@ -293,12 +305,27 @@ function renderHome() {
     </div>`
     : '';
 
+  const testHtml = `
+    <div class="section-title">随机测试</div>
+    <div class="card">
+      <div class="chapter-item">
+        <div class="chapter-info">
+          <div class="chapter-name">随机抽题测试</div>
+          <div class="chapter-meta">自选题数 · 题型 · 限时</div>
+        </div>
+        <div class="chapter-actions">
+          <button class="btn btn-primary" data-action="goto-test">开始测试</button>
+        </div>
+      </div>
+    </div>`;
+
   $view.innerHTML = `
     <h1 class="page-title">口腔医学题库</h1>
     <p class="page-sub">共 ${total} 题，已做 ${done} 题</p>
     ${resumeHtml}
     ${subjectHtml}
     ${cardsHtml}
+    ${testHtml}
     <p class="build-tag">构建版本 ${BUILD}</p>`;
 }
 
@@ -352,7 +379,7 @@ async function startWrongReview() {
 
   state.list = list;
   state.idx = 0;
-  state.meta = { title: '错题复习', back: '#wrong', chapter: null };
+  state.meta = { title: '错题复习', back: '#wrong', chapter: null, wrongReview: true };
   resetAnswer();
   enterQuizMode();
   renderQuiz();
@@ -475,6 +502,20 @@ function renderQuiz() {
     resultHtml = `<div class="hint-multi">多选题：选好全部选项后点下方「确认答案」</div>`;
   }
 
+  // 错题复习时显示「还差几次移出错题本」
+  let wrongNoteHtml = '';
+  if (state.answered && state.meta.wrongReview) {
+    const threshold = store.getWrongThreshold();
+    const streak = store.wrongStreaks().get(q.id) || 0;
+    if (ok) {
+      wrongNoteHtml = streak >= threshold
+        ? `<div class="wrong-note done">已连续答对 ${streak} 次，已移出错题本</div>`
+        : `<div class="wrong-note">已连续答对 ${streak} 次，还需再连续答对 ${threshold - streak} 次移出错题本</div>`;
+    } else {
+      wrongNoteHtml = `<div class="wrong-note bad">连续答对次数已清零，要重新连续答对 ${threshold} 次</div>`;
+    }
+  }
+
   let actions = '';
   if (state.answered) {
     actions = `
@@ -529,6 +570,7 @@ function renderQuiz() {
       <div class="stem">${esc(q.stem)}</div>
       <div class="options">${optionsHtml}</div>
       ${resultHtml}
+      ${wrongNoteHtml}
     </div>
     <div class="btn-row">${actions}</div>
     ${pickerHtml}`;
@@ -625,8 +667,7 @@ function prevCard() {
 
 /** 按错题 id 反推出的章节文件，逐个加载。返回 {list, failed}。 */
 async function loadWrongQuestions() {
-  const latest = store.latestMap();
-  const wrongIds = [...latest.entries()].filter(([, a]) => !a.correct).map(([qid]) => qid);
+  const wrongIds = [...store.wrongBook().keys()];
   if (wrongIds.length === 0) return { list: [], failed: [] };
 
   const files = [...new Set(wrongIds.map((qid) => qid.slice(0, qid.lastIndexOf('-'))))];
@@ -651,16 +692,38 @@ async function renderWrong(seq) {
   const { list, failed } = await loadWrongQuestions();
   if (seq !== renderSeq) return;
 
+  const threshold = store.getWrongThreshold();
+  const streaks = store.wrongStreaks();
+
+  const optionNums = [1, 2, 3, 4, 5, 10];
+  if (optionNums.indexOf(threshold) < 0) optionNums.push(threshold);
+  optionNums.sort((a, b) => a - b);
+  const optionsHtml = optionNums
+    .map((n) => `<option value="${n}"${n === threshold ? ' selected' : ''}>${n} 次</option>`)
+    .join('');
+
+  const settingHtml = `
+    <div class="card wrong-setting-card">
+      <div class="wrong-setting">
+        <label for="wrong-threshold">每道错题连续答对</label>
+        <select id="wrong-threshold">${optionsHtml}</select>
+        <span>次后才移出错题本</span>
+      </div>
+      <p class="wrong-setting-hint">中间答错一次会清零重来。修改后，已做过的题也会按新标准重新判定。</p>
+    </div>`;
+
   if (list.length === 0) {
     $view.innerHTML = failed.length
       ? `
       <h1 class="page-title">错题本</h1>
+      ${settingHtml}
       <div class="card">
         <p class="page-sub">有 ${failed.length} 个章节加载失败，暂时无法显示错题。</p>
         <p class="page-sub">请检查网络后重新打开本页。</p>
       </div>`
       : `
       <h1 class="page-title">错题本</h1>
+      ${settingHtml}
       <div class="card empty">
         <div class="empty-icon">✓</div>
         <div>还没有错题</div>
@@ -672,11 +735,13 @@ async function renderWrong(seq) {
   const items = list
     .map((q) => {
       const plain = q.stem.length > 46 ? `${q.stem.slice(0, 46)}…` : q.stem;
+      const streak = streaks.get(q.id) || 0;
+      const left = Math.max(0, threshold - streak);
       return `
         <div class="chapter-item">
           <div class="chapter-info">
             <div class="chapter-name" style="font-size:15px;font-weight:500">${esc(plain)}</div>
-            <div class="chapter-meta">${esc(q.subject || '')} · ${esc(q.chapter || '未分类')}</div>
+            <div class="chapter-meta">${esc(q.subject || '')} · ${esc(q.chapter || '未分类')} · 已连对 ${streak} / ${threshold} 次${left ? `，还差 ${left} 次` : ''}</div>
           </div>
         </div>`;
     })
@@ -684,7 +749,8 @@ async function renderWrong(seq) {
 
   $view.innerHTML = `
     <h1 class="page-title">错题本</h1>
-    <p class="page-sub">共 ${list.length} 题，答对后会自动移出</p>
+    <p class="page-sub">共 ${list.length} 题，连续答对 ${threshold} 次后自动移出</p>
+    ${settingHtml}
     <div class="btn-row" style="margin-bottom:16px">
       <button class="btn btn-primary" data-action="review-wrong">开始复习</button>
     </div>
@@ -760,6 +826,385 @@ function renderStats() {
     </div>`;
 }
 
+/* ==================== 随机测试 ==================== */
+
+let testTimer = null;
+
+function stopTestTimer() {
+  if (testTimer) {
+    clearInterval(testTimer);
+    testTimer = null;
+  }
+}
+
+/** 秒 -> mm:ss */
+function fmtClock(sec) {
+  const s = Math.max(0, Math.ceil(sec));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+}
+
+function renderTestSetup(error) {
+  setTitle('随机测试');
+  setActiveNav('test');
+  state.meta = { title: '随机测试', back: '#home', chapter: null };
+
+  const subjects = [];
+  for (const it of state.index) {
+    if (subjects.indexOf(it.subject) < 0) subjects.push(it.subject);
+  }
+
+  $view.innerHTML = `
+    <h1 class="page-title">随机测试</h1>
+    <p class="page-sub">从所选学科随机抽题，限时作答，交卷后统一判分并记入做题记录</p>
+    <div class="card">
+      <div class="form-row">
+        <label class="form-label" for="test-subject">学科</label>
+        <select class="form-control" id="test-subject">
+          ${subjects.map((s) => `<option value="${esc(s)}">${esc(s)}</option>`).join('')}
+        </select>
+      </div>
+      <div class="form-row">
+        <label class="form-label" for="test-count">题数</label>
+        <input class="form-control" id="test-count" type="number" min="1" max="200" value="20">
+      </div>
+      <div class="form-row">
+        <span class="form-label">题型</span>
+        <div class="type-checks">
+          <label><input type="checkbox" id="test-type-single" checked> 单选</label>
+          <label><input type="checkbox" id="test-type-multiple" checked> 多选</label>
+          <label><input type="checkbox" id="test-type-judge" checked> 判断</label>
+        </div>
+      </div>
+      <div class="form-row">
+        <label class="form-label" for="test-minutes">时长</label>
+        <input class="form-control" id="test-minutes" type="number" min="1" max="600" value="20">
+        <span class="form-unit">分钟</span>
+      </div>
+      ${error ? `<p class="form-error">${esc(error)}</p>` : ''}
+      <div class="btn-row">
+        <button class="btn btn-primary" data-action="start-test">开始测试</button>
+      </div>
+    </div>`;
+}
+
+async function startTest() {
+  const seq = ++renderSeq;
+  const subjectEl = document.getElementById('test-subject');
+  const countEl = document.getElementById('test-count');
+  const minutesEl = document.getElementById('test-minutes');
+  if (!subjectEl || !countEl || !minutesEl) return;
+
+  const subject = subjectEl.value;
+  const count = Math.floor(Number(countEl.value));
+  const minutes = Math.floor(Number(minutesEl.value));
+  const types = ['single', 'multiple', 'judge'].filter((t) => {
+    const cb = document.getElementById('test-type-' + t);
+    return cb && cb.checked;
+  });
+
+  let error = '';
+  if (!types.length) error = '至少要选一种题型';
+  else if (!Number.isFinite(count) || count < 1) error = '题数要填大于 0 的整数';
+  else if (!Number.isFinite(minutes) || minutes < 1) error = '测试时长要填大于 0 的分钟数';
+  else if (minutes > 600) error = '测试时长最多 600 分钟';
+  if (error) {
+    renderTestSetup(error);
+    return;
+  }
+
+  const entries = state.index.filter((it) => it.subject === subject);
+  $view.innerHTML = `<div class="card loading">正在抽取「${esc(subject)}」的题目…</div>`;
+
+  const pool = [];
+  try {
+    for (const it of entries) {
+      const list = await loadChapter(it.file);
+      pool.push(...list.filter((q) => types.indexOf(q.type) >= 0));
+    }
+  } catch (err) {
+    if (seq !== renderSeq) return;
+    renderTestSetup(`题库加载失败：${err.message}`);
+    return;
+  }
+  if (seq !== renderSeq) return;
+
+  if (pool.length === 0) {
+    renderTestSetup('这个学科下没有符合所选条件的题目');
+    return;
+  }
+
+  const n = Math.min(count, pool.length);
+  const picked = shuffle(pool).slice(0, n);
+  const startedAt = Date.now();
+
+  stopTestTimer();
+  state.test = {
+    subject,
+    list: picked,
+    answers: new Array(n).fill(null),
+    idx: 0,
+    startedAt,
+    endsAt: startedAt + minutes * 60000,
+    minutes,
+    requestedCount: count,
+    poolCount: pool.length,
+  };
+  state.testResult = null;
+  state.showPicker = false;
+  state.meta = { title: `随机测试 · ${subject}`, back: '#test', chapter: null, subject };
+  enterQuizMode();
+  renderTest();
+  startTestTimer();
+}
+
+function startTestTimer() {
+  stopTestTimer();
+  testTimer = setInterval(testTick, 1000);
+}
+
+function testTick() {
+  const t = state.test;
+  if (!t) return;
+  const remain = Math.ceil((t.endsAt - Date.now()) / 1000);
+  const el = document.getElementById('test-timer');
+  if (el) el.textContent = fmtClock(remain);
+  if (remain <= 0) {
+    stopTestTimer();
+    submitTest(true);
+  }
+}
+
+function renderTest() {
+  const t = state.test;
+  if (!t) { go('#test'); return; }
+  const q = t.list[t.idx];
+  if (!q) { go('#test'); return; }
+
+  setTitle(`随机测试 · ${t.subject}`);
+  setActiveNav('test');
+
+  const total = t.list.length;
+  const picked = t.answers[t.idx] || [];
+  const multi = q.type === 'multiple';
+  const isJudge = q.type === 'judge';
+  const answeredCount = t.answers.filter((a) => a && a.length).length;
+
+  const optionsHtml = q.options
+    .map((opt, i) => {
+      const classes = ['option'];
+      if (picked.indexOf(i) >= 0) classes.push('picked');
+      const keyHtml = isJudge ? '' : `<span class="option-key">${letterOf(i)}</span>`;
+      return `
+        <button class="${classes.join(' ')}" data-action="test-pick" data-index="${i}">
+          ${keyHtml}
+          <span class="option-text">${esc(opt)}</span>
+        </button>`;
+    })
+    .join('');
+
+  const sheetHtml = state.showPicker
+    ? `
+    <div class="picker-mask" data-action="test-sheet-close"></div>
+    <div class="picker-panel">
+      <div class="picker-head">
+        <span>答题卡　已答 ${answeredCount} / ${total}</span>
+        <button class="btn btn-ghost" data-action="test-sheet-close">关闭</button>
+      </div>
+      <div class="picker-grid">
+        ${t.list
+          .map((item, i) => {
+            const a = t.answers[i];
+            const answered = a && a.length ? ' answered' : '';
+            return `<button class="picker-cell${answered}${i === t.idx ? ' current' : ''}"
+              data-action="test-jump" data-index="${i}">${i + 1}</button>`;
+          })
+          .join('')}
+      </div>
+    </div>`
+    : '';
+
+  $view.innerHTML = `
+    <div class="quiz-head">
+      <span class="quiz-counter">${esc(t.subject)}　${t.idx + 1} / ${total}</span>
+      <div class="quiz-head-actions">
+        <button class="btn btn-ghost" data-action="test-sheet">答题卡</button>
+        <button class="btn btn-ghost" data-action="test-exit">退出</button>
+      </div>
+    </div>
+    <div class="test-bar">
+      <span>剩余时间</span>
+      <strong id="test-timer" class="test-timer">${fmtClock((t.endsAt - Date.now()) / 1000)}</strong>
+      <span class="test-answered">已答 ${answeredCount} / ${total}</span>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" style="width:${Math.round(((t.idx + 1) / total) * 100)}%"></div>
+    </div>
+    <div class="card">
+      <div class="stem">${esc(q.stem)}</div>
+      <div class="options">${optionsHtml}</div>
+      ${multi ? '<div class="hint-multi">多选题：选好全部选项后再点「下一题」或「交卷」</div>' : ''}
+    </div>
+    <div class="btn-row">
+      ${t.idx > 0 ? '<button class="btn" data-action="test-prev">上一题</button>' : ''}
+      ${t.idx < total - 1 ? '<button class="btn btn-primary" data-action="test-next">下一题 →</button>' : ''}
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-primary" data-action="test-submit">交卷</button>
+    </div>
+    ${sheetHtml}`;
+}
+
+function testPick(index) {
+  const t = state.test;
+  if (!t) return;
+  const q = t.list[t.idx];
+  if (!q) return;
+  if (q.type === 'multiple') {
+    const set = new Set(t.answers[t.idx] || []);
+    if (set.has(index)) set.delete(index);
+    else set.add(index);
+    t.answers[t.idx] = [...set].sort((a, b) => a - b);
+  } else {
+    t.answers[t.idx] = [index];
+  }
+  renderTest();
+}
+
+function testMove(delta) {
+  const t = state.test;
+  if (!t) return;
+  const next = t.idx + delta;
+  if (next < 0 || next >= t.list.length) return;
+  t.idx = next;
+  state.showPicker = false;
+  window.scrollTo(0, 0);
+  renderTest();
+}
+
+function exitTest() {
+  if (!state.test) return;
+  if (!confirm('退出后本次测试不保存，确定退出？')) return;
+  stopTestTimer();
+  state.test = null;
+  go('#home');
+}
+
+function submitTest(auto) {
+  const t = state.test;
+  if (!t) return;
+
+  const total = t.list.length;
+  const answeredCount = t.answers.filter((a) => a && a.length).length;
+
+  if (!auto && answeredCount < total) {
+    if (!confirm(`还有 ${total - answeredCount} 题未作答，确定交卷吗？`)) return;
+  }
+
+  stopTestTimer();
+
+  let correct = 0;
+  const wrongItems = [];
+  let unanswered = 0;
+
+  t.list.forEach((q, i) => {
+    const picked = t.answers[i];
+    if (!picked || picked.length === 0) {
+      unanswered += 1;
+      return;
+    }
+    const ok = isCorrect(q, picked);
+    store.addAttempt(q.id, picked, ok);
+    if (ok) correct += 1;
+    else wrongItems.push({ q, picked });
+  });
+
+  state.testResult = {
+    subject: t.subject,
+    total,
+    answered: answeredCount,
+    correct,
+    wrongItems,
+    unanswered,
+    timedOut: Boolean(auto),
+    durationSec: Math.max(0, Math.round((Date.now() - t.startedAt) / 1000)),
+    requestedCount: t.requestedCount,
+    poolCount: t.poolCount,
+  };
+  state.test = null;
+  state.showPicker = false;
+  renderTestResult();
+}
+
+function optionTextOf(q, picked) {
+  return picked
+    .map((i) => (q.type === 'judge' ? q.options[i] : letterOf(i)))
+    .join('、');
+}
+
+function renderTestResult() {
+  const r = state.testResult;
+  if (!r) { go('#test'); return; }
+
+  setTitle('测试结果');
+  setActiveNav('test');
+
+  const score = r.total ? Math.round((r.correct / r.total) * 100) : 0;
+  const usedMin = String(Math.floor(r.durationSec / 60)).padStart(2, '0');
+  const usedSec = String(r.durationSec % 60).padStart(2, '0');
+
+  const wrongHtml = r.wrongItems.length
+    ? r.wrongItems
+        .map((item) => {
+          const q = item.q;
+          const plain = q.stem.length > 40 ? `${q.stem.slice(0, 40)}…` : q.stem;
+          const yours = optionTextOf(q, item.picked);
+          const answer = optionTextOf(q, q.answer);
+          return `
+        <div class="result-row">
+          <div class="result-stem">${esc(plain)}</div>
+          <div class="result-meta">你选 <span class="result-bad">${esc(yours)}</span>　正确 <span class="result-ok">${esc(answer)}</span></div>
+        </div>`;
+        })
+        .join('')
+    : '<div class="page-sub">本次没有错题</div>';
+
+  $view.innerHTML = `
+    <h1 class="page-title">测试结果</h1>
+    <p class="page-sub">${esc(r.subject)} · ${r.timedOut ? '时间到，已自动交卷' : '已交卷'}</p>
+
+    <div class="stat-grid">
+      <div class="stat-box">
+        <div class="stat-value">${score}<small>分</small></div>
+        <div class="stat-label">得分</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value">${r.correct}<small> / ${r.total}</small></div>
+        <div class="stat-label">答对题数</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value">${r.answered}<small> / ${r.total}</small></div>
+        <div class="stat-label">已答题数</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value">${usedMin}:${usedSec}</div>
+        <div class="stat-label">用时</div>
+      </div>
+    </div>
+
+    ${r.unanswered > 0 ? `<p class="page-sub">未作答 ${r.unanswered} 题</p>` : ''}
+    ${r.requestedCount > r.poolCount ? `<p class="page-sub">符合条件的题目只有 ${r.poolCount} 道，已全部抽取。</p>` : ''}
+
+    <div class="section-title">错题回顾（${r.wrongItems.length}）</div>
+    <div class="card">${wrongHtml}</div>
+
+    <div class="btn-row">
+      <button class="btn" data-action="goto-test">再测一次</button>
+      <button class="btn btn-primary" data-action="goto-wrong">去错题本</button>
+    </div>`;
+}
+
 /* ==================== 事件 ==================== */
 
 function onViewClick(event) {
@@ -818,6 +1263,46 @@ function onViewClick(event) {
     case 'review-wrong':
       startWrongReview();
       break;
+    case 'goto-test':
+      go('#test');
+      break;
+    case 'start-test':
+      startTest();
+      break;
+    case 'test-pick':
+      testPick(Number(el.dataset.index));
+      break;
+    case 'test-prev':
+      testMove(-1);
+      break;
+    case 'test-next':
+      testMove(1);
+      break;
+    case 'test-submit':
+      submitTest(false);
+      break;
+    case 'test-sheet':
+      state.showPicker = true;
+      renderTest();
+      break;
+    case 'test-sheet-close':
+      state.showPicker = false;
+      renderTest();
+      break;
+    case 'test-jump':
+      if (state.test) {
+        state.showPicker = false;
+        state.test.idx = Math.min(Math.max(0, Number(el.dataset.index)), state.test.list.length - 1);
+        window.scrollTo(0, 0);
+        renderTest();
+      }
+      break;
+    case 'test-exit':
+      exitTest();
+      break;
+    case 'goto-wrong':
+      go('#wrong');
+      break;
     case 'start-cards':
       state.cardIdx = 0;
       state.cardFlipped = false;
@@ -841,6 +1326,13 @@ function onViewClick(event) {
     default:
       break;
   }
+}
+
+function onViewChange(event) {
+  const el = event.target.closest('#wrong-threshold');
+  if (!el) return;
+  store.setWrongThreshold(Number(el.value));
+  renderWrong(++renderSeq);
 }
 
 /**

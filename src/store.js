@@ -6,6 +6,7 @@
 const KEY_ATTEMPTS = 'quiz.attempts.v1';
 const KEY_POS = 'quiz.pos.v1';
 const KEY_FAV = 'quiz.fav.v1';
+const KEY_WRONG_THRESHOLD = 'quiz.wrongThreshold.v1';
 
 /** 记录上限，超出后丢弃最旧的，避免 localStorage 无限增长 */
 const MAX_ATTEMPTS = 5000;
@@ -58,6 +59,63 @@ export function latestMap() {
     map.set(a.qid, a);
   }
   return map;
+}
+
+/* ---------------- 错题本：连续答对多少次才移出 ---------------- */
+
+const DEFAULT_WRONG_THRESHOLD = 1;
+const MAX_WRONG_THRESHOLD = 20;
+
+/** 用户设置的「连续答对 N 次后移出错题本」，默认 1 次 */
+export function getWrongThreshold() {
+  const n = Number(readJSON(KEY_WRONG_THRESHOLD, DEFAULT_WRONG_THRESHOLD));
+  return Number.isInteger(n) && n >= 1 && n <= MAX_WRONG_THRESHOLD
+    ? n
+    : DEFAULT_WRONG_THRESHOLD;
+}
+
+export function setWrongThreshold(value) {
+  const n = Math.round(Number(value));
+  if (!Number.isFinite(n) || n < 1 || n > MAX_WRONG_THRESHOLD) return false;
+  writeJSON(KEY_WRONG_THRESHOLD, n);
+  return true;
+}
+
+/**
+ * 每道「曾经答错过」的题：最后一次答错之后连续答对的次数。
+ * 中间再答错一次，就归零重来。
+ * @returns {Map<string, number>}
+ */
+export function wrongStreaks() {
+  const streaks = new Map();
+  const everWrong = new Set();
+
+  for (const a of getAttempts()) {
+    if (!a || typeof a.qid !== 'string') continue;
+    if (a.correct) {
+      streaks.set(a.qid, (streaks.get(a.qid) || 0) + 1);
+    } else {
+      everWrong.add(a.qid);
+      streaks.set(a.qid, 0);
+    }
+  }
+
+  const out = new Map();
+  for (const qid of everWrong) out.set(qid, streaks.get(qid) || 0);
+  return out;
+}
+
+/**
+ * 仍在错题本里的题：曾经答错，且最后一次答错之后连续答对的次数 < 阈值。
+ * @returns {Map<string, number>} qid -> 当前连续答对次数
+ */
+export function wrongBook() {
+  const threshold = getWrongThreshold();
+  const out = new Map();
+  for (const [qid, streak] of wrongStreaks()) {
+    if (streak < threshold) out.set(qid, streak);
+  }
+  return out;
 }
 
 /* ---------------- 上次进度 ---------------- */

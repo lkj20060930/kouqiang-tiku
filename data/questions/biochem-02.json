@@ -1050,7 +1050,7 @@
     "chapter": "核酸的结构与功能",
     "type": "single",
     "subtype": "B1",
-    "stem": "真核生物成熟mRNA 的3-端核苷酸的碱基是",
+    "stem": "真核生物成熟mRNA 的3'-端核苷酸的碱基是",
     "options": [
       "U",
       "A",
@@ -1069,7 +1069,7 @@
     "chapter": "核酸的结构与功能",
     "type": "single",
     "subtype": "B1",
-    "stem": "真核生物成熟mRNA 的5-端核苷酸的碱基是",
+    "stem": "真核生物成熟mRNA 的5'-端核苷酸的碱基是",
     "options": [
       "U",
       "A",

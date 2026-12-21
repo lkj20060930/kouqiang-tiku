@@ -1,0 +1,2978 @@
+[
+  {
+    "id": "biochem-07-s001",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列物质在体内彻底氧化时，生成ATP 最多的是",
+    "options": [
+      "3 分子葡萄糖",
+      "1 分子硬脂酸",
+      "6 分子甘油",
+      "6 分子丙酮酸",
+      "9 分子乙酰CoA"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s002",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "Ⅰ型高脂蛋白血症患者空腹血浆",
+    "options": [
+      "CM 升高",
+      "VLDL 升高",
+      "LDL 升高",
+      "VLDL 及LDL 升高",
+      "CM 及VLDL 升高"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s003",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "催化三羧酸循环与脂肪酸β-氧化的酶分布在细胞的",
+    "options": [
+      "细胞质",
+      "细胞膜",
+      "细胞核",
+      "内质网",
+      "线粒体"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s004",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "1mol 乙酰乙酸生成过程中参与反应的乙酰CoA 有多少",
+    "options": [
+      "1mol",
+      "2mol",
+      "3mol",
+      "4mol",
+      "5mol"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s005",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪种物质是甘油磷脂合成必须参加的物质",
+    "options": [
+      "CTP",
+      "UTP",
+      "UMP",
+      "GMP",
+      "TDP"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s006",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "当6-磷酸葡萄糖脱氢受抑制时，影响脂酸生物合成的原因是",
+    "options": [
+      "乙酰CoA 生成减少",
+      "柠檬酸减少",
+      "ATP 形成减少",
+      "NADPH 生成减少",
+      "丙二酰CoA 减少"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s007",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "胆固醇在体内可转化为",
+    "options": [
+      "维生素A",
+      "辅酶A",
+      "乙酰辅酶A",
+      "肾上腺素",
+      "氢化可的松"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s008",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "线粒体外脂肪酸合成的限速酶是",
+    "options": [
+      "脂酰CoA 合成酶",
+      "乙酰CoA 羧化酶",
+      "肉碱脂酰转移酶Ⅰ",
+      "肉碱脂酰转移酶Ⅱ",
+      "β-酮脂酰还原酶"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s009",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列有关脂肪酸生物合成的叙述中，正确的是",
+    "options": [
+      "不需乙酰CoA",
+      "中间产物是丙二酰CoA",
+      "在线粒体内进行",
+      "所需的氢来自NADH",
+      "最终产物为10 碳以下脂酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s010",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在线粒体中，脂肪酸碳链延长的原料是",
+    "options": [
+      "丙二酰CoA",
+      "乙酰CoA",
+      "既用乙酰CoA，也用丙二酰CoA",
+      "一碳单位",
+      "甘油"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s011",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "胆固醇合成的限速酶是",
+    "options": [
+      "HMG-CoA 裂解酶",
+      "HMG-CoA 还原酶",
+      "HMG-CoA 合成酶",
+      "甲羟戊酸激酶",
+      "鲨烯环氧合酶"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s012",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列属于脂肪动员产物的是",
+    "options": [
+      "甘油",
+      "3-磷酸甘油",
+      "3-磷酸甘油醛",
+      "1,3-二磷酸甘油酸",
+      "2,3-二磷酸甘油酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s013",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "体内合成长链脂酸的主要原料是",
+    "options": [
+      "乙酰辅酶A",
+      "丙酰辅酶A",
+      "乙酰乙酰辅酶A",
+      "草酰乙酸",
+      "葡萄糖"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s014",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "仅在细胞质内进行的代谢途径是",
+    "options": [
+      "三羧酸循环",
+      "氧化磷酸化",
+      "丙酮酸羧化",
+      "脂酸β-氧化",
+      "脂酸合成"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s015",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "酮体生成过多主要见于",
+    "options": [
+      "脂肪酸摄入过多",
+      "肝内脂肪代谢紊乱",
+      "糖供应不足或利用障碍",
+      "肝脏功能低下",
+      "脂肪运输障碍"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s016",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "糖、脂肪及氨基酸分解代谢的共同中间产物是",
+    "options": [
+      "磷酸烯醇式丙酮酸",
+      "丙酮酸",
+      "乙酰CoA",
+      "琥珀酸",
+      "延胡索酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s017",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "不参与脂肪酸氧化过程的化合物是",
+    "options": [
+      "肉碱",
+      "NAD+",
+      "NADP+",
+      "FAD",
+      "CoASH"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s018",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列代谢途径不需要线粒体内反应的是",
+    "options": [
+      "磷脂合成",
+      "酮体合成",
+      "糖异生",
+      "脂肪酸β-氧化",
+      "柠檬酸循环"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s019",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪细胞合成脂肪所需的甘油主要来自",
+    "options": [
+      "糖异生",
+      "葡萄糖分解",
+      "磷脂水解",
+      "脂肪水解",
+      "经甘油激酶作用生成的甘油磷酸提供"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s020",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "当乙酰CoA 羧化酶受到抑制时，下列会受影响的代谢是",
+    "options": [
+      "糖异生",
+      "胆固醇的合成",
+      "酮体的合成",
+      "脂酸的氧化",
+      "脂酸的合成"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s021",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列与脂肪酸活化有关的酶是",
+    "options": [
+      "脂酰CoA 合成酶",
+      "甘油三酯脂肪酶",
+      "HMG-CoA 合成酶",
+      "脂蛋白脂肪酶",
+      "乙酰乙酰CoA 合成酶"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s022",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪动员的限速酶是",
+    "options": [
+      "甘油三酯脂肪酶",
+      "甘油二酯脂肪酶",
+      "甘油一酯脂肪酶",
+      "腺苷酸环化酶",
+      "蛋白激酶A"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s023",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列机体状态下，脑组织可利用酮体氧化供能的是",
+    "options": [
+      "饥饿1～3 天",
+      "轻型糖尿病",
+      "空腹",
+      "长期饥饿",
+      "剧烈运动"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s024",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列有关脂肪代谢的叙述错误的是",
+    "options": [
+      "1 分子软脂酸彻底氧化生成的ATP 分子数少于丙酮酸彻底氧化所生成的ATP",
+      "酮体在肝内生成的速度大于肝外组织氧化的速度时即产生酮症",
+      "乙酰辅酶A 不能净合成葡萄糖",
+      "1 分子软脂酸在肝脏经β-氧化为乙酰辅酶A 时需7 分子水参与",
+      "胰岛素能促进乙酰辅酶A 羧化酶去磷酸化故可增强其活性，从而加速脂肪酸合成"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s025",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "有关脂肪酸活化的描述，错误的是",
+    "options": [
+      "增加水溶性",
+      "增加代谢活性",
+      "消耗ATP",
+      "在线粒体内进行",
+      "由脂酰CoA 合成酶催化"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s026",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂蛋白脂肪酶催化",
+    "options": [
+      "脂肪细胞中甘油三酯的水解",
+      "肝细胞中甘油三酯的水解",
+      "VLDL 中甘油三酯的水解",
+      "HDL 中甘油三酯的水解",
+      "Lp(a)中的甘油三酯的水解"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s027",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "生成酮体的主要原料来源于",
+    "options": [
+      "葡萄糖氧化分解所产生的乙酰CoA",
+      "甘油转变的乙酰CoA",
+      "脂酸β-氧化所形成的乙酰CoA",
+      "丙氨酸转变而成的乙酰CoA",
+      "甘氨酸转变而成的乙酰CoA"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s028",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "胆固醇生物合成的限速步骤是",
+    "options": [
+      "二甲丙烯焦磷酸生成焦磷酸法尼酯",
+      "鲨烯生成羊毛固醇",
+      "羊毛固醇生成胆固醇",
+      "HMG-CoA 生成甲羟戊酸",
+      "乙酰乙酰CoA 生成HMG-CoA"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s029",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪动员增加时，脂酸在肝内分解产生的乙酰CoA 最易转变为",
+    "options": [
+      "非必需氨基酸",
+      "二氧化碳、水和能量",
+      "肝糖原",
+      "酮体",
+      "胆固醇"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s030",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪酸合成酶系存在于细胞的",
+    "options": [
+      "细胞质",
+      "微粒体",
+      "线粒体基质",
+      "线粒体内膜",
+      "溶酶体"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s031",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列有关酮体的叙述错误的是",
+    "options": [
+      "酮体是脂酸在肝分解氧化时特有的中间产物",
+      "肝有活性较强的合成酮体的酶系",
+      "肝存在利用酮体的酶系",
+      "酮体是肝输出能源的一种方式",
+      "酮体是脑组织的重要能源"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s032",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "甘油氧化分解及其异生成糖的共同中间产物是",
+    "options": [
+      "丙酮酸",
+      "2-磷酸甘油酸",
+      "3-磷酸甘油酸",
+      "磷酸二羟丙酮",
+      "磷酸烯醇式丙酮酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s033",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "联系糖、脂代谢的重要枢纽物质是",
+    "options": [
+      "丙酮酸",
+      "磷酸二羟丙酮",
+      "草酰乙酸",
+      "葡萄糖-6-磷酸",
+      "α-酮戊二酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s034",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "长链脂酰CoA 通过线粒体内膜的载体是",
+    "options": [
+      "载体蛋白",
+      "3-磷酸甘油",
+      "柠檬酸",
+      "苹果酸",
+      "肉碱"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s035",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列激素具有抗脂解作用的是",
+    "options": [
+      "肾上腺素",
+      "胰高血糖素",
+      "ACTH",
+      "胰岛素",
+      "促甲状腺素"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s036",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "催化软脂酸碳链延长的酶系存在于",
+    "options": [
+      "细胞质",
+      "细胞质膜",
+      "线粒体",
+      "溶酶体",
+      "高尔基复合体"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s037",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "大鼠出生后饲以去脂膳食，结果将引起脂质缺乏的是",
+    "options": [
+      "磷脂酰胆碱",
+      "甘油三酯",
+      "胆固醇",
+      "鞘磷脂",
+      "前列腺素"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s038",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "体内脂肪酸氧化最活跃的器官是",
+    "options": [
+      "肝与肾",
+      "肾与肌肉",
+      "肌肉与脑",
+      "脑与肝",
+      "肝与肌肉"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s039",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下述有关胆固醇合成的叙述，错误的是",
+    "options": [
+      "几乎全身组织均可合成，脑组织除外",
+      "需要NADPH 供氢",
+      "主要在细胞质及内质网进行",
+      "关键酶是HMG-CoA 还原酶",
+      "肝脏是合成的主要场所"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s040",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "内质网软脂酸碳链加长所需二碳单位供体为",
+    "options": [
+      "乙酰CoA",
+      "丁酰CoA",
+      "丙二酰CoA",
+      "乙酰乙酰CoA",
+      "羟甲基戊二酸单酰CoA"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s041",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列不参与甘油三酯合成的化合物是",
+    "options": [
+      "3-磷酸甘油",
+      "脂酰辅酶A",
+      "CDP-甘油二酯",
+      "磷脂酸",
+      "甘油二酯"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s042",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "饥饿时肝中代谢途径活性增强的是",
+    "options": [
+      "糖有氧氧化",
+      "脂肪合成",
+      "糖酵解",
+      "磷酸戊糖途径",
+      "糖异生"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s043",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "运输内源性胆固醇的血浆脂蛋白主要是",
+    "options": [
+      "CM",
+      "LDL",
+      "VLDL",
+      "HDL",
+      "IDL"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s044",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列是构成磷脂酰胆碱的成分之一的物质是",
+    "options": [
+      "丝氨酸",
+      "乙醇胺",
+      "胆碱",
+      "胞嘧啶",
+      "胆胺"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s045",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列有关酮体的描述错误的是",
+    "options": [
+      "酮体是肝脏输出能源的一种形式",
+      "酮体可作为脑和肌肉组织的重要能源",
+      "脂肪动员减少时肝内酮体生成增多",
+      "酮体是水溶性物质",
+      "丙酮可由呼吸道呼出"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s046",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列血浆脂蛋白中甘油三酯含量最高、最低的分别是",
+    "options": [
+      "CM，VLDL",
+      "LDL，HDL",
+      "VLDL，HDL",
+      "HDL，CM",
+      "CM，HDL"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s047",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列血浆脂蛋白中蛋白质含量最高、最低的分别是",
+    "options": [
+      "CM，VLDL",
+      "LDL，HDL",
+      "VLDL，HDL",
+      "HDL，CM",
+      "CM，HDL"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s048",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "合成甘油三酯能力最强的组织是",
+    "options": [
+      "肝脏",
+      "脂肪组织",
+      "小肠",
+      "肾脏",
+      "肌肉组织"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s049",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "大鼠饲以去脂膳食一段时间后，其体内主要缺乏的是",
+    "options": [
+      "磷脂酰胆碱",
+      "磷脂酰乙醇胺",
+      "前列腺素",
+      "胆固醇",
+      "1,25-(OH)2D3"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s050",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列器官中能氧化酮体但几乎不能氧化脂肪酸的是",
+    "options": [
+      "肝",
+      "肾",
+      "脑",
+      "肌肉",
+      "心"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s051",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "肝脏中合成的酮体不能氧化的器官是",
+    "options": [
+      "心肌",
+      "肾脏",
+      "脑",
+      "骨骼肌",
+      "肝脏"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s052",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "有关LDL 的叙述，不正确的是",
+    "options": [
+      "富含apo AⅠ和apo B100",
+      "可经受体途径降解",
+      "胆固醇和胆固醇酯含量丰富",
+      "主要在肝脏降解",
+      "由VLDL 转变生成"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s053",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "合成软脂酸时需要的原料是",
+    "options": [
+      "8 分子乙酰辅酶A",
+      "8 分子乙酰辅酶A 和1 分子丙二酰辅酶A",
+      "7 分子乙酰辅酶A 和1 分子丙二酰辅酶A",
+      "7 分子丙二酰辅酶A 和1 分子乙酰辅酶A",
+      "8 分子丙二酰辅酶A"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s054",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "属于营养必需脂肪酸的是",
+    "options": [
+      "亚麻酸",
+      "软脂酸",
+      "硬脂酸",
+      "月桂酸",
+      "油酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s055",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "合成磷脂酰胆碱及磷脂酰肌醇时均需要下列哪种物质",
+    "options": [
+      "丝氨酸",
+      "甲硫氨酸",
+      "CTP",
+      "H2O",
+      "甘油二酯"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s056",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "乙酰辅酶A 羧化酶和丙酮酸羧化酶的共同点是",
+    "options": [
+      "受柠檬酸的调节",
+      "受乙酰辅酶A 的调节",
+      "辅酶都是FAD",
+      "辅酶都是CoASH",
+      "以生物素为辅基"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s057",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪酸在肝脏进行β-氧化时，不生成的物质是",
+    "options": [
+      "NADH",
+      "FADH2",
+      "水",
+      "乙酰CoA",
+      "脂酸CoA"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s058",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪酸在肝脏进行β-氧化不生成的化合物是",
+    "options": [
+      "H2O",
+      "乙酰CoA",
+      "脂酰CoA",
+      "NADH+H+",
+      "FADH2"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s059",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列关于血浆中的胆固醇酯正确的叙述是",
+    "options": [
+      "由小肠吸收入血",
+      "由血浆脂蛋白释出",
+      "由肝外组织释放入血",
+      "在血浆中经酶的催化生成",
+      "由肝脏合成后释放入血"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s060",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "HDL 的生理功能是",
+    "options": [
+      "转运内源性TG",
+      "转运外源性TG",
+      "将胆固醇从肝外组织转运至肝",
+      "从肝内到肝外组织转运胆固醇",
+      "运输自由的脂酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s061",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列对葡萄糖有氧氧化和脂肪酸β-氧化的比较中，错误的是",
+    "options": [
+      "酶系均存在线粒体和细胞质中",
+      "乙酰辅酶A 为二者的共同中间产物",
+      "三羧酸循环为共有的代谢途径",
+      "肝脏主要通过葡萄糖有氧氧化功能",
+      "单位重量葡萄糖氧化产能少于单位重量脂肪酸氧化"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s062",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列化合物，哪项是乙酰CoA 羧化酶的别构激活剂",
+    "options": [
+      "异柠檬酸",
+      "脂酰CoA",
+      "胰高血糖素",
+      "葡萄糖",
+      "乙酰乙酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s063",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "合成胆固醇的酶系分布于",
+    "options": [
+      "线粒体+光面内质网",
+      "线粒体+高尔基体",
+      "细胞质+光面内质网",
+      "线粒体+溶酶体",
+      "细胞质+高尔基体"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s064",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "胆固醇代谢在肝内的最终产物是",
+    "options": [
+      "7α-胆固醇",
+      "脂酰CoA",
+      "结合胆汁酸",
+      "维生素D3",
+      "胆色素"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s065",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "肝内脂肪大量动员时，生成的乙酰辅酶A 主要转变为",
+    "options": [
+      "胆固醇",
+      "葡萄糖",
+      "脂酸",
+      "酮体",
+      "胆固醇酯"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s066",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列化合物是乙酰CoA 羧化酶的别构抑制剂的是",
+    "options": [
+      "柠檬酸",
+      "异柠檬酸",
+      "ATP",
+      "乙酰CoA",
+      "长链脂酰CoA"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s067",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "参与胆固醇逆向转运的血浆脂蛋白是",
+    "options": [
+      "CM",
+      "LDL",
+      "HDL",
+      "VLDL",
+      "IDL"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s068",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪酸和胆固醇合成过程中的供氢体NADPH 主要来自",
+    "options": [
+      "糖酵解",
+      "磷酸戊糖通路",
+      "糖的有氧氧化",
+      "脂类代谢",
+      "氨基酸分解代谢"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s069",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列对脂肪酸生物合成的描述中，正确的是",
+    "options": [
+      "脂肪酸主要是在线粒体内合成",
+      "脂肪酸合成是脂酸β-氧化的逆过程",
+      "脂肪酸的生物合成由NADH 提供氢",
+      "脂肪酸的合成是以丙二酰CoA 为中心的一种连续性缩合作用",
+      "脂肪酸生物合成的产物是硬脂酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s070",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列属于多不饱和脂肪酸的是",
+    "options": [
+      "油酸、软脂酸",
+      "软脂酸、亚油酸",
+      "亚油酸、亚麻酸",
+      "油酸、亚油酸",
+      "硬脂酸、花生四烯酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s071",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "肝脏输出肝内合成的甘油三酯的形式是",
+    "options": [
+      "直接释放",
+      "参与合成CM 形式",
+      "参与合成HDL 形式",
+      "参与合成VLDL 形式",
+      "参与合成LDL"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s072",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "胆固醇生物合成不需要",
+    "options": [
+      "乙酰CoA",
+      "NADPH",
+      "ATP",
+      "HMG-CoA 还原酶",
+      "HMG-CoA 裂解酶"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s073",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "合成磷脂酰胆碱时所需的活性胆碱是",
+    "options": [
+      "ADP-胆碱",
+      "GDP-胆碱",
+      "UDP-胆碱",
+      "CDP-胆碱",
+      "TDP-胆碱"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s074",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "长期不食用植物油，会缺乏下列哪种物质",
+    "options": [
+      "亚麻酸",
+      "油酸",
+      "棕榈酸",
+      "硬脂酸",
+      "软脂酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s075",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪酸合成酶催化合成的脂肪酸只能是",
+    "options": [
+      "硬脂酸",
+      "20 碳脂酸",
+      "15 碳脂酸",
+      "软脂酸",
+      "不饱和脂肪酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s076",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪酸进行β-氧化的部位是",
+    "options": [
+      "线粒体内膜上",
+      "线粒体基质内",
+      "微粒体",
+      "细胞质",
+      "细胞核"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s077",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪酸β-氧化中，以FAD 为辅基的酶催化的反应是",
+    "options": [
+      "脂酸活化",
+      "β-羟脂酰辅酶A 脱氢酶",
+      "还原不饱和脂酸",
+      "脂酰辅酶A 脱氢酶",
+      "以上都不是"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s078",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "血浆脂蛋白琼脂糖凝胶电泳，从负极到正极的电泳图谱顺序是",
+    "options": [
+      "CM→前β-脂蛋白→β-脂蛋白→α-脂蛋白",
+      "CM→α-脂蛋白→前β-脂蛋白→β-脂蛋白",
+      "α-脂蛋白→前β-脂蛋白→β-脂蛋白→CM",
+      "CM→β-脂蛋白→前β-脂蛋白→α-脂蛋白",
+      "α-脂蛋白→β-脂蛋白→前β-脂蛋白→CM"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s079",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "健康人饥饿3 天时，血浆代谢物浓度变化最大的可能是",
+    "options": [
+      "脂酸",
+      "葡萄糖",
+      "乙酰乙酸",
+      "亮氨酸",
+      "丙酮酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s080",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪酸合成时所需的氢来自",
+    "options": [
+      "NADH",
+      "NADPH",
+      "FADH2",
+      "FMNH2",
+      "UQH2"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s081",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "乙酰辅酶A 在细胞质中合成一分子软脂酸时需要NADPH 的分子数是",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s082",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "有抗动脉粥样硬化作用的脂蛋白是",
+    "options": [
+      "CM",
+      "LDL",
+      "VLDL",
+      "oxLDL",
+      "HDL"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s083",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "1mol 的HMG-CoA 生成需要多少乙酰CoA",
+    "options": [
+      "1mol",
+      "2mol",
+      "3mol",
+      "4mol",
+      "5mol"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s084",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "长期饥饿时大脑主要的能源物质是",
+    "options": [
+      "氨基酸",
+      "脂肪",
+      "葡萄糖",
+      "类脂",
+      "酮体"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s085",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列组织不能氧化利用脂肪酸的是",
+    "options": [
+      "脑",
+      "心肌",
+      "肝脏",
+      "肾脏",
+      "肌肉"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s086",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "胰岛素可促进脂肪合成的原因中，不正确的是",
+    "options": [
+      "可诱导脂酸合成酶的合成",
+      "可诱导ATP-柠檬酸裂解酶的合成",
+      "可诱导乙酰CoA 羧化酶的合成",
+      "使乙酰CoA 羧化酶磷酸化",
+      "促进游离脂肪酸进入脂肪组织"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s087",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "乙酰CoA 在肝脏中的直接代谢去路，不包括",
+    "options": [
+      "还原缩合生成脂肪酸",
+      "在线粒体内彻底氧化分解生成CO2和H2O",
+      "合成胆固醇",
+      "转化为生酮氨基酸",
+      "缩合生成酮体"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s088",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列对于血脂的叙述正确的是",
+    "options": [
+      "均不溶于水",
+      "主要以脂蛋白形式存在",
+      "都来自肝脏",
+      "与血细胞结合被运输",
+      "脂肪与清蛋白结合被转运"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s089",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "脂肪酰CoA 进行β-氧化的反应顺序为",
+    "options": [
+      "脱氢、脱水、再脱氢、硫解",
+      "硫解、脱氢、加水、再脱氢",
+      "脱氢、加水、再脱氢、硫解",
+      "脱氢、再脱氢、加水、硫解",
+      "加水、脱氢、硫解、再脱氢"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s090",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列物质，可作为磷脂酰胆碱和磷脂酰乙醇胺合成中的共同原料是",
+    "options": [
+      "Gly",
+      "SAM",
+      "Ser",
+      "Thr",
+      "Met"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s091",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，女，35 岁，1 型糖尿病，因出现抽搐等症状，送急诊，测定血液生化指标发现尿糖呈强阳性，血酮＞5mmol/L。出现抽搐等症状，应首先考虑",
+    "options": [
+      "缺乏维生素",
+      "酮症酸中毒",
+      "低血糖",
+      "高胆固醇血症",
+      "高脂血症"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s092",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，男，65 岁，近3 月来，步行200 米左右出现左小腿酸胀，疼痛，经休息后缓解。近1 个月，症状逐渐加重，出现间歇性跛行。到医院检查，查体左小腿皮温较低，足背动脉搏动较右侧弱。行超声检查，左侧腘动脉粥样斑块形成，80%狭窄。请问在血生化指标中，对动脉粥样斑块形成有抑制作用的是",
+    "options": [
+      "高密度脂蛋白",
+      "低密度脂蛋白",
+      "极低密度脂蛋白",
+      "甘油三酯",
+      "胆固醇"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s093",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，女，39 岁，主诉怕热多汗，心慌失眠，食欲亢进伴消瘦2 个月余。生化检查：血胆固醇1.8mmol/L（正常参考值2.8～6.0mmol/L），T3 18.2pg/ml（正常参考值1.45～3.48pg/ml），T4 14.4ng/dl（正常参考值0.89～1.76ng/dl）。甲状腺彩超见双侧甲状腺弥漫性肿大。诊断为甲状腺功能亢进。患者的胆固醇偏低，是由于甲状腺素促进胆固醇向其最主要的代谢去路转化，此代谢去路是",
+    "options": [
+      "氧化分解",
+      "转化为性激素",
+      "转化为维生素D3",
+      "转化为胆汁酸",
+      "转化为胆固醇酯"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s094",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，男，24 岁，患有1 型糖尿病，两天来出现恶心，面潮红，呼吸深快，且可闻到烂苹果味，渐发生神志模糊以至于昏迷入院，下列说法错误的是",
+    "options": [
+      "初步诊断为糖尿病酮症酸中毒",
+      "可能诱因是患者胰岛素使用不当",
+      "患者存在电解质代谢紊乱",
+      "患者存在糖和脂类代谢紊乱",
+      "患者血中的乳酸含量明显上升"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s095",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "胆固醇含量最多的脂蛋白，是导致动脉粥样硬化的主要危险因素是",
+    "options": [
+      "乳糜微粒",
+      "极低密度脂蛋白VLDL",
+      "低密度脂蛋白LDL",
+      "高密度脂蛋白",
+      "脂蛋白LPa"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s096",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "与动脉粥样硬化性心血管疾病负相关的脂蛋白是",
+    "options": [
+      "乳糜微粒",
+      "极低密度脂蛋白VLDL",
+      "低密度脂蛋白LDL",
+      "高密度脂蛋白",
+      "脂蛋白LPa"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s097",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "容易引起胰腺炎的脂蛋白是",
+    "options": [
+      "乳糜微粒",
+      "极低密度脂蛋白VLDL",
+      "低密度脂蛋白LDL",
+      "高密度脂蛋白",
+      "脂蛋白LPa"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s098",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "脂肪酸合成中二碳单位的直接供体是",
+    "options": [
+      "脂酰CoA",
+      "羟甲基戊二酸单酰CoA",
+      "丙二酰CoA",
+      "花生四烯酸",
+      "磷脂酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s099",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "脂肪酸的活化形式是",
+    "options": [
+      "脂酰CoA",
+      "羟甲基戊二酸单酰CoA",
+      "丙二酰CoA",
+      "花生四烯酸",
+      "磷脂酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s100",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "合成胆固醇及酮体的共同中间产物是",
+    "options": [
+      "脂酰CoA",
+      "羟甲基戊二酸单酰CoA",
+      "丙二酰CoA",
+      "花生四烯酸",
+      "磷脂酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s101",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "合成前列腺素及白三烯的前体物质是",
+    "options": [
+      "脂酰CoA",
+      "羟甲基戊二酸单酰CoA",
+      "丙二酰CoA",
+      "花生四烯酸",
+      "磷脂酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s102",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "既参与甘油二酯途径又参与CDP-甘油二酯途径合成甘油磷脂的物质是",
+    "options": [
+      "脂酰CoA",
+      "羟甲基戊二酸单酰CoA",
+      "丙二酰CoA",
+      "花生四烯酸",
+      "磷脂酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s103",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "酮体氧化和三羧酸循环中都需要的物质是",
+    "options": [
+      "HMG-CoA",
+      "琥珀酰CoA",
+      "磷酸二羟丙酮",
+      "β-羟丁酸",
+      "乙酰乙酰CoA"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s104",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "甘油和糖分解代谢的共同中间产物是",
+    "options": [
+      "HMG-CoA",
+      "琥珀酰CoA",
+      "磷酸二羟丙酮",
+      "β-羟丁酸",
+      "乙酰乙酰CoA"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s105",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "磷脂酰胆碱和磷脂酰乙醇胺合成中共同的原料是",
+    "options": [
+      "HMG-CoA",
+      "丝氨酸",
+      "乙酰CoA",
+      "乙醇胺",
+      "胆碱"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s106",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "合成胆固醇的唯一碳源是",
+    "options": [
+      "HMG-CoA",
+      "丝氨酸",
+      "乙酰CoA",
+      "乙醇胺",
+      "胆碱"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s107",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "组成磷脂酰乙醇胺的是",
+    "options": [
+      "HMG-CoA",
+      "丝氨酸",
+      "乙酰CoA",
+      "乙醇胺",
+      "胆碱"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s108",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在细胞质中进行的是",
+    "options": [
+      "糖酵解",
+      "脂肪酸β-氧化",
+      "核酸合成",
+      "蛋白质合成",
+      "尿素合成"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s109",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在细胞质和线粒体进行的是",
+    "options": [
+      "糖酵解",
+      "脂肪酸β-氧化",
+      "核酸合成",
+      "蛋白质合成",
+      "尿素合成"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s110",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在线粒体中进行的是",
+    "options": [
+      "糖酵解",
+      "脂肪酸β-氧化",
+      "核酸合成",
+      "蛋白质合成",
+      "尿素合成"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s111",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "催化脂肪细胞中甘油三酯水解的酶是",
+    "options": [
+      "脂酰CoA 合成酶",
+      "HMG-CoA 合成酶",
+      "乙酰CoA 羧化酶",
+      "激素敏感性甘油三酯脂肪酶",
+      "磷脂酶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s112",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "催化乙酰CoA 转变成丙二酰CoA 的酶是",
+    "options": [
+      "脂酰CoA 合成酶",
+      "HMG-CoA 合成酶",
+      "乙酰CoA 羧化酶",
+      "激素敏感性甘油三酯脂肪酶",
+      "磷脂酶"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s113",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "催化脂肪酸氧化分解前活化的酶是",
+    "options": [
+      "脂酰CoA 合成酶",
+      "HMG-CoA 合成酶",
+      "乙酰CoA 羧化酶",
+      "激素敏感性甘油三酯脂肪酶",
+      "磷脂酶"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s114",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "参与酮体合成的酶是",
+    "options": [
+      "脂酰CoA 合成酶",
+      "HMG-CoA 合成酶",
+      "乙酰CoA 羧化酶",
+      "激素敏感性甘油三酯脂肪酶",
+      "磷脂酶"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s115",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "内质网内延长脂肪酸碳链的二碳单位是",
+    "options": [
+      "乙酰辅酶A",
+      "乙酰乙酰辅酶A",
+      "丙二酰辅酶A",
+      "草酰乙酸",
+      "葡萄糖"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s116",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "体内合成胆固醇的主要原料是",
+    "options": [
+      "乙酰辅酶A",
+      "乙酰乙酰辅酶A",
+      "丙二酰辅酶A",
+      "草酰乙酸",
+      "葡萄糖"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s117",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "将肌肉中的氨以无毒形式运送至肝脏的是",
+    "options": [
+      "丙氨酸-葡萄糖循环",
+      "柠檬酸-丙酮酸循环",
+      "三羧酸循环",
+      "鸟氨酸循环",
+      "乳酸循环"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s118",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "为机体合成脂肪酸提供NADPH 的是",
+    "options": [
+      "丙氨酸-葡萄糖循环",
+      "柠檬酸-丙酮酸循环",
+      "三羧酸循环",
+      "鸟氨酸循环",
+      "乳酸循环"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s119",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "维生素D 的前体是",
+    "options": [
+      "胆固醇",
+      "酮体",
+      "硬脂酸",
+      "HMG-CoA",
+      "花生四烯酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s120",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "前列腺素的前体是",
+    "options": [
+      "胆固醇",
+      "酮体",
+      "硬脂酸",
+      "HMG-CoA",
+      "花生四烯酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s121",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "L-谷氨酸脱氢酶的变构激活剂是",
+    "options": [
+      "AMP",
+      "ADP",
+      "ATP",
+      "G-6-P",
+      "柠檬酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s122",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "乙酰CoA 羧化酶的变构激活剂是",
+    "options": [
+      "AMP",
+      "ADP",
+      "ATP",
+      "G-6-P",
+      "柠檬酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s123",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "存在于毛细血管内皮细胞表面的酶是",
+    "options": [
+      "脂酰CoA 脱氢酶",
+      "乙酰CoA 羧化酶",
+      "HMG-CoA 还原酶",
+      "脂蛋白脂酶",
+      "肉碱脂酰转移酶Ⅰ"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s124",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "存在于线粒体基质中的酶是",
+    "options": [
+      "脂酰CoA 脱氢酶",
+      "乙酰CoA 羧化酶",
+      "HMG-CoA 还原酶",
+      "脂蛋白脂酶",
+      "肉碱脂酰转移酶Ⅰ"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s125",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "存在于线粒体外膜上的酶是",
+    "options": [
+      "脂酰CoA 脱氢酶",
+      "乙酰CoA 羧化酶",
+      "HMG-CoA 还原酶",
+      "脂蛋白脂酶",
+      "肉碱脂酰转移酶Ⅰ"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s126",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "存在于内质网中的酶是",
+    "options": [
+      "脂酰CoA 脱氢酶",
+      "乙酰CoA 羧化酶",
+      "HMG-CoA 还原酶",
+      "脂蛋白脂酶",
+      "肉碱脂酰转移酶Ⅰ"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s127",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "存在于细胞质中的酶是",
+    "options": [
+      "脂酰CoA 脱氢酶",
+      "乙酰CoA 羧化酶",
+      "HMG-CoA 还原酶",
+      "脂蛋白脂酶",
+      "肉碱脂酰转移酶Ⅰ"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s128",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "与动脉粥样硬化发生呈反比的是",
+    "options": [
+      "CM",
+      "VLDL",
+      "IDL",
+      "LDL",
+      "HDL"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s129",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "甘油三酯含量最高的是",
+    "options": [
+      "CM",
+      "VLDL",
+      "IDL",
+      "LDL",
+      "HDL"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s130",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "主要负责从肝脏向外周组织运输胆固醇的是",
+    "options": [
+      "CM",
+      "VLDL",
+      "IDL",
+      "LDL",
+      "HDL"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s131",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "长期饥饿时，肌肉的主要能源来自",
+    "options": [
+      "肝糖原",
+      "脂酸",
+      "甘油",
+      "乳酸",
+      "氨基酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-s132",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "空腹过夜时，血糖来自",
+    "options": [
+      "肝糖原",
+      "脂酸",
+      "甘油",
+      "乳酸",
+      "氨基酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x001",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "合成磷脂的原料有（ ）",
+    "options": [
+      "乙醇胺",
+      "S-腺苷蛋氨酸",
+      "不饱和脂肪酸",
+      "饱和脂肪酸",
+      "乙酰CoA"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x002",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "与脂类消化吸收有关的器官是（ ）",
+    "options": [
+      "肝",
+      "小肠",
+      "胆囊",
+      "胰腺",
+      "胸腺"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x003",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "软脂酸合成与软脂酰CoA 的β-氧化的不同之处是（ ）",
+    "options": [
+      "合成部位在胞液",
+      "辅助因子有生物素",
+      "有CO2参与反应",
+      "脂肪酸合成酶系的催化",
+      "在脂酰基载体蛋白上进行"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x004",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "脂肪消化后产物可为（ ）",
+    "options": [
+      "甘油一酯",
+      "甘油",
+      "脂肪酸",
+      "溶血卵磷脂",
+      "胆固醇"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x005",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "酮体生成时，需要的酶有（ ）",
+    "options": [
+      "HMGCoA 合成酶",
+      "HMGCoA 还原酶",
+      "HMGCoA 裂解酶",
+      "乙酰基转移酶",
+      "乙酰乙酰硫激酶"
+    ],
+    "answer": [
+      1,
+      3,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x006",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "胆固醇在体内可转化成（ ）",
+    "options": [
+      "胆汁酸",
+      "VitD3",
+      "肾上腺素",
+      "糖皮质激素",
+      "性激素"
+    ],
+    "answer": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x007",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "人体必需的脂肪酸有（ ）",
+    "options": [
+      "亚油酸",
+      "α-亚麻酸",
+      "月桂酸",
+      "油酸",
+      "软脂酸"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x008",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "存在于脂蛋白颗粒核心的是（ ）",
+    "options": [
+      "甘油三酯",
+      "磷脂",
+      "胆固醇酯",
+      "载脂蛋白",
+      "胆固醇"
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x009",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "能促进脂肪酸合成的是（ ）",
+    "options": [
+      "柠檬酸",
+      "乙酰CoA",
+      "肾上腺素",
+      "异柠檬酸",
+      "胰岛素"
+    ],
+    "answer": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x010",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "酮体是脂肪酸在肝脏氧化分解时正常的代谢产物它包括（ ）",
+    "options": [
+      "乙酰乙酸",
+      "β-羟丁酸",
+      "丙酮酸",
+      "乙酰CoA",
+      "丙酮"
+    ],
+    "answer": [
+      1,
+      2,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x011",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "磷脂酸是（ ）",
+    "options": [
+      "甘油三酯合成时中间产物",
+      "磷脂酰肌醇合成时中间产物",
+      "卵磷脂在磷脂酶C 的作用下可生成磷脂酸",
+      "磷脂酸接受CDP-胆碱中的胆碱就转变为卵磷脂",
+      "是脂肪酸合成中间产物"
+    ],
+    "answer": [
+      1,
+      2,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x012",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "溶血卵磷脂是（ ）",
+    "options": [
+      "磷脂酶A1 催化卵磷脂水解后生成",
+      "磷脂酶C 催化卵磷脂水解后生成",
+      "磷脂酶D 催化卵磷脂水解后生成",
+      "卵磷脂胆固醇酰基转移酶催化卵磷脂进行脂酰基转化后生成",
+      "磷脂酶A2 催化卵磷脂水解后生成"
+    ],
+    "answer": [
+      1,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x013",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列哪种载脂蛋白是构成脂蛋白VLDL 成份（ ）",
+    "options": [
+      "Apo AI",
+      "Apo AⅡ",
+      "Apo B100",
+      "Apo CⅡ",
+      "Apo CⅢ"
+    ],
+    "answer": [
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x014",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "主要转运甘油三酯的是（ ）",
+    "options": [
+      "β-脂蛋白",
+      "前β-脂蛋白",
+      "α-脂蛋白",
+      "乳糜微粒",
+      "白蛋白"
+    ],
+    "answer": [
+      2,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x015",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "胆固醇的合成需要（ ）",
+    "options": [
+      "NADPH",
+      "HMGCoA 合成酶",
+      "NAD+",
+      "乙酰CoA",
+      "CO2"
+    ],
+    "answer": [
+      1,
+      2,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x016",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "脂肪酸的β-氧化需（ ）",
+    "options": [
+      "FAD",
+      "NADP+",
+      "NAD+",
+      "CoA",
+      "H2O"
+    ],
+    "answer": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x017",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "与动脉粥样硬化正相关的血浆脂蛋白有（ ）",
+    "options": [
+      "VLDL",
+      "LDL",
+      "CM",
+      "HDL",
+      "IDL"
+    ],
+    "answer": [
+      1,
+      2,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x018",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列主要在肝中进行代谢的有（ ）",
+    "options": [
+      "胆固醇合成",
+      "脂肪酸合成",
+      "HDL 合成",
+      "酮体分解",
+      "脂酰CoA β-氧化"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x019",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "调节脂肪代谢激素叙述正确的是（ ）",
+    "options": [
+      "肾上腺素促进脂肪分解",
+      "前列腺促进脂肪分解",
+      "胰岛素抑制脂肪合成",
+      "去甲肾上腺素促进脂肪合成",
+      "胰高血糖素促进脂肪分解"
+    ],
+    "answer": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x020",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "有些组织能充分利用酮体作为能源是因为这些组织含有（ ）",
+    "options": [
+      "琥珀酰CoA 转硫酶",
+      "乙酰乙酰CoA 硫解酶",
+      "乙酰乙酸硫激酶",
+      "HMGCoA 裂解酶",
+      "HMGCoA 合成酶"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x021",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "饥饿时代谢特点是（ ）",
+    "options": [
+      "脂肪组织脂解增加",
+      "肝酮体生成增加",
+      "肝糖异生增加",
+      "蛋白质合成",
+      "脂肪酸的生物合成增加"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-07-x022",
+    "subject": "生物化学",
+    "chapter": "脂质代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "LDL 受体（ ）",
+    "options": [
+      "肝及肝外组织细胞膜表面广泛存在",
+      "能特异识别含有ApoB 或ApoE 的脂蛋白",
+      "LDL 通过其载脂蛋白与受体结合",
+      "血浆中LDL 可被巨噬细胞清除",
+      "LDL 受体缺陷与酮症酸中毒的发生有关"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explain": ""
+  }
+]

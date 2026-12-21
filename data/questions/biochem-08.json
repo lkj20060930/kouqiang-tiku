@@ -1,0 +1,2833 @@
+[
+  {
+    "id": "biochem-08-s001",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列选项中不属于蛋白质组学的研究范畴的是(   )",
+    "options": [
+      "蛋白质的定位",
+      "蛋白质的相互作用",
+      "基因组DNA 序列测定",
+      "蛋白质的结构与功能",
+      "特定时空的蛋白质表达谱"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s002",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "用亮氨酸喂养实验性糖尿病犬时，下列哪种物质从尿中排出增加(   )",
+    "options": [
+      "酮体",
+      "脂肪",
+      "乳酸",
+      "葡萄糖",
+      "非必需氨基酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s003",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "体内活性硫酸根是指(   )",
+    "options": [
+      "PAPS",
+      "GABA",
+      "GSH",
+      "GSSG",
+      "SAM"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s004",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪种物质是肝细胞特异合成的(   )",
+    "options": [
+      "脂肪",
+      "蛋白质",
+      "糖原",
+      "尿素",
+      "ATP"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s005",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "催化α-酮戊二酸和氨生成谷氨酸的酶是(   )",
+    "options": [
+      "谷氨酸脱羧酶",
+      "谷草转氨酶",
+      "谷氨酸脱氢酶",
+      "谷氨酰胺转肽酶",
+      "谷氨酰胺合成酶"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s006",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "质谱技术对物质进行定性分析是通过检测(   )",
+    "options": [
+      "质量",
+      "质荷比",
+      "电荷数",
+      "碳氢比",
+      "原子组成"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s007",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "动态生物化学阶段，对生物体内主要物质的代谢途径已基本确定，其中包括(   )",
+    "options": [
+      "脂肪酸β-氧化",
+      "体外合成嘌呤",
+      "体外合成尿素",
+      "提出了蛋白质分子结构的多肽学说",
+      "发现酵母发酵可产生醇并产生CO2"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s008",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "体内氨基酸代谢库中，游离的氨基酸的主要去路是(   )",
+    "options": [
+      "合成胺类",
+      "合成蛋白质",
+      "分解产生能量",
+      "参与许多含氮物质的合成",
+      "脱去氨基生成相应的α-酮酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s009",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "白化病是由哪种酶缺陷造成(   )",
+    "options": [
+      "苯丙氨酸转氨酶",
+      "酪氨酸酶",
+      "苯丙氨酸羟化酶",
+      "苯丙酮酸脱氢酶",
+      "酪氨酸羟化酶"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s010",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "由肌肉组织通过血液向肝进行转运的过程是(   )",
+    "options": [
+      "三羧酸循环",
+      "鸟氨酸循环",
+      "甲硫氨酸循环",
+      "γ-谷氨酰基循环",
+      "丙氨酸-葡萄糖循环"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s011",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "某同学拟研究高脂血症患者的非编码RNA 对胆固醇代谢的调控作用，应首先选择进行非编码RNA 的差异表达分析的组学是(   )",
+    "options": [
+      "微阵列分析",
+      "转录组测序（RNA-seq）分析",
+      "磁共振分析",
+      "基因组测序分析",
+      "液相色谱/质谱分析"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s012",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "合成尿素首步反应的产物是(   )",
+    "options": [
+      "鸟氨酸",
+      "氨基甲酰磷酸",
+      "瓜氨酸",
+      "精氨酸",
+      "天冬氨酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s013",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "肾脏中产生的氨主要来自(   )",
+    "options": [
+      "胺的氧化",
+      "氨基酸的联合脱氨基",
+      "氨基酸的氧化脱氨基",
+      "谷氨酰胺的水解",
+      "尿素的水解"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s014",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "鸟氨酸循环中，合成尿素的第二分子氨来自(   )",
+    "options": [
+      "半胱氨酸",
+      "谷氨酸",
+      "天冬酰胺",
+      "天冬氨酸",
+      "氨基甲酰磷酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s015",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "胰液中的蛋白水解酶最初以酶原形式存在其意义是(   )",
+    "options": [
+      "抑制蛋白酶的分泌",
+      "缺乏适当的酶原激活剂",
+      "促进蛋白酶的分泌",
+      "避免胰腺自身被消化",
+      "抑制蛋白质发挥消化作用"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s016",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "经转氨基作用生成草酰乙酸的氨基酸是(   )",
+    "options": [
+      "色氨酸",
+      "酪氨酸",
+      "丙氨酸",
+      "谷氨酸",
+      "天冬氨酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s017",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "谷胱甘肽的功能主要是(   )",
+    "options": [
+      "参与氧化还原反应",
+      "脱羧基反应",
+      "脱氨基反应",
+      "甲基化反应",
+      "磷酸化反应"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s018",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪个不是一碳单位(   )",
+    "options": [
+      "甲基",
+      "甲烯基",
+      "甲炔基",
+      "甲酰基",
+      "一氧化碳"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s019",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列选项中不属于人类基因组计划的描述范畴的是(   )",
+    "options": [
+      "蛋白质的定位",
+      "人类基因组特征",
+      "人类基因遗传图谱",
+      "人类基因组物理图谱",
+      "基因组DNA 序列测定"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s020",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "经脱羧基作用后生成γ-氨基丁酸的是(   )",
+    "options": [
+      "半胱氨酸",
+      "谷氨酸",
+      "甘氨酸",
+      "谷氨酰胺",
+      "天冬氨酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s021",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "合成一分子尿素需要消耗的ATP 数量是(   )",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s022",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "组氨酸生成组胺是通过(   )",
+    "options": [
+      "脱氨基作用",
+      "氧化作用",
+      "还原作用",
+      "脱羧基作用",
+      "转氨基作用"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s023",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "γ-氨基丁酸（GABA）是哪种氨基酸脱羧的产物(   )",
+    "options": [
+      "谷氨酸",
+      "天冬氨酸",
+      "甘氨酸",
+      "色氨酸",
+      "精氨酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s024",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列选项中不属于必需氨基酸的是(   )",
+    "options": [
+      "色氨酸",
+      "缬氨酸",
+      "酪氨酸",
+      "亮氨酸",
+      "苯丙氨酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s025",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "甲硫氨酸循环的需要维生素(   )",
+    "options": [
+      "维生素PP",
+      "生物素",
+      "CoA",
+      "维生素B12",
+      "吡哆醛"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s026",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "通过鸟氨酸循环生成尿素时，其分子中的两个氮原子，一个直接来自游离的氮，另一个直接来源于(   )",
+    "options": [
+      "瓜氨酸",
+      "鸟氨酸",
+      "精氨酸",
+      "甘氨酸",
+      "天冬氨酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s027",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "人体血氨的主要代谢去路是(   )",
+    "options": [
+      "在肝脏中合成尿酸",
+      "在肝脏中合成尿素",
+      "在肾脏中合成尿素",
+      "在肾脏中合成尿嘧啶",
+      "氨直接从尿液中排出"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s028",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列哪一个氨基酸为必需氨基酸(   )",
+    "options": [
+      "苯丙氨酸",
+      "半胱氨酸",
+      "胱氨酸",
+      "谷氨酸",
+      "精氨酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s029",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在三羧酸循环和尿素循环中存在的共同中间产物为(   )",
+    "options": [
+      "草酰乙酸",
+      "丙酮酸",
+      "延胡索酸",
+      "柠檬酸",
+      "苹果酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s030",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "20 世纪50 年代，苏联生物化学家提出生物化学的发展的三个阶段，下列不属于三个阶段的是(   )",
+    "options": [
+      "分子生物学阶段",
+      "动态生物化学阶段",
+      "机能生物化学阶段",
+      "叙述生物化学阶段",
+      "物理生物化学阶段"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s031",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列研究不是中国科学家对生物化学发展的贡献的是(   )",
+    "options": [
+      "合成了酵母丙氨酰tRNA",
+      "tRNA 的序列和结构被确立",
+      "解析出猪胰岛素的晶体结构",
+      "创立了血滤液的制备和血糖测定法",
+      "用定量分析方法研究抗原抗体反应机制"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s032",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "原核生物大肠埃希菌转录时，参与转录起始的酶是(   )",
+    "options": [
+      "解链酶",
+      "引物酶",
+      "RNA 聚合酶Ⅱ",
+      "RNA 聚合酶全酶",
+      "RNA 聚合酶核心酶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s033",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "5-羟色胺的前体氨基酸是(   )",
+    "options": [
+      "赖氨酸",
+      "色氨酸",
+      "甘氨酸",
+      "酪氨酸",
+      "半胱氨酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s034",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "通过磷酸化修饰激活的酶是(   )",
+    "options": [
+      "糖原合酶",
+      "丙酮酸激酶",
+      "磷酸果糖激酶",
+      "糖原磷酸化酶",
+      "乙酰CoA 羧化酶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s035",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "人体的营养非必需氨基酸是(   )",
+    "options": [
+      "赖氨酸",
+      "甲硫氨酸",
+      "谷氨酸",
+      "亮氨酸",
+      "缬氨酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s036",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "可经脱氨基作用直接生成α-酮戊二酸的氨基酸是(   )",
+    "options": [
+      "丙氨酸",
+      "谷氨酸",
+      "丝氨酸",
+      "色氨酸",
+      "甘氨酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s037",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "饥饿时减弱的生理过程是(   )",
+    "options": [
+      "脂肪动员",
+      "胰岛素分泌",
+      "肝脏糖异生",
+      "肌肉蛋白质降解",
+      "胰高血糖素分泌"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s038",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "主要水解底物蛋白质中由精氨酸羧基构成的肽键的酶是(   )",
+    "options": [
+      "肠激酶",
+      "胰蛋白酶",
+      "糜蛋白酶",
+      "胃蛋白酶",
+      "弹性蛋白酶"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s039",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "体内产生游离NH3的主要方式(   )",
+    "options": [
+      "转氨基作用",
+      "脱水脱氨基作用",
+      "联合脱氨基作用",
+      "腐败作用",
+      "氧化脱氨基作用"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s040",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "正常成人进食富含精氨酸的蛋白质，测定血和尿液中化学成分时发现(   )",
+    "options": [
+      "尿素增加",
+      "尿酸增加",
+      "肌酐增加",
+      "肌酸增加",
+      "丙酮酸增加"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s041",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "尿素生成的限速酶是(   )",
+    "options": [
+      "精氨酸酶",
+      "CPS-Ⅰ",
+      "CPS-Ⅱ",
+      "精氨酸代琥珀酸合成酶",
+      "鸟氨酸氨基甲酰转移酶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s042",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列研究中可以看作是生物化学发展史上第三阶段的标志性研究的是(   )",
+    "options": [
+      "蛋白质合成过程",
+      "RNA 的转录过程",
+      "tRNA 结构的确立",
+      "tRNA 序列的确立",
+      "遗传物质DNA 的研究"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s043",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列选项中不属于糖组学研究范畴的是(   )",
+    "options": [
+      "糖基化位点分析",
+      "聚糖的结构信息",
+      "糖代谢的生物过程",
+      "蛋白糖基化功能分析",
+      "编码糖蛋白的基因信息"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s044",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "Gly 和Ser 在分解代谢中形成的一碳单位均为(   )",
+    "options": [
+      "二氧化碳",
+      "—CH3",
+      "＝CH2",
+      "≡CH",
+      "—CHO"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s045",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "转氨酶一般含有哪种维生素(   )",
+    "options": [
+      "B1",
+      "B2",
+      "B3",
+      "B5",
+      "B6"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s046",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "转氨基作用可生成谷氨酸的α-酮酸是(   )",
+    "options": [
+      "丙酮酸",
+      "草酰乙酸",
+      "乙酰乙酸",
+      "苯丙酮酸",
+      "α-酮戊二酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s047",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于氨基酸代谢的错误论述是(   )",
+    "options": [
+      "氨基酸的吸收是耗能的主动转运",
+      "氨基酸经脱氨基后生成α-酮酸和氨",
+      "转氨基作用是各种氨基酸共有的代谢途径",
+      "氨基酸脱氨基的主要方式是联合脱氨基作用",
+      "通过氨基酸脱羧，可以合成一些重要的含氮化合物"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s048",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列关于苯丙酮尿症的叙述，正确的是(   )",
+    "options": [
+      "由于酪氨酸酶先天缺陷造成",
+      "由于丙氨酸羟化酶先天缺陷造成",
+      "由于酪氨酸羟化酶先天缺陷造成",
+      "由于苯丙酮酸羟化酶先天缺陷造成",
+      "由于苯丙氨酸羟化酶先天缺陷造成"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s049",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "食物蛋白质的互补作用是(   )",
+    "options": [
+      "几种蛋白质食物混合食用，提高营养价值",
+      "脂肪与蛋白质食物混合食用，提高营养价值",
+      "糖、脂肪和蛋白质几种食物混合食用，提供营养价值",
+      "供应各种维生素，可节约食物蛋白质的摄入量",
+      "用蛋白质食物代替脂肪性高的食物，提高营养价值"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s050",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "苯丙酮尿症患者是由于缺乏(   )",
+    "options": [
+      "苯丙氨酸转氨酶",
+      "酪氨酸酶",
+      "苯丙氨酸羟化酶",
+      "苯丙酮酸脱氢酶",
+      "酪氨酸羟化酶"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s051",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下面关于必需氨基酸的叙述错误的是(   )",
+    "options": [
+      "食物蛋白质的营养价值取决于其中所含必需氨基酸的有无和多少",
+      "人体所需要的氨基酸有8 种，其中包括半胱氨酸和酪氨酸",
+      "必需氨基酸的必需性可因生理状态而改变",
+      "动物的种类不同，其所需要的必需氨基酸也不同",
+      "植物含有人体所必需的各种氨基酸，有些氨基酸是人体不能合成的"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s052",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "5-羟色胺的前体是(   )",
+    "options": [
+      "胆碱",
+      "胆胺",
+      "色氨酸",
+      "酪氨酸",
+      "丝氨酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s053",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在代谢的研究中，第一个被阐明的循环途径是(   )",
+    "options": [
+      "鸟氨酸循环",
+      "三羧酸循环",
+      "丙氨酸-葡萄糖循环",
+      "Cori 循环",
+      "尿素的肠肝循环"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s054",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "体内非必需氨基酸合成的主要途径是(   )",
+    "options": [
+      "转氨基作用",
+      "联合脱氨基作用",
+      "嘌呤核苷酸循环",
+      "氧化脱氨基作用",
+      "还原脱氨基作用"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s055",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "仅在肝中合成的化合物是(   )",
+    "options": [
+      "糖原",
+      "尿素",
+      "脂肪酸",
+      "胆固醇",
+      "血浆蛋白"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s056",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "将肌肉中的氨以无毒形式运送至肝脏的是(   )",
+    "options": [
+      "枸橼酸-丙酮酸循环",
+      "丙氨酸-葡萄糖循环",
+      "鸟氨酸循环",
+      "乳酸循环",
+      "三羧酸循环"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s057",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "N5-甲基四氢叶酸中的甲基只能用于合成(   )",
+    "options": [
+      "甲硫氨酸",
+      "嘧啶碱基",
+      "N5,N10-甲烯四氢叶酸",
+      "N5,N10-甲炔四氢叶酸",
+      "嘌呤碱基"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s058",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "患尿黑酸尿症的机体先天缺乏的酶是(   )",
+    "options": [
+      "酪氨酸酶",
+      "酪氨酸转氨酶",
+      "尿黑酸氧化酶",
+      "苯丙氨酸羟化酶",
+      "对羟苯丙酮酸氧化酶"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s059",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "核酶发现的大概时间是(   )",
+    "options": [
+      "20 世纪80 年代",
+      "20 世纪50 年代开始",
+      "20 世纪20 年代开始",
+      "18 世纪中叶至20 世纪初",
+      "17 世纪中叶至18 世纪中叶"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s060",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "能直接进行氧化脱氨基作用的氨基酸是(   )",
+    "options": [
+      "甘氨酸",
+      "天冬氨酸",
+      "谷氨酸",
+      "丝氨酸",
+      "丙氨酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s061",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列选项中不属于代谢组学研究范畴的是(   )",
+    "options": [
+      "蛋白质的定位、结构、功能、相互作用",
+      "生物体对环境变化作出的所有代谢应答的全貌",
+      "生物体对外源性物质的刺激作出的所有代谢应答的全貌",
+      "生物体对环境变化作出的所有代谢应答的动态变化过程",
+      "生物体对外源性物质作出的所有代谢应答的动态变化过程"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s062",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "关于丝氨酸在体内的生物转化过程，下列哪个说法是错误的(   )",
+    "options": [
+      "丝氨酸可在羟甲基转移酶的作用下转化生成N5,N10-甲烯四氢叶酸和甘氨酸",
+      "丝氨酸可转化生成丙酮酸，并进一步彻底氧化分解",
+      "丝氨酸可与CDP-甘油二酯直接缩合生成磷脂酰丝氨酸",
+      "丝氨酸可脱羧生成乙醇胺，并进一步生物转化合成磷脂酰乙醇胺",
+      "丝氨酸可在氨基甲酰磷酸合成酶Ⅱ的作用下转化生成氨基甲酰磷酸，并进一步生成嘧啶"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s063",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "有关RNA 合成的描述正确的是(   )",
+    "options": [
+      "转录起始需要引物",
+      "以DNA 双链为模板",
+      "模板阅读方向由5'至3'",
+      "按照中心法则，转录后的产物均为翻译的模板",
+      "新碱基的添加模板是A-U，T-A，C-G 碱基互补配对"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s064",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "蛋白质营养价值的高低取决于(   )",
+    "options": [
+      "必需氨基酸的种类",
+      "必需氨基酸的数量",
+      "非必需氨基酸的种类",
+      "非必需氨基酸的数量",
+      "必需氨基酸的种类、数量及比例"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s065",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "生物体内脱氨基主要方式是(   )",
+    "options": [
+      "直接脱氨基",
+      "联合脱氨基",
+      "转氨基",
+      "氧化脱氨",
+      "还原脱氨"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s066",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "与甲硫氨酸、胆碱、脱氧胸苷酸等合成有关的维生素是(   )",
+    "options": [
+      "维生素B6",
+      "维生素B12",
+      "维生素C",
+      "维生素PP",
+      "维生素A"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s067",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "苯丙酮尿症绝大多数是由于苯丙氨酸羟化酶基因点突变（多为错义突变），导致肝脏苯丙氨酸羟化酶缺乏，致使苯丙氨酸不能转变为酪氨酸而产生的先天性代谢缺陷病。苯丙氨酸羟化酶催化的反应是(   )",
+    "options": [
+      "天冬氨酸→苯丙氨酸",
+      "酪氨酸→苯丙氨酸",
+      "苯丙氨酸→酪氨酸",
+      "丙氨酸→苯丙氨酸",
+      "苯丙氨酸→苯丙酮酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s068",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "甲基的直接供体是(   )",
+    "options": [
+      "胆碱",
+      "N10-甲基四氢叶酸",
+      "甲硫氨酸",
+      "S-腺苷甲硫氨酸",
+      "肾上腺素"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s069",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "在肝细胞内尿素合成的部位是(   )",
+    "options": [
+      "线粒体",
+      "溶酶体",
+      "粗面内质网",
+      "滑面内质网",
+      "细胞质及线粒体"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s070",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "下列氨基酸经过转氨作用可生成草酰乙酸的是(   )",
+    "options": [
+      "谷氨酸",
+      "天冬氨酸",
+      "谷氨酰胺",
+      "天冬酰胺",
+      "甲硫氨酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s071",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "氨基酸分解产生的氨在体内储存及运输的主要形式是(   )",
+    "options": [
+      "天冬酰胺",
+      "谷氨酸",
+      "尿素",
+      "谷胱甘肽",
+      "谷氨酰胺"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s072",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A1",
+    "stem": "哪种氨基酸脱氨基产生草酰乙酸(   )",
+    "options": [
+      "谷氨酰胺",
+      "天冬氨酸",
+      "丝氨酸",
+      "谷氨酸",
+      "天冬酰胺"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s073",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "A2",
+    "stem": "患者，男，40 岁，黄疸，经检查诊断为病毒性肝炎。下列血清学检查最具诊断价值的酶是",
+    "options": [
+      "LDH1",
+      "LDH2",
+      "ALT",
+      "AST",
+      "LDH5"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s074",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "长期饥饿时，肌肉的主要能源来自(   )",
+    "options": [
+      "肝糖原",
+      "脂酸",
+      "甘油",
+      "乳酸",
+      "氨基酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s075",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "空腹过夜时，血糖来自(   )",
+    "options": [
+      "肝糖原",
+      "脂酸",
+      "甘油",
+      "乳酸",
+      "氨基酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s076",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "核苷酸之间的连接是(   )",
+    "options": [
+      "肽键",
+      "磷酸二酯键",
+      "N-C 糖苷键",
+      "酯键",
+      "氢键"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s077",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "碱基与核糖的连接是(   )",
+    "options": [
+      "肽键",
+      "磷酸二酯键",
+      "N-C 糖苷键",
+      "酯键",
+      "氢键"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s078",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "氨基酸与tRNA 的连接是(   )",
+    "options": [
+      "肽键",
+      "磷酸二酯键",
+      "N-C 糖苷键",
+      "酯键",
+      "氢键"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s079",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "氨基酸之间的连接是(   )",
+    "options": [
+      "肽键",
+      "磷酸二酯键",
+      "N-C 糖苷键",
+      "酯键",
+      "氢键"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s080",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "参与嘌呤合成的是(   )",
+    "options": [
+      "丝氨酸",
+      "精氨酸",
+      "甘氨酸",
+      "酪氨酸",
+      "谷氨酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s081",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "可在体内合成黑色素的是(   )",
+    "options": [
+      "丝氨酸",
+      "精氨酸",
+      "甘氨酸",
+      "酪氨酸",
+      "谷氨酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s082",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "尿素循环中出现的是(   )",
+    "options": [
+      "丝氨酸",
+      "精氨酸",
+      "甘氨酸",
+      "酪氨酸",
+      "谷氨酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s083",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "下列氨基酸属于生酮氨基酸的是(   )",
+    "options": [
+      "甘氨酸",
+      "丝氨酸",
+      "亮氨酸",
+      "组氨酸",
+      "异亮氨酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s084",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于生酮兼生糖氨基酸的是(   )",
+    "options": [
+      "甘氨酸",
+      "丝氨酸",
+      "亮氨酸",
+      "组氨酸",
+      "异亮氨酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s085",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "脱氨基转化为α-酮戊二酸的氨基酸是(   )",
+    "options": [
+      "丙氨酸",
+      "丝氨酸",
+      "谷氨酸",
+      "亮氨酸",
+      "甲硫氨酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s086",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "与提供甲基相关的氨基酸是(   )",
+    "options": [
+      "丙氨酸",
+      "丝氨酸",
+      "谷氨酸",
+      "亮氨酸",
+      "甲硫氨酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s087",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于支链氨酸的氨基酸是(   )",
+    "options": [
+      "丙氨酸",
+      "丝氨酸",
+      "谷氨酸",
+      "亮氨酸",
+      "甲硫氨酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s088",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "与磷脂代谢密切相关的氨基酸是(   )",
+    "options": [
+      "丙氨酸",
+      "丝氨酸",
+      "谷氨酸",
+      "亮氨酸",
+      "甲硫氨酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s089",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "牛磺酸来自(   )",
+    "options": [
+      "半胱氨酸",
+      "鸟氨酸",
+      "组氨酸",
+      "色氨酸",
+      "谷氨酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s090",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "氨基丁酸来自(   )",
+    "options": [
+      "半胱氨酸",
+      "鸟氨酸",
+      "组氨酸",
+      "色氨酸",
+      "谷氨酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s091",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "丙酮酸羧化支路的中间产物是(   )",
+    "options": [
+      "Gln",
+      "草酰乙酸",
+      "精氨酸代琥珀酸",
+      "琥珀酸",
+      "腺苷酸代琥珀酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s092",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "丙二酸的结构类似物是(   )",
+    "options": [
+      "Gln",
+      "草酰乙酸",
+      "精氨酸代琥珀酸",
+      "琥珀酸",
+      "腺苷酸代琥珀酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s093",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "尿素循环的中间产物是(   )",
+    "options": [
+      "Gln",
+      "草酰乙酸",
+      "精氨酸代琥珀酸",
+      "琥珀酸",
+      "腺苷酸代琥珀酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s094",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "磷酸吡哆醛作为辅酶参与(   )",
+    "options": [
+      "递氢作用",
+      "转氨基作用",
+      "转移一碳单位",
+      "转酰基作用",
+      "转移CO2作用"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s095",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "四氢叶酸作为辅酶参与(   )",
+    "options": [
+      "递氢作用",
+      "转氨基作用",
+      "转移一碳单位",
+      "转酰基作用",
+      "转移CO2作用"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s096",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "NAD＋作为辅酶参与(   )",
+    "options": [
+      "递氢作用",
+      "转氨基作用",
+      "转移一碳单位",
+      "转酰基作用",
+      "转移CO2作用"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s097",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "生物素作为辅酶参与(   )",
+    "options": [
+      "递氢作用",
+      "转氨基作用",
+      "转移一碳单位",
+      "转酰基作用",
+      "转移CO2作用"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s098",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "辅酶A 作为辅酶参与(   )",
+    "options": [
+      "递氢作用",
+      "转氨基作用",
+      "转移一碳单位",
+      "转酰基作用",
+      "转移CO2作用"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s099",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "代谢时能生成一碳单位的氨基酸是(   )",
+    "options": [
+      "甘氨酸",
+      "草酰乙酸",
+      "丙氨酸",
+      "α-酮戊二酸",
+      "谷氨酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s100",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "肌肉中产生氨的转运形式是(   )",
+    "options": [
+      "甘氨酸",
+      "草酰乙酸",
+      "丙氨酸",
+      "α-酮戊二酸",
+      "谷氨酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s101",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在细胞质中进行的是(   )",
+    "options": [
+      "糖酵解",
+      "脂肪酸β-氧化",
+      "核酸合成",
+      "蛋白质合成",
+      "尿素合成"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s102",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在细胞质和线粒体进行的是(   )",
+    "options": [
+      "糖酵解",
+      "脂肪酸β-氧化",
+      "核酸合成",
+      "蛋白质合成",
+      "尿素合成"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s103",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "在线粒体中进行的是(   )",
+    "options": [
+      "糖酵解",
+      "脂肪酸β-氧化",
+      "核酸合成",
+      "蛋白质合成",
+      "尿素合成"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s104",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "蛋白质组学常用的分离技术是(   )",
+    "options": [
+      "透析",
+      "盐析",
+      "液相色谱",
+      "亲和层析",
+      "聚丙烯酰胺凝胶电泳"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s105",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "代谢组学常用的分离技术是(   )",
+    "options": [
+      "透析",
+      "盐析",
+      "液相色谱",
+      "亲和层析",
+      "聚丙烯酰胺凝胶电泳"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s106",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于碱性氨基酸的是(   )",
+    "options": [
+      "色氨酸",
+      "胱氨酸",
+      "谷氨酸",
+      "赖氨酸",
+      "甲硫氨酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s107",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于酸性氨基酸的是(   )",
+    "options": [
+      "色氨酸",
+      "胱氨酸",
+      "谷氨酸",
+      "赖氨酸",
+      "甲硫氨酸"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s108",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "不直接参与蛋白质合成的氨基酸是(   )",
+    "options": [
+      "色氨酸",
+      "胱氨酸",
+      "谷氨酸",
+      "赖氨酸",
+      "甲硫氨酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s109",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "属于芳香族氨基酸的是(   )",
+    "options": [
+      "色氨酸",
+      "胱氨酸",
+      "谷氨酸",
+      "赖氨酸",
+      "甲硫氨酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s110",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "体内氨的储存及运输形式是(   )",
+    "options": [
+      "谷氨酸",
+      "谷氨酰胺",
+      "天冬酰胺",
+      "酪氨酸",
+      "甘氨酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s111",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "参与联合脱氨基反应的氨基酸是(   )",
+    "options": [
+      "谷氨酸",
+      "谷氨酰胺",
+      "天冬酰胺",
+      "酪氨酸",
+      "甘氨酸"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s112",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "由苯丙氨酸代谢而来的氨基酸是(   )",
+    "options": [
+      "谷氨酸",
+      "谷氨酰胺",
+      "天冬酰胺",
+      "酪氨酸",
+      "甘氨酸"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s113",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "催化二氧化碳和氨生成氨基甲酰磷酸的是(   )",
+    "options": [
+      "氨基甲酰磷酸合成酶Ⅰ",
+      "精氨酸代琥珀酸裂解酶",
+      "鸟氨酸氨基甲酰转移酶",
+      "精氨酸酶",
+      "精氨酸代琥珀酸合成酶"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s114",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "催化天冬氨酸进入鸟氨酸循环的是(   )",
+    "options": [
+      "氨基甲酰磷酸合成酶Ⅰ",
+      "精氨酸代琥珀酸裂解酶",
+      "鸟氨酸氨基甲酰转移酶",
+      "精氨酸酶",
+      "精氨酸代琥珀酸合成酶"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s115",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "催化生成精氨酸的是(   )",
+    "options": [
+      "氨基甲酰磷酸合成酶Ⅰ",
+      "精氨酸代琥珀酸裂解酶",
+      "鸟氨酸氨基甲酰转移酶",
+      "精氨酸酶",
+      "精氨酸代琥珀酸合成酶"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s116",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "催化精氨酸裂解生成尿素和鸟氨酸的是(   )",
+    "options": [
+      "氨基甲酰磷酸合成酶Ⅰ",
+      "精氨酸代琥珀酸裂解酶",
+      "鸟氨酸氨基甲酰转移酶",
+      "精氨酸酶",
+      "精氨酸代琥珀酸合成酶"
+    ],
+    "answer": [
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s117",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "L-谷氨酸脱氢酶的变构激活剂是(   )",
+    "options": [
+      "AMP",
+      "ADP",
+      "ATP",
+      "G-6-P",
+      "柠檬酸"
+    ],
+    "answer": [
+      2
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s118",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "乙酰CoA 羧化酶的变构激活剂是(   )",
+    "options": [
+      "AMP",
+      "ADP",
+      "ATP",
+      "G-6-P",
+      "柠檬酸"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s119",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "缺乏苯丙氨酸羟化酶可致(   )",
+    "options": [
+      "白化病",
+      "尿黑酸血症",
+      "苯丙酮尿症",
+      "缺铁性贫血",
+      "巨幼红细胞贫血"
+    ],
+    "answer": [
+      3
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s120",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "缺乏酪氨酸酶可致(   )",
+    "options": [
+      "白化病",
+      "尿黑酸血症",
+      "苯丙酮尿症",
+      "缺铁性贫血",
+      "巨幼红细胞贫血"
+    ],
+    "answer": [
+      1
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-s121",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "single",
+    "subtype": "B1",
+    "stem": "缺乏四氢叶酸可致(   )",
+    "options": [
+      "白化病",
+      "尿黑酸血症",
+      "苯丙酮尿症",
+      "缺铁性贫血",
+      "巨幼红细胞贫血"
+    ],
+    "answer": [
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x001",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列哪些氨基酸为必需氨基酸（ ）",
+    "options": [
+      "苏氨酸",
+      "酪氨酸",
+      "蛋氨酸",
+      "缬氨酸",
+      "半胱氨酸"
+    ],
+    "answer": [
+      1,
+      3,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x002",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列哪些是一碳单位（ ）",
+    "options": [
+      "-CH₂OH",
+      "CO₂",
+      "-CH₃",
+      "-CH.-",
+      "-CHO"
+    ],
+    "answer": [
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x003",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列哪些氨基酸可以产生一碳单位（ ）",
+    "options": [
+      "甘氨酸",
+      "丝氨酸",
+      "组氨酸",
+      "色氨酸",
+      "谷氨酸"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x004",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "肌酸的合成原料有（ ）",
+    "options": [
+      "精氨酸",
+      "鸟氨酸",
+      "瓜氨酸",
+      "甘氨酸",
+      "丝氨酸"
+    ],
+    "answer": [
+      1,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x005",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "体内氮负平衡常见于（ ）",
+    "options": [
+      "饥饿",
+      "营养不良",
+      "儿童",
+      "消耗性疾病",
+      "孕妇"
+    ],
+    "answer": [
+      1,
+      2,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x006",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "体内氨的来源有（ ）",
+    "options": [
+      "氨基酸脱氨基作用",
+      "肠道腐败作用",
+      "蛋白质互补作用",
+      "胆汁酸肠肝循环",
+      "尿素肠肝循环"
+    ],
+    "answer": [
+      1,
+      2,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x007",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列哪种物质是酪氨酸的代谢产物（ ）",
+    "options": [
+      "肾上腺素",
+      "甲状腺素",
+      "黑色素",
+      "牛磺酸",
+      "多巴"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x008",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "体内氨的去路有（ ）",
+    "options": [
+      "合成尿素",
+      "再合成氨基酸",
+      "合成谷氨酰胺",
+      "以NH₄⁺形式由尿排出",
+      "氧化供能"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x009",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列哪些氨基酸与尿素合成直接有关（ ）",
+    "options": [
+      "赖氨酸",
+      "天冬氨酸",
+      "鸟氨酸",
+      "精氨酸",
+      "瓜氨酸"
+    ],
+    "answer": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x010",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "机体中能由必需氨基酸转变来的非必需氨基酸主要有（ ）",
+    "options": [
+      "酪氨酸",
+      "苏氨酸",
+      "亮氨酸",
+      "天冬氨酸",
+      "半胱氨酸"
+    ],
+    "answer": [
+      1,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x011",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "蛋白质的营养价值取决于（ ）",
+    "options": [
+      "各种氨基酸的数量",
+      "必需氨基酸的种类",
+      "必需氨基酸的数量",
+      "必需氨基酸的比例",
+      "各种氨基酸的比例"
+    ],
+    "answer": [
+      2,
+      3,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x012",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "氨基酸可以通过下列哪些方式脱掉氨基（ ）",
+    "options": [
+      "转氨基",
+      "氧化脱氨基",
+      "联合脱氨基",
+      "非氧化脱氨基",
+      "嘌呤核苷酸循环"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x013",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "腐败作用可以产生下列哪些物质（ ）",
+    "options": [
+      "GABA",
+      "胺类",
+      "维生素",
+      "α-酮酸",
+      "氨"
+    ],
+    "answer": [
+      2,
+      3,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x014",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "体内氨基酸可以（ ）",
+    "options": [
+      "合成蛋白质与多肽",
+      "分解为α-酮酸与氨",
+      "生成胺类",
+      "参与其它含氮化合物的合成",
+      "转变为糖或酮体"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x015",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "关于糖、脂肪、蛋白质互变的说法正确的有（ ）",
+    "options": [
+      "葡萄糖可转变为脂肪",
+      "蛋白质可转变为糖",
+      "脂肪中的甘油可转变为糖",
+      "脂肪可转变为蛋白质",
+      "葡萄糖可转变为非必需氨基酸的碳骨架"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x016",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "与鸟氨酸循环有关的物质有（ ）",
+    "options": [
+      "鸟氨酸",
+      "甘氨酸",
+      "精氨酸",
+      "瓜氨酸",
+      "N-乙酰谷氨酸"
+    ],
+    "answer": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x017",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "关于氨基甲酰磷酸合成酶Ⅰ、Ⅱ(CPS-Ⅰ、Ⅱ)，叙述正确的是（ ）",
+    "options": [
+      "N-乙酰谷氨酸是CPS-Ⅰ别构激活剂",
+      "CPS-Ⅱ参与合成尿素",
+      "CPS-Ⅰ可作为肝细胞分化程度的指标",
+      "CPS-Ⅱ可作为细胞增殖程度的指标",
+      "N-乙酰谷氨酸可别构激活CPS-Ⅱ"
+    ],
+    "answer": [
+      1,
+      3,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x018",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "能做为糖异生原料的是（ ）",
+    "options": [
+      "丙氨酸",
+      "半胱氨酸",
+      "甘氨酸",
+      "亮氨酸",
+      "丝氨酸"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x019",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "关于腐败作用的正确叙述的是（ ）",
+    "options": [
+      "主要在小肠中进行",
+      "是细菌对蛋白质或蛋白质消化产物的作用",
+      "主要是氨基酸脱羧和分解作用",
+      "产生的多是有害物质",
+      "可以生成少量维生素"
+    ],
+    "answer": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x020",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "蛋氨酸循环需要下列哪些物质参加（ ）",
+    "options": [
+      "N⁵-CHOFH₄",
+      "N⁵,N¹⁰-CH₂-FH₄",
+      "N⁵-CH₃FH₄",
+      "V-B₁₂",
+      "半胱氨酸"
+    ],
+    "answer": [
+      3,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x021",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列哪些化合物是氨基酸直接脱羧基的产物（ ）",
+    "options": [
+      "SAM",
+      "腐胺",
+      "精胺",
+      "GABA",
+      "草酰乙酸"
+    ],
+    "answer": [
+      2,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x022",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "下列哪些物质的合成以精氨酸为直接前体（ ）",
+    "options": [
+      "尿素",
+      "精胺",
+      "精脒",
+      "瓜氨酸",
+      "肌酸"
+    ],
+    "answer": [
+      1,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x023",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "天冬氨酸（ ）",
+    "options": [
+      "可参与尿素合成",
+      "可参与嘌呤核苷酸循环",
+      "可参与合成多胺",
+      "可合成牛磺酸",
+      "可转变为糖类"
+    ],
+    "answer": [
+      1,
+      2,
+      5
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x024",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "苯丙氨酸代谢可产生哪些产物（ ）",
+    "options": [
+      "苯丙酮酸",
+      "黑色素",
+      "儿茶酚胺类",
+      "甲状腺素",
+      "糖皮质激素"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explain": ""
+  },
+  {
+    "id": "biochem-08-x025",
+    "subject": "生物化学",
+    "chapter": "氨基酸代谢",
+    "type": "multiple",
+    "subtype": "X",
+    "stem": "参与联合脱氨基过程的维生素有（ ）",
+    "options": [
+      "维生素B₁",
+      "维生素B₂",
+      "维生素PP",
+      "维生素B₆",
+      "维生素B₁₂"
+    ],
+    "answer": [
+      3,
+      4
+    ],
+    "explain": ""
+  }
+]
