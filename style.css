@@ -350,6 +350,7 @@ body {
 
 .verdict.ok { color: var(--ok); }
 .verdict.bad { color: var(--bad); }
+.verdict.reveal { color: var(--primary); }
 
 .explain {
   margin-top: 12px;
@@ -736,6 +737,14 @@ body {
 
 .result-bad { color: var(--bad); font-weight: 600; }
 .result-ok { color: var(--ok); font-weight: 600; }
+
+.storage-warn {
+  border-color: #f0d58c;
+  background: #fffbeb;
+  color: #8a5a00;
+  font-size: 13px;
+  line-height: 1.6;
+}
 
 /* ---------- 移动端 ---------- */
 

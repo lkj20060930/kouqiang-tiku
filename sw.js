@@ -3,7 +3,7 @@
  * 断网时回退到缓存，这样地铁上没信号也能继续刷。
  */
 
-const CACHE_NAME = 'quiz-v5';
+const CACHE_NAME = 'quiz-v7';
 
 const ASSETS = [
   './',

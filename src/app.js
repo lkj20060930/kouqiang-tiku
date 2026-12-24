@@ -1,10 +1,10 @@
-import * as store from './store.js?v=4';
+import * as store from './store.js?v=6';
 
 const $view = document.getElementById('view');
 const LETTERS = 'ABCDEFGHIJ'.split('');
 
 /** 构建版本：改代码时同步更新 index.html 的 ?v= 和 sw.js 的 CACHE_NAME */
-const BUILD = 'v4';
+const BUILD = 'v6';
 
 /** 全局状态。answer 在加载时统一转成 0-based 下标。 */
 const state = {
@@ -15,6 +15,7 @@ const state = {
   idx: 0,
   picked: [],
   answered: false,
+  revealed: false,            // 按过「显示答案」（未作答，不计入记录）
   meta: { title: '', back: '#home', chapter: null },
   cardIdx: 0,
   cardFlipped: false,
@@ -161,6 +162,16 @@ async function boot() {
     return;
   }
 
+  // localStorage 里的记录被浏览器清掉时，尝试从 IndexedDB 镜像恢复
+  try {
+    if (await store.restoreBackupIfNeeded()) {
+      console.info('[quiz] 已从本地备份恢复做题记录');
+    }
+  } catch (err) {
+    console.warn('[quiz] 检查本地备份失败', err);
+  }
+  requestPersistentStorage();
+
   $view.addEventListener('click', onViewClick);
   $view.addEventListener('change', onViewChange);
   window.addEventListener('hashchange', route);
@@ -255,6 +266,9 @@ function renderHome() {
 
   const total = state.index.reduce((sum, it) => sum + it.count, 0);
   const done = latest.size;
+  const storageWarn = store.storageWritable()
+    ? ''
+    : `<div class="card storage-warn">⚠️ 当前浏览器无法保存做题记录（可能在无痕 / 隐私模式）。关闭页面后记录会丢失，请换普通模式打开。</div>`;
 
   const subjectHtml = [...tree.entries()]
     .map(([subject, chapters]) => {
@@ -322,6 +336,7 @@ function renderHome() {
   $view.innerHTML = `
     <h1 class="page-title">口腔医学题库</h1>
     <p class="page-sub">共 ${total} 题，已做 ${done} 题</p>
+    ${storageWarn}
     ${resumeHtml}
     ${subjectHtml}
     ${cardsHtml}
@@ -389,6 +404,7 @@ async function startWrongReview() {
 function resetAnswer() {
   state.picked = [];
   state.answered = false;
+  state.revealed = false;
   window.scrollTo(0, 0);
 }
 
@@ -429,6 +445,13 @@ function submitAnswer() {
   renderQuiz();
 }
 
+function revealAnswer() {
+  const q = state.list[state.idx];
+  if (!q || state.answered || state.revealed) return;
+  state.revealed = true;
+  renderQuiz();
+}
+
 function nextQuestion() {
   if (state.idx < state.list.length - 1) {
     state.idx += 1;
@@ -461,6 +484,7 @@ function renderQuiz() {
   const multi = q.type === 'multiple';
   const isJudge = q.type === 'judge';
   const ok = state.answered ? isCorrect(q, state.picked) : false;
+  const revealed = !state.answered && state.revealed;
 
   const optionsHtml = q.options
     .map((opt, i) => {
@@ -469,10 +493,13 @@ function renderQuiz() {
         classes.push('locked');
         if (q.answer.includes(i)) classes.push('correct');
         else if (state.picked.includes(i)) classes.push('wrong');
+      } else if (revealed) {
+        classes.push('locked');
+        if (q.answer.includes(i)) classes.push('correct');
       } else if (state.picked.includes(i)) {
         classes.push('picked');
       }
-      const disabled = state.answered ? 'disabled' : '';
+      const disabled = state.answered || revealed ? 'disabled' : '';
       // 判断题直接显示「正确 / 错误」文字，不加字母圈
       const keyHtml = isJudge
         ? ''
@@ -498,6 +525,17 @@ function renderQuiz() {
         <div class="explain-label">解析</div>
         ${esc(q.explain || '暂无解析')}
       </div>`;
+  } else if (revealed) {
+    const answerText = q.answer
+      .map((i) => (isJudge ? esc(q.options[i]) : letterOf(i)))
+      .join('、');
+    resultHtml = `
+      <div class="verdict reveal">已显示答案　正确答案：${answerText}</div>
+      <div class="explain">
+        <div class="explain-label">解析</div>
+        ${esc(q.explain || '暂无解析')}
+      </div>
+      <div class="hint-multi">本题未作答，不计入做题记录</div>`;
   } else if (multi) {
     resultHtml = `<div class="hint-multi">多选题：选好全部选项后点下方「确认答案」</div>`;
   }
@@ -523,14 +561,24 @@ function renderQuiz() {
       <button class="btn btn-primary" data-action="next">
         ${state.idx < total - 1 ? '下一题 →' : '完成'}
       </button>`;
+  } else if (revealed) {
+    actions = `
+      ${state.idx > 0 ? '<button class="btn" data-action="prev">上一题</button>' : ''}
+      <button class="btn" data-action="reanswer">重新作答</button>
+      <button class="btn btn-primary" data-action="next">
+        ${state.idx < total - 1 ? '下一题 →' : '完成'}
+      </button>`;
   } else if (multi) {
     actions = `
       ${state.idx > 0 ? '<button class="btn" data-action="prev">上一题</button>' : ''}
+      <button class="btn" data-action="reveal">显示答案</button>
       <button class="btn btn-primary" data-action="submit" ${state.picked.length ? '' : 'disabled'}>
         确认答案
       </button>`;
   } else {
-    actions = state.idx > 0 ? '<button class="btn" data-action="prev">上一题</button>' : '';
+    actions = `
+      ${state.idx > 0 ? '<button class="btn" data-action="prev">上一题</button>' : ''}
+      <button class="btn" data-action="reveal">显示答案</button>`;
   }
 
   const latest = store.latestMap();
@@ -820,6 +868,16 @@ function renderStats() {
 
     <div class="section-title">各章节进度</div>
     <div class="card">${barsHtml}</div>
+
+    <div class="section-title">备份</div>
+    <div class="card">
+      <p class="page-sub" style="margin-top:0">做题记录只保存在当前浏览器。换手机或换浏览器前，先导出备份。</p>
+      <div class="btn-row">
+        <button class="btn" data-action="export-data">导出备份</button>
+        <button class="btn" data-action="import-data">导入备份</button>
+      </div>
+      <input type="file" id="import-file" accept=".json,application/json" hidden>
+    </div>
 
     <div class="btn-row">
       <button class="btn btn-ghost" data-action="reset">清空所有做题记录</button>
@@ -1237,6 +1295,13 @@ function onViewClick(event) {
     case 'submit':
       submitAnswer();
       break;
+    case 'reveal':
+      revealAnswer();
+      break;
+    case 'reanswer':
+      resetAnswer();
+      renderQuiz();
+      break;
     case 'next':
       nextQuestion();
       break;
@@ -1317,6 +1382,14 @@ function onViewClick(event) {
     case 'prev-card':
       prevCard();
       break;
+    case 'export-data':
+      exportData();
+      break;
+    case 'import-data': {
+      const input = document.getElementById('import-file');
+      if (input) input.click();
+      break;
+    }
     case 'reset':
       if (confirm('确定清空所有做题记录？此操作不可撤销。')) {
         store.resetAll();
@@ -1328,11 +1401,54 @@ function onViewClick(event) {
   }
 }
 
+function exportData() {
+  const data = store.exportAll();
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  const now = new Date();
+  const pad = (n) => String(n).padStart(2, '0');
+  a.href = url;
+  a.download = `口腔题库备份-${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+async function importDataFile(file) {
+  let data;
+  try {
+    data = JSON.parse(await file.text());
+  } catch (err) {
+    alert('备份文件不是有效的 JSON 文件');
+    return;
+  }
+  if (!data || !Array.isArray(data.attempts)) {
+    alert('这个文件不是口腔题库的备份文件');
+    return;
+  }
+  const n = data.attempts.length;
+  if (!confirm(`导入 ${n} 条做题记录？\n会覆盖当前浏览器里的做题记录。`)) return;
+  if (!store.importAll(data)) {
+    alert('备份文件里没有可用的做题记录');
+    return;
+  }
+  alert('导入完成，做题记录已恢复。');
+  renderStats();
+}
+
 function onViewChange(event) {
-  const el = event.target.closest('#wrong-threshold');
-  if (!el) return;
-  store.setWrongThreshold(Number(el.value));
-  renderWrong(++renderSeq);
+  const thresholdEl = event.target.closest('#wrong-threshold');
+  if (thresholdEl) {
+    store.setWrongThreshold(Number(thresholdEl.value));
+    renderWrong(++renderSeq);
+    return;
+  }
+  const fileEl = event.target.closest('#import-file');
+  if (fileEl && fileEl.files && fileEl.files[0]) {
+    importDataFile(fileEl.files[0]);
+  }
 }
 
 /**
@@ -1353,6 +1469,15 @@ function registerServiceWorker() {
       console.warn('[pwa] Service Worker 注册失败', err);
     });
   });
+}
+
+/** 请求浏览器不要把本站数据当作可随意回收的缓存（Chrome/Edge 等支持时生效）。 */
+function requestPersistentStorage() {
+  try {
+    if (navigator.storage && navigator.storage.persist) {
+      navigator.storage.persist().catch(() => {});
+    }
+  } catch (err) { /* 忽略 */ }
 }
 
 registerServiceWorker();
